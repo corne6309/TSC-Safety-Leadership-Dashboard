@@ -184,6 +184,10 @@ th.sortable .arrow{font-size:9px;margin-left:4px;color:#94a3b8}
 th.sortable.active .arrow{color:#1e3a8a}
 .loc-link{color:#1e3a8a;font-weight:700;cursor:pointer;text-decoration:underline}
 .loc-link:hover{color:#b91c1c}
+.pill-later{background:#f1f5f9;border:1px dashed #cbd5e1;color:#64748b}
+.pill-new{background:#e2e8f0;border:1px solid #cbd5e1;color:#1e293b;margin-left:6px;font-size:9.5px;padding:1px 7px;vertical-align:middle}
+tr.row-later td{color:#64748b}
+.sa-note{font-size:12.5px;color:#64748b;margin:2px 0 12px;line-height:1.45}
 </style>
 </head>
 <body>
@@ -358,10 +362,7 @@ th.sortable.active .arrow{color:#1e3a8a}
           </div>
           <div class="section completion-subtab" id="completionSubtab-RiskVp">
             <h2 class="collapsible" onclick="toggleSection('completionSubtab-RiskVp')"><span class="chev">▼</span>🎯 Risk VP Audit Completion</h2>
-            <div class="desc">Which locations have a Risk VP audit on file for the selected quarter.</div>
-            <div class="section-body">
-            <div style="display:flex;gap:1.5rem;align-items:flex-start;margin-bottom:16px;flex-wrap:wrap">
-              <div id="completionDonutRiskVp"></div>
+            <div class="desc">Which locations have had their Risk VP audit in the audit year (a calendar year). Risk VP audits are once a year, so this list does not follow the quarter.</div> <div class="section-body"> <div class="sa-note" id="completionNoteRiskVp"></div> <div style="display:flex;gap:1.5rem;align-items:flex-start;margin-bottom:16px;flex-wrap:wrap"> <div id="completionDonutRiskVp"></div>
               <div style="flex:1;min-width:220px;padding-top:6px" id="completionBarsRiskVp"></div>
             </div>
             <div class="tbl-wrap"><table id="completionTableRiskVp"></table></div>
@@ -381,6 +382,7 @@ th.sortable.active .arrow{color:#1e3a8a}
           <div class="section completion-subtab" id="completionSubtab-SelfAssess" style="display:none">
             <h2 class="collapsible" onclick="toggleSection('completionSubtab-SelfAssess')"><span class="chev">▼</span>📝 Self-Assessment Completion</h2>
             <div class="desc">Which locations have submitted a Self-Assessment for the selected quarter.</div>
+ <div class="sa-note" id="completionNoteSelfAssess"></div>
             <div class="section-body">
             <div style="display:flex;gap:1.5rem;align-items:flex-start;margin-bottom:16px;flex-wrap:wrap">
               <div id="completionDonutSelfAssess"></div>
@@ -514,7 +516,7 @@ th.sortable.active .arrow{color:#1e3a8a}
 </style>
 
 <script>
-const FALLBACK_LOCATIONS = [{"id": "1005", "name": "Ballys (El Dorado) Shreveport", "region": "Central", "state": "LA", "rvp": "Harrison Hutchinson", "manager": "Roger Barco", "sections": {"Housekeeping": false, "EVS": false, "Public Areas": true, "Kitchen/Stewarding": true, "Vehicles": false, "Golf Carts": false}}, {"id": "1055", "name": "Golden Nugget", "region": "Central", "state": "LA", "rvp": "Harrison Hutchinson", "manager": "Maritzza Odom", "sections": {"Housekeeping": true, "EVS": false, "Public Areas": false, "Kitchen/Stewarding": false, "Vehicles": false, "Golf Carts": false}}, {"id": "1070", "name": "Sams Town Shreveport", "region": "Central", "state": "LA", "rvp": "Harrison Hutchinson", "manager": "Zawaunyka Washington", "sections": {"Housekeeping": true, "EVS": false, "Public Areas": false, "Kitchen/Stewarding": false, "Vehicles": false, "Golf Carts": false}}, {"id": "1072", "name": "Foxwoods Casino", "region": "East", "state": "CT", "rvp": "Anibal Fernandez", "manager": "Farhad Khaledi", "sections": {"Housekeeping": false, "EVS": false, "Public Areas": false, "Kitchen/Stewarding": true, "Vehicles": false, "Golf Carts": false}}, {"id": "1089", "name": "Wind Creek Casino", "region": "East", "state": "PA", "rvp": "Anibal Fernandez", "manager": "Michelle Santos", "sections": {"Housekeeping": true, "EVS": true, "Public Areas": true, "Kitchen/Stewarding": true, "Vehicles": false, "Golf Carts": false}}, {"id": "1092", "name": "Live Casino & Hotel", "region": "Central", "state": "LA", "rvp": "Harrison Hutchinson", "manager": "Caren Butterworth EVS", "sections": {"Housekeeping": false, "EVS": true, "Public Areas": false, "Kitchen/Stewarding": false, "Vehicles": false, "Golf Carts": false}}, {"id": "1092-2", "name": "Live Casino & Hotel", "region": "Central", "state": "LA", "rvp": "Harrison Hutchinson", "manager": "Robin Zamudio HSK", "sections": {"Housekeeping": true, "EVS": false, "Public Areas": false, "Kitchen/Stewarding": true, "Vehicles": false, "Golf Carts": false}}, {"id": "1093", "name": "Muckleshoot Casino", "region": "West", "state": "WA", "rvp": "Alan Ching", "manager": "Latoya Jackson", "sections": {"Housekeeping": true, "EVS": false, "Public Areas": true, "Kitchen/Stewarding": false, "Vehicles": false, "Golf Carts": false}}, {"id": "1100", "name": "Osage Casino Downtown Tulsa", "region": "West", "state": "OK", "rvp": "Alan Ching", "manager": "Joshua Goodhue", "sections": {"Housekeeping": true, "EVS": false, "Public Areas": false, "Kitchen/Stewarding": false, "Vehicles": false, "Golf Carts": false}}, {"id": "4011", "name": "Hyatt Regency Greenwich", "region": "East", "state": "CT", "rvp": "Anibal Fernandez", "manager": "Richard Pierre", "sections": {"Housekeeping": false, "EVS": false, "Public Areas": true, "Kitchen/Stewarding": true, "Vehicles": false, "Golf Carts": false}}, {"id": "4014", "name": "Peabody Memphis", "region": "Central", "state": "TN", "rvp": "Harrison Hutchinson", "manager": "Harrison Hutchinson", "sections": {"Housekeeping": true, "EVS": true, "Public Areas": false, "Kitchen/Stewarding": true, "Vehicles": false, "Golf Carts": false}}, {"id": "4023", "name": "Roosevelt New Orleans", "region": "Central", "state": "LA", "rvp": "Harrison Hutchinson", "manager": "", "sections": {"Housekeeping": false, "EVS": false, "Public Areas": true, "Kitchen/Stewarding": true, "Vehicles": false, "Golf Carts": false}}, {"id": "4148", "name": "JW Marriott Austin", "region": "Central", "state": "TX", "rvp": "Harrison Hutchinson", "manager": "", "sections": {"Housekeeping": false, "EVS": false, "Public Areas": true, "Kitchen/Stewarding": false, "Vehicles": false, "Golf Carts": false}, "activeSince": "Q4 2026"}, {"id": "4154", "name": "Legacy Hotel and IMGA Bradenton", "region": "Florida", "state": "FL", "rvp": "Tayquan Taylor", "manager": "Alina Pichs Martinez", "sections": {"Housekeeping": true, "EVS": false, "Public Areas": true, "Kitchen/Stewarding": true, "Vehicles": false, "Golf Carts": false}}, {"id": "4169", "name": "1 Hotel Hanalei Bay", "region": "West", "state": "HI", "rvp": "Alan Ching", "manager": "Joel Ortiz", "sections": {"Housekeeping": true, "EVS": false, "Public Areas": false, "Kitchen/Stewarding": true, "Vehicles": false, "Golf Carts": false}}, {"id": "4172", "name": "Sea Island Resort GA", "region": "East", "state": "GA", "rvp": "Anibal Fernandez", "manager": "", "sections": {"Housekeeping": false, "EVS": false, "Public Areas": true, "Kitchen/Stewarding": true, "Vehicles": false, "Golf Carts": false}}, {"id": "4173", "name": "Great Wolf Lodge", "region": "East", "state": "CT", "rvp": "Anibal Fernandez", "manager": "Kalet Garcia Torres", "sections": {"Housekeeping": false, "EVS": false, "Public Areas": false, "Kitchen/Stewarding": true, "Vehicles": false, "Golf Carts": false}}, {"id": "4174", "name": "The Oxford Hotel", "region": "West", "state": "CO", "rvp": "Alan Ching", "manager": "Alan Ching", "sections": {"Housekeeping": false, "EVS": false, "Public Areas": true, "Kitchen/Stewarding": false, "Vehicles": false, "Golf Carts": false}}, {"id": "4177", "name": "Garden of the Gods", "region": "West", "state": "CO", "rvp": "Alan Ching", "manager": "Alan Ching", "sections": {"Housekeeping": false, "EVS": false, "Public Areas": true, "Kitchen/Stewarding": false, "Vehicles": false, "Golf Carts": false}}, {"id": "4184", "name": "Westgate Resort & Spa", "region": "Florida", "state": "FL", "rvp": "Tayquan Taylor", "manager": "", "sections": {"Housekeeping": true, "EVS": false, "Public Areas": false, "Kitchen/Stewarding": false, "Vehicles": false, "Golf Carts": false}, "activeSince": "Q4 2026", "address": ""}, {"id": "7022", "name": "Hyatt Regency Pinon Pointe VO", "region": "West", "state": "AZ", "rvp": "Alan Ching", "manager": "Esmeralda Medina Silva", "sections": {"Housekeeping": true, "EVS": false, "Public Areas": true, "Kitchen/Stewarding": false, "Vehicles": false, "Golf Carts": false}}, {"id": "7038", "name": "Tucker Century Millenia", "region": "Florida", "state": "FL", "rvp": "Tayquan Taylor", "manager": "Tayquan Taylor", "sections": {"Housekeeping": true, "EVS": false, "Public Areas": false, "Kitchen/Stewarding": true, "Vehicles": false, "Golf Carts": false}}, {"id": "9021", "name": "Linq Promenade Las Vegas", "region": "West", "state": "NV", "rvp": "Alan Ching", "manager": "Andy Galan", "sections": {"Housekeeping": false, "EVS": false, "Public Areas": true, "Kitchen/Stewarding": false, "Vehicles": false, "Golf Carts": false}}, {"id": "9026", "name": "Southern Hills Hospital", "region": "West", "state": "NV", "rvp": "Alan Ching", "manager": "Martha Maruri", "sections": {"Housekeeping": false, "EVS": false, "Public Areas": false, "Kitchen/Stewarding": true, "Vehicles": false, "Golf Carts": false}}, {"id": "9028", "name": "Riverside Hospital", "region": "West", "state": "CA", "rvp": "Alan Ching", "manager": "Alan Ching", "sections": {"Housekeeping": false, "EVS": false, "Public Areas": false, "Kitchen/Stewarding": true, "Vehicles": false, "Golf Carts": false}}];
+const FALLBACK_LOCATIONS = [{"id": "1005", "name": "Ballys (El Dorado) Shreveport", "region": "Central", "state": "LA", "rvp": "Harrison Hutchinson", "manager": "Roger Barco", "sections": {"Housekeeping": false, "EVS": false, "Public Areas": true, "Kitchen/Stewarding": true, "Vehicles": false, "Golf Carts": false}}, {"id": "1055", "name": "Golden Nugget", "region": "Central", "state": "LA", "rvp": "Harrison Hutchinson", "manager": "Maritzza Odom", "sections": {"Housekeeping": true, "EVS": false, "Public Areas": false, "Kitchen/Stewarding": false, "Vehicles": false, "Golf Carts": false}}, {"id": "1070", "name": "Sams Town Shreveport", "region": "Central", "state": "LA", "rvp": "Harrison Hutchinson", "manager": "Zawaunyka Washington", "sections": {"Housekeeping": true, "EVS": false, "Public Areas": false, "Kitchen/Stewarding": false, "Vehicles": false, "Golf Carts": false}}, {"id": "1072", "name": "Foxwoods Casino", "region": "East", "state": "CT", "rvp": "Anibal Fernandez", "manager": "Farhad Khaledi", "sections": {"Housekeeping": false, "EVS": false, "Public Areas": false, "Kitchen/Stewarding": true, "Vehicles": false, "Golf Carts": false}}, {"id": "1089", "name": "Wind Creek Casino", "region": "East", "state": "PA", "rvp": "Anibal Fernandez", "manager": "Michelle Santos", "sections": {"Housekeeping": true, "EVS": true, "Public Areas": true, "Kitchen/Stewarding": true, "Vehicles": false, "Golf Carts": false}}, {"id": "1092", "name": "Live Casino & Hotel", "region": "Central", "state": "LA", "rvp": "Harrison Hutchinson", "manager": "Caren Butterworth EVS", "sections": {"Housekeeping": false, "EVS": true, "Public Areas": false, "Kitchen/Stewarding": false, "Vehicles": false, "Golf Carts": false}}, {"id": "1092-2", "name": "Live Casino & Hotel", "region": "Central", "state": "LA", "rvp": "Harrison Hutchinson", "manager": "Robin Zamudio HSK", "sections": {"Housekeeping": true, "EVS": false, "Public Areas": false, "Kitchen/Stewarding": true, "Vehicles": false, "Golf Carts": false}}, {"id": "1093", "name": "Muckleshoot Casino", "region": "West", "state": "WA", "rvp": "Alan Ching", "manager": "Latoya Jackson", "sections": {"Housekeeping": true, "EVS": false, "Public Areas": true, "Kitchen/Stewarding": false, "Vehicles": false, "Golf Carts": false}}, {"id": "1100", "name": "Osage Casino Downtown Tulsa", "region": "West", "state": "OK", "rvp": "Alan Ching", "manager": "Joshua Goodhue", "sections": {"Housekeeping": true, "EVS": false, "Public Areas": false, "Kitchen/Stewarding": false, "Vehicles": false, "Golf Carts": false}}, {"id": "4011", "name": "Hyatt Regency Greenwich", "region": "East", "state": "CT", "rvp": "Anibal Fernandez", "manager": "Richard Pierre", "sections": {"Housekeeping": false, "EVS": false, "Public Areas": true, "Kitchen/Stewarding": true, "Vehicles": false, "Golf Carts": false}}, {"id": "4014", "name": "Peabody Memphis", "region": "Central", "state": "TN", "rvp": "Harrison Hutchinson", "manager": "Harrison Hutchinson", "sections": {"Housekeeping": true, "EVS": true, "Public Areas": false, "Kitchen/Stewarding": true, "Vehicles": false, "Golf Carts": false}}, {"id": "4023", "name": "Roosevelt New Orleans", "region": "Central", "state": "LA", "rvp": "Harrison Hutchinson", "manager": "", "sections": {"Housekeeping": false, "EVS": false, "Public Areas": true, "Kitchen/Stewarding": true, "Vehicles": false, "Golf Carts": false}}, {"id": "4154", "name": "Legacy Hotel and IMGA Bradenton", "region": "Florida", "state": "FL", "rvp": "Tayquan Taylor", "manager": "Alina Pichs Martinez", "sections": {"Housekeeping": true, "EVS": false, "Public Areas": true, "Kitchen/Stewarding": true, "Vehicles": false, "Golf Carts": false}}, {"id": "4169", "name": "1 Hotel Hanalei Bay", "region": "West", "state": "HI", "rvp": "Alan Ching", "manager": "Joel Ortiz", "sections": {"Housekeeping": true, "EVS": false, "Public Areas": false, "Kitchen/Stewarding": true, "Vehicles": false, "Golf Carts": false}}, {"id": "4172", "name": "Sea Island Resort GA", "region": "East", "state": "GA", "rvp": "Anibal Fernandez", "manager": "Anibal Fernandez", "sections": {"Housekeeping": false, "EVS": false, "Public Areas": true, "Kitchen/Stewarding": true, "Vehicles": false, "Golf Carts": false}}, {"id": "4173", "name": "Great Wolf Lodge", "region": "East", "state": "CT", "rvp": "Anibal Fernandez", "manager": "Kalet Garcia Torres", "sections": {"Housekeeping": false, "EVS": false, "Public Areas": false, "Kitchen/Stewarding": true, "Vehicles": false, "Golf Carts": false}}, {"id": "4174", "name": "The Oxford Hotel", "region": "West", "state": "CO", "rvp": "Alan Ching", "manager": "Alan Ching", "sections": {"Housekeeping": false, "EVS": false, "Public Areas": true, "Kitchen/Stewarding": false, "Vehicles": false, "Golf Carts": false}}, {"id": "4177", "name": "Garden of the Gods", "region": "West", "state": "CO", "rvp": "Alan Ching", "manager": "Alan Ching", "sections": {"Housekeeping": false, "EVS": false, "Public Areas": true, "Kitchen/Stewarding": false, "Vehicles": false, "Golf Carts": false}}, {"id": "4181", "name": "JW Marriott Austin", "region": "Central", "state": "TX", "rvp": "Harrison Hutchinson", "manager": "", "sections": {"Housekeeping": false, "EVS": false, "Public Areas": true, "Kitchen/Stewarding": false, "Vehicles": false, "Golf Carts": false}, "activeSince": "Q4 2026"}, {"id": "4184", "name": "Westgate Resort & Spa", "region": "Florida", "state": "FL", "rvp": "Tayquan Taylor", "manager": "", "sections": {"Housekeeping": true, "EVS": false, "Public Areas": false, "Kitchen/Stewarding": false, "Vehicles": false, "Golf Carts": false}, "activeSince": "Q4 2026", "address": ""}, {"id": "4185", "name": "Westgate Villas", "region": "East", "state": "", "rvp": "Anibal Fernandez", "manager": "", "sections": {"Housekeeping": false, "EVS": false, "Public Areas": false, "Kitchen/Stewarding": false, "Vehicles": false, "Golf Carts": false}, "activeSince": "Q4 2026", "address": ""}, {"id": "7022", "name": "Hyatt Regency Pinon Pointe VO", "region": "West", "state": "AZ", "rvp": "Alan Ching", "manager": "Esmeralda Medina Silva", "sections": {"Housekeeping": true, "EVS": false, "Public Areas": true, "Kitchen/Stewarding": false, "Vehicles": false, "Golf Carts": false}}, {"id": "9021", "name": "Linq Promenade Las Vegas", "region": "West", "state": "NV", "rvp": "Alan Ching", "manager": "Andy Galan", "sections": {"Housekeeping": false, "EVS": false, "Public Areas": true, "Kitchen/Stewarding": false, "Vehicles": false, "Golf Carts": false}}, {"id": "9026", "name": "Southern Hills Hospital", "region": "West", "state": "NV", "rvp": "Alan Ching", "manager": "Alan Ching", "sections": {"Housekeeping": false, "EVS": false, "Public Areas": false, "Kitchen/Stewarding": true, "Vehicles": false, "Golf Carts": false}}, {"id": "9028", "name": "Riverside Hospital", "region": "West", "state": "CA", "rvp": "Alan Ching", "manager": "Alan Ching", "sections": {"Housekeeping": false, "EVS": false, "Public Areas": false, "Kitchen/Stewarding": true, "Vehicles": false, "Golf Carts": false}}];
 let LOCATIONS = FALLBACK_LOCATIONS.map(l=>({...l}));
 const REGIONS = [...new Set(LOCATIONS.map(l=>l.region))].sort();
 const CORE_SECTIONS = ['General Safety','Chemical Safety','Emergency Prep','Training & Docs'];
@@ -732,7 +734,9 @@ function programQuarters(){
 function populateFilters(){
   const quarters = programQuarters();
   const qSel = document.getElementById('quarterFilter');
-  qSel.innerHTML = '<option value="__all__">All Quarters</option>' + quarters.map(q=>'<option value="'+xH(q)+'">'+xH(q)+'</option>').join('');
+  const prevQ = qSel.value;   // on a later refresh, keep what the person chose. The first load always starts on the current quarter.
+ qSel.innerHTML = '<option value="__all__">All Quarters</option>' + quarters.map(q=>'<option value="'+xH(q)+'">'+xH(q)+'</option>').join('');
+ { const have=[...qSel.options].map(o=>o.value), cq=currentQuarterLabel(); qSel.value = (window.__quarterDefaulted && prevQ && have.indexOf(prevQ)>=0) ? prevQ : (have.indexOf(cq)>=0 ? cq : '__all__'); window.__quarterDefaulted=true; }
   const rSel = document.getElementById('regionFilter');
   rSel.innerHTML = '<option value="__all__">All Regions</option>' + REGIONS.map(r=>'<option value="'+xH(r)+'">'+xH(r)+'</option>').join('');
   const lSel = document.getElementById('locationFilter');
@@ -778,13 +782,13 @@ function renderDonut(elId, pct, color){
     +'</svg>';
 }
 // ── Per-region completion breakdown bars, shown under each donut.
-function renderRegionCompletionBars(elId, matches){
+function renderRegionCompletionBars(elId, matches, expectedByRegion){
   const el = document.getElementById(elId);
   if(!el) return;
   const submittedByRegion = {};
   matches.forEach(s=>{ (submittedByRegion[s.region]=submittedByRegion[s.region]||new Set()).add(s.unitId); });
   const rows = REGIONS.map(region=>{
-    const total = applicableLocations(region).length;
+    const total = (expectedByRegion ? expectedByRegion(region) : applicableLocations(region)).length;
     const submitted = submittedByRegion[region] ? submittedByRegion[region].size : 0;
     return {region, submitted, total, pct: total>0?Math.round(submitted/total*100):0};
   }).filter(r=>r.total>0);
@@ -867,6 +871,99 @@ function applicableLocations(regionFilterValue){
   const q = effectiveQuarterForCoverage();
   return LOCATIONS.filter(l=>(!regionFilterValue||regionFilterValue==='__all__'||l.region===regionFilterValue) && isLocationActiveInQuarter(l,q));
 }
+// ═══ SELF-ASSESSMENTS ARE QUARTERLY: every Self-Assessment figure describes one named quarter ═══
+// The selected quarter, or with All Quarters the latest quarter that actually has Self-Assessments. A record from another tool
+// (a Q4 VP audit, say) must not move the Self-Assessment to a quarter nobody has filed in yet, which is what made 22 of 22 read as 22 of 24.
+function saScopeQuarter(){
+ const sel=document.getElementById('quarterFilter').value; if(sel&&sel!=='__all__') return sel;
+ const qs=[...new Set(dashData.submissions.filter(s=>s.sourceTool==='Self-Assessment').map(s=>s.quarter).filter(Boolean))].sort((a,b)=>quarterSortKey(a)-quarterSortKey(b));
+ return qs.length?qs[qs.length-1]:(sortedQuarters().slice(-1)[0]||null);
+}
+function saRegion(){ return document.getElementById('regionFilter').value; }
+function saLocsFor(q,region){ return LOCATIONS.filter(l=>(!region||region==='__all__'||l.region===region)&&isLocationActiveInQuarter(l,q)); }
+function saStartsLater(q){ return LOCATIONS.filter(l=>q&&l.activeSince&&quarterSortKey(l.activeSince)>quarterSortKey(q)&&(saRegion()==='__all__'||l.region===saRegion())); }
+function saStartsIn(q){ return LOCATIONS.filter(l=>q&&l.activeSince&&l.activeSince===q&&(saRegion()==='__all__'||l.region===saRegion())); }
+function saNames(a){ return a.map(l=>xH(l.name)).join(', '); }
+function saQuarterList(a){ return [...new Set(a.map(l=>l.activeSince))].sort((x,y)=>quarterSortKey(x)-quarterSortKey(y)).join(' and '); }
+function nextSaQuarter(q){ const qs=new Set(sortedQuarters()); LOCATIONS.forEach(l=>{ if(l.activeSince) qs.add(l.activeSince); }); const later=[...qs].filter(x=>quarterSortKey(x)>quarterSortKey(q)).sort((a,b)=>quarterSortKey(a)-quarterSortKey(b)); return later.length?later[0]:null; }
+function saCardSub(saQ,saLocs,submittedIds,lateIds){
+ const all=document.getElementById('quarterFilter').value==='__all__', onTime=submittedIds.size-lateIds.size;
+ let h=(saQ?xH(saQ)+' · ':'')+submittedIds.size+' of '+saLocs.length+' locations · '+onTime+' on time'+(lateIds.size?' + '+lateIds.size+' late':'');
+ const fresh=saStartsIn(saQ), later=saStartsLater(saQ);
+ if(fresh.length) h+='<br>'+fresh.length+' new this quarter, first Self-Assessment: '+saNames(fresh);
+ if(later.length) h+='<br>'+later.length+' start in '+xH(saQuarterList(later))+', not expected yet: '+saNames(later);
+ if(all){ const nx=nextSaQuarter(saQ); if(nx){ const exp=saLocsFor(nx,saRegion()), done=new Set(dashData.submissions.filter(s=>s.sourceTool==='Self-Assessment'&&s.quarter===nx&&exp.some(l=>l.id===s.unitId)).map(s=>s.unitId)); h+='<br>'+xH(nx)+' so far: '+done.size+' of '+exp.length; } }
+ return h;
+}
+// ═══ OPENING SAFETY AUDIT: a new location gets its first Risk VP audit at the 90-day mark after it opens ═══
+// The opening date comes from TSC COMPASS and sits in the roster as openingDate (YYYY-MM-DD). Until it is there, the date is "Not identified".
+const OPENING_AUDIT_DAYS=90;
+function opDate(s){ const m=/^(\d{4})-(\d{2})-(\d{2})/.exec(String(s||'')); return m?new Date(+m[1],+m[2]-1,+m[3]):null; }
+function opDue(l){ const d=opDate(l&&l.openingDate); if(!d) return null; d.setDate(d.getDate()+OPENING_AUDIT_DAYS); return d; }
+function opFmt(d){ return d.toLocaleDateString('en-US',{month:'short',day:'numeric',year:'numeric'}); }
+function opSite(l){ return !!(l&&(l.openingDate||l.activeSince)); }
+function opStatus(l){
+ const due=opDue(l); if(!due) return {kind:'unknown',text:'Opening Safety Audit at 90 days after opening. Opening date not identified (TSC COMPASS)'};
+ const t=new Date(); t.setHours(0,0,0,0); const n=Math.round((due-t)/86400000);
+ if(n<0) return {kind:'overdue',n:-n,due:due,text:'Opening Safety Audit overdue by '+(-n)+' day'+(n===-1?'':'s')+' (was due '+opFmt(due)+')'};
+ if(n<=30) return {kind:'soon',n:n,due:due,text:'Opening Safety Audit due in '+n+' day'+(n===1?'':'s')+' ('+opFmt(due)+')'};
+ return {kind:'later',n:n,due:due,text:'Opening Safety Audit due '+opFmt(due)};
+}
+// With an opening date a location is counted in the year its 90-day mark falls in. Without one, a Q4 opening is first expected next year. It still counts if it is audited earlier.
+function expectedInYear(l,y){ const due=opDue(l); if(due) return due.getFullYear()<=y; if(!l.activeSince) return true; const m=/Q(\d)\s*(\d{4})/.exec(l.activeSince); if(!m) return true; const yy=+m[2], qq=+m[1]; return yy<y||(yy===y&&qq<=3); }
+function currentQuarterLabel(){ const n=new Date(); return 'Q'+(Math.floor(n.getMonth()/3)+1)+' '+n.getFullYear(); }
+// Risk VP audits are annual. A selected quarter only shows how many were done in it. It is never a quarterly goal.
+function vpDoneInQuarterLine(vy){
+ const q=document.getElementById('quarterFilter').value; if(!q||q==='__all__') return '';
+ const m=/Q(\d)\s*(\d{4})/.exec(q); if(!m||+m[2]!==vy.year) return '';
+ const n=vy.byQ[+m[1]]||0; return '<b>Done in '+xH(q)+': '+n+' audit'+(n===1?'':'s')+'</b> (activity, not a quarterly goal)<br>';
+}
+function vpOpeningLine(vy){
+ const open=vy.roster.filter(l=>opSite(l)&&!vy.perLoc.has(l.id)); if(!open.length) return '';
+ const known=open.filter(l=>opDue(l)), unknown=open.filter(l=>!opDue(l));
+ let h='<br>'+open.length+' opening site'+(open.length===1?'':'s')+': first audit at 90 days after opening';
+ if(known.length) h+=', due '+known.slice(0,3).map(l=>xH(l.name)+' '+opFmt(opDue(l))).join(', ');
+ if(unknown.length) h+=(known.length?'; ':', ')+'opening date not identified for '+unknown.map(l=>xH(l.name)).join(', ');
+ return h;
+}
+// ═══ RISK VP AUDITS ARE ANNUAL (live page): one calendar year, taken from the quarter each audit was filed under ═══
+// The year is the selected quarter's year, or the latest quarter's year. A selected quarter only shows how many audits were done in it.
+function vpYear(){ const q=document.getElementById('quarterFilter').value; const src=(q&&q!=='__all__')?q:(sortedQuarters().slice(-1)[0]||currentQuarterLabel()); const m=/(\d{4})/.exec(src); return m?+m[1]:new Date().getFullYear(); }
+function vpAnnualLite(){
+ const year=vpYear(), reg=document.getElementById('regionFilter').value;
+ const roster=LOCATIONS.filter(l=>reg==='__all__'||l.region===reg), ids=new Set(roster.map(l=>l.id));
+ const inYear=dashData.submissions.filter(s=>s.sourceTool==='Risk VP Audit'&&ids.has(s.unitId)&&String(s.quarter||'').slice(-4)===String(year));
+ const perLoc=new Map(); inYear.forEach(s=>{ if(!perLoc.has(s.unitId)) perLoc.set(s.unitId,[]); perLoc.get(s.unitId).push(s); });
+ const latest=new Map(); perLoc.forEach((arr,id)=>{ arr.sort((a,b)=>quarterSortKey(a.quarter)-quarterSortKey(b.quarter)); latest.set(id,arr[arr.length-1]); });
+ const expected=roster.filter(l=>expectedInYear(l,year)||perLoc.has(l.id)), expSet=new Set(expected.map(l=>l.id));
+ const covered=expected.filter(l=>perLoc.has(l.id)), lat=[...latest.values()].filter(s=>expSet.has(s.unitId));
+ const virt=lat.filter(s=>s.auditType==='Virtual'), full=lat.filter(s=>s.auditType!=='Virtual'), sc=full.filter(s=>s.score!=null);
+ const byQ={1:0,2:0,3:0,4:0}; perLoc.forEach((arr,id)=>{ if(expSet.has(id)){ const m=/Q(\d)/.exec(arr[0].quarter); if(m) byQ[+m[1]]++; } });
+ return {year:year,roster:roster,expected:expected,expSet:expSet,covered:covered,perLoc:perLoc,latest:latest,lat:lat,virt:virt,full:full,scoredFull:sc.length,
+  avgFull:sc.length?Math.round(sc.reduce((t,s)=>t+s.score,0)/sc.length):null,pct:expected.length?Math.round(covered.length/expected.length*1000)/10:0,byQ:byQ};
+}
+function renderVpCompletionLite(sortKey, elId){
+ const vy=vpAnnualLite();
+ const rowData=vy.expected.map(l=>{ const s=vy.latest.get(l.id), n=(vy.perLoc.get(l.id)||[]).length; return {unitId:l.id,name:l.name,region:l.region,rvp:l.rvp||'',status:s?'Audited':'Not yet audited',s:s||null,n:n,opening:(!s&&opSite(l))?opStatus(l):null,openSite:opSite(l)}; });
+ const sorted=applySorting(rowData,sortKey);
+ const pillFor=l=>{
+ if(l.s) return '<span class="pill pill-submitted" title="Latest Risk VP audit in '+vy.year+'">✓ Audited · '+xH(l.s.auditDate||l.s.quarter)+(l.openSite?' · Opening Safety Audit':'')+(l.s.auditType==='Virtual'?' · Virtual':'')+(l.n>1?' · '+l.n+' audits':'')+'</span>';
+ if(l.opening){ const k=l.opening.kind, cls=k==='overdue'?'pill-missing':k==='soon'?'pill-late':'pill-later'; return '<span class="pill '+cls+'" title="A new location gets its first Risk VP audit 90 days after it opens. The opening date comes from TSC COMPASS.">'+xH(l.opening.text)+'</span>'; }
+ return '<span class="pill pill-missing">Not yet audited in '+vy.year+'</span>';
+ };
+ const rows=sorted.map(l=>'<tr><td>'+xH(l.unitId)+'</td><td><span class="loc-link" onclick="showLocationDetailDrawer(\''+xH(l.unitId)+'\')">'+xH(l.name)+'</span></td><td>'+xH(l.region)+'</td><td>'+xH(l.rvp)+'</td><td>'+pillFor(l)+'</td></tr>').join('');
+ const later=vy.roster.filter(l=>opSite(l)&&!vy.expSet.has(l.id));
+ const laterRows=later.map(l=>'<tr class="row-later"><td>'+xH(l.id)+'</td><td>'+xH(l.name)+'</td><td>'+xH(l.region)+'</td><td>'+xH(l.rvp||'')+'</td><td><span class="pill pill-later" title="Not counted in '+vy.year+' until its 90-day mark.">'+xH(opStatus(l).text)+'</span></td></tr>').join('');
+ const th=(col,label)=>'<th class="sortable'+(sortState[sortKey].col===col?' active':'')+'" onclick="sortTable(\''+sortKey+'\',\''+col+'\')">'+label+sortArrow(sortKey,col)+'</th>';
+ document.getElementById(elId).innerHTML='<thead><tr>'+th('unitId','ID')+th('name','Location')+th('region','Region')+th('rvp','Regional VP')+th('status','Status ('+vy.year+')')+'</tr></thead><tbody>'+rows+laterRows+'</tbody>';
+ const nEl=document.getElementById('completionNoteRiskVp');
+ if(nEl){ let n='<b>'+vy.year+': '+vy.expected.length+' location'+(vy.expected.length===1?'':'s')+' expected, one Risk VP audit each.</b> The quarter filter does not change this list.';
+ if(later.length) n+=' '+later.length+' opening site'+(later.length===1?'':'s')+' ('+later.map(l=>xH(l.name)).join(', ')+') get'+(later.length===1?'s':'')+' a first Opening Safety Audit 90 days after opening and '+(later.length===1?'is':'are')+' listed in grey, not counted until due.';
+ const nod=vy.roster.filter(l=>opSite(l)&&!opDue(l)&&!vy.perLoc.has(l.id)); if(nod.length) n+=' Opening date not identified (from TSC COMPASS) for '+nod.map(l=>xH(l.name)).join(', ')+'.';
+ nEl.innerHTML=n; }
+ renderDonut('completionDonutRiskVp', vy.pct, '#1e3a8a');
+ renderRegionCompletionBars('completionBarsRiskVp', vy.lat, r=>vy.expected.filter(l=>l.region===r));
+}
 function currentAndPreviousQuarter(){
   const all = sortedQuarters();
   const filterVal = document.getElementById('quarterFilter').value;
@@ -922,13 +1019,15 @@ function renderKPIs(subs){
   const relevantLocIds = new Set(applicableLocations().map(l=>l.id));
   // Late = completed after the quarter ended. It is a flag on a completion, not a separate bucket: a location
   // that finished late still counts as completed, and the number of late ones is shown beside the count.
-  const selfAssessSubs = subs.filter(s=>s.sourceTool==='Self-Assessment');
+  const saQ = saScopeQuarter();   // the one quarter this card describes
+ const selfAssessSubs = subs.filter(s=>s.sourceTool==='Self-Assessment' && (!saQ || s.quarter===saQ));
   // Completed = every location that has submitted. Late (finished after the quarter ended) is a flag on
   // top of that, shown beside the count, so the headline always matches the Tracker.
   const onTimeSelfIds = new Set(selfAssessSubs.filter(s=>!s.late).map(s=>s.unitId));
   const lateSelfIds = new Set(selfAssessSubs.filter(s=>s.late && !onTimeSelfIds.has(s.unitId)).map(s=>s.unitId));
   const submittedIds = new Set([...onTimeSelfIds,...lateSelfIds]);
-  const completionPct = relevantLocIds.size ? Math.round(submittedIds.size/relevantLocIds.size*100) : 0;
+  const saLocs = saLocsFor(saQ, saRegion());   // expected in that quarter: a later start is not expected yet
+ const completionPct = saLocs.length ? Math.round(submittedIds.size/saLocs.length*100) : 0;
   const totalNo = subs.reduce((s,x)=>s+(x.no||0),0);
   // Risk VP coverage — how many of the 35 locations have a Risk VP Audit on file at all,
   // independent of the average score above, which only speaks to the quality of the audits
@@ -948,9 +1047,9 @@ function renderKPIs(subs){
   const regionalVpCoveragePct = relevantLocIds.size ? Math.round(regionalVpCoveredIds.size/relevantLocIds.size*100) : 0;
 
   const kpis = [
-    {v:riskVpSubs.length?avgScore+'%':'—', l:'Risk VP Average Compliance', cls:riskVpSubs.length?scoreClass(avgScore):'', sub:riskVpSubs.length?riskVpCoveredIds.size+' of '+relevantLocIds.size+' locations audited ('+riskVpCoveragePct+'%) · '+riskVpOnsiteCount+' in-person, '+riskVpVirtualCount+' virtual':'No Risk VP audits yet'},
+    (function(vy){ return {v:vy.avgFull!=null?vy.avgFull+'%':'—', l:'Risk VP Average Compliance', cls:vy.avgFull!=null?scoreClass(vy.avgFull):'', sub:'<b>'+vy.covered.length+' of '+vy.expected.length+' locations audited in '+vy.year+'</b> ('+vy.pct+'%)<br>'+vpDoneInQuarterLine(vy)+'In person '+vy.full.length+' · Virtual '+vy.virt.length+' · latest audit per location'+vpOpeningLine(vy)}; })(vpAnnualLite()),
     {v:regionalVpCoveragePct+'%', l:'Regional VP Coverage', cls:regionalVpCoveragePct>=80?'good':regionalVpCoveragePct>=50?'warn':'bad', sub:regionalVpCoveredIds.size+' of '+relevantLocIds.size+' locations'},
-    {v:completionPct+'%', l:'Self-Assessment Completion', cls:completionPct>=80?'good':completionPct>=50?'warn':'bad', sub:submittedIds.size+' of '+relevantLocIds.size+' locations · '+(submittedIds.size-lateSelfIds.size)+' on time'+(lateSelfIds.size?' + '+lateSelfIds.size+' late':'')},
+    {v:completionPct+'%', l:'Self-Assessment Completion', cls:completionPct>=80?'good':completionPct>=50?'warn':'bad', sub:saCardSub(saQ,saLocs,submittedIds,lateSelfIds)},
     {v:totalNo, l:'Open Findings', cls:totalNo===0?'good':totalNo<10?'warn':'bad', sub:'across all submitted audits'}
   ];
   document.getElementById('kpiRow').innerHTML = kpis.map(k=>
@@ -1142,14 +1241,9 @@ function renderKeptOnFile(){
   }).join('');
 }
 function renderLocationLeaderboard(){
-  const subs = filteredSubmissions().filter(s=>s.sourceTool==='Risk VP Audit');
-  // One row per location — its most recent qualifying Risk VP Audit, not every audit on file,
-  // so a location visited twice doesn't crowd out ones visited once.
-  const byLoc = {};
-  subs.forEach(s=>{
-    if(!byLoc[s.unitId] || quarterSortKey(s.quarter)>quarterSortKey(byLoc[s.unitId].quarter)) byLoc[s.unitId]=s;
-  });
-  const rows = Object.values(byLoc).map(s=>{
+  // Risk VP audits are annual, so this ranks each location's latest in-person audit in the audit year. The quarter filter does not change it.
+ const vy = vpAnnualLite();
+ const rows = vy.full.filter(s=>s.score!=null).map(s=>{
     const prev = findPreviousRiskVpForLocation(s.unitId, s.quarter);
     return {unitId:s.unitId, name:s.name, region:s.region, quarter:s.quarter, score:s.score,
       delta: prev ? s.score-prev.score : null, critCount: openCriticalCount(s)};
@@ -1168,11 +1262,15 @@ function renderLocationLeaderboard(){
       +'<div class="lb-score" style="color:'+scoreColor+'">'+r.score+'%</div>'
       +'</div>';
   }
-  const top10 = rows.slice(0,10);
-  const bottom10 = rows.slice(-10).reverse();
-  let html = '<div class="lb-divider">🥇 Top 10</div>' + top10.map((r,i)=>rowHtml(r,i+1,'top')).join('');
-  html += '<div class="lb-divider">⚠️ Bottom 10</div>' + bottom10.map((r,i)=>rowHtml(r,rows.length-i,'bottom')).join('');
-  if(rows.length<20) html += '<div class="lb-meta" style="padding:8px 0 0;text-align:center">Only '+rows.length+' location'+(rows.length===1?'':'s')+' audited so far — Top 10 and Bottom 10 overlap until more locations are covered.</div>';
+  // No location is ever shown in both lists. The Top list takes ranks 1 to 10. The Bottom list takes the lowest locations
+ // from what is left, up to 10, so with fewer than 20 locations it is shorter than 10 (and absent with 10 or fewer).
+ const top10 = rows.slice(0,10);
+ const rest = rows.slice(10);
+ const bottomN = Math.min(10, rest.length);
+ const bottom10 = bottomN ? rest.slice(-bottomN).reverse() : [];
+ let html = '<div class="lb-meta" style="padding:0 0 8px">Latest in-person Risk VP audit per location in '+vy.year+'. It does not change with the quarter filter.</div>' + '<div class="lb-divider">🥇 Top '+top10.length+'</div>' + top10.map((r,i)=>rowHtml(r,i+1,'top')).join('');
+ if(bottom10.length) html += '<div class="lb-divider">⚠️ Bottom '+bottom10.length+'</div>' + bottom10.map((r,i)=>rowHtml(r,rows.length-i,'bottom')).join('');
+ if(rows.length<20) html += '<div class="lb-meta" style="padding:8px 0 0;text-align:center">Only '+rows.length+' location'+(rows.length===1?'':'s')+' audited so far. '+(bottom10.length?'The Bottom list shows the other '+bottom10.length+' ('+(bottom10.length===1?'rank '+rows.length:'ranks 11 to '+rows.length)+'), and no location appears in both lists. It reaches 10 once 20 locations are audited.':'All are shown under Top '+top10.length+'. The Bottom list starts once more than 10 locations are audited.')+'</div>';
   el.innerHTML = html;
 }
 
@@ -1351,8 +1449,9 @@ function renderChronicIssues(){
 }
 
 function renderCompletionTable(sourceTool, sortKey, elId){
+ if(sourceTool==='Risk VP Audit') return renderVpCompletionLite(sortKey, elId);
   const q = document.getElementById('quarterFilter').value;
-  const relevantQ = q==='__all__' ? sortedQuarters().pop() : q;
+  const relevantQ = sourceTool==='Self-Assessment' ? saScopeQuarter() : (q==='__all__' ? sortedQuarters().pop() : q);
   const matchingAll = dashData.submissions.filter(s=>s.sourceTool===sourceTool && s.quarter===relevantQ);
   // Everyone who has submitted counts toward the percentage, donut and regional bars. Late ones keep their
   // own status so they can still be told apart, but they are not "Not Completed".
@@ -1366,6 +1465,10 @@ function renderCompletionTable(sourceTool, sortKey, elId){
   const locs = LOCATIONS.filter(l=>(rFilter==='__all__'||l.region===rFilter) && isLocationActiveInQuarter(l,relevantQ));
   // Each site's expectation: verify the Risk VP's findings where there are some, otherwise a first look.
   const showExpected = sourceTool==='Regional VP Assessment';
+ const isSA = sourceTool==='Self-Assessment';
+ const laterLocs = isSA ? saStartsLater(relevantQ) : [], freshIds = new Set(isSA ? saStartsIn(relevantQ).map(l=>l.id) : []);
+ const newTag = l => freshIds.has(l.unitId) ? ' <span class="pill pill-new" title="First quarter for this location. Its first Self-Assessment is due this quarter.">New in '+xH(String(relevantQ||'').split(' ')[0])+'</span>' : '';
+ const laterRows = laterLocs.map(l=>'<tr class="row-later"><td>'+xH(l.id)+'</td><td>'+xH(l.name)+'</td><td>'+xH(l.region)+'</td><td>'+xH(l.rvp||'')+'</td><td><span class="pill pill-later" title="Not expected yet, so it is not counted in this quarter\'s total.">Starts '+xH(l.activeSince)+'</span></td></tr>').join('');
   const rvAudit = {};
   if(showExpected) dashData.submissions.filter(s=>s.sourceTool==='Risk VP Audit' && quarterSortKey(s.quarter)<=quarterSortKey(relevantQ)).forEach(s=>{
     if(!rvAudit[s.unitId] || quarterSortKey(s.quarter)>quarterSortKey(rvAudit[s.unitId].quarter)) rvAudit[s.unitId]=s;
@@ -1374,13 +1477,13 @@ function renderCompletionTable(sourceTool, sortKey, elId){
   const rowData = locs.map(l=>({unitId:l.id, name:l.name, region:l.region, rvp:l.rvp||'', expected:showExpected?expectedFor(l.id):'', status:lateIds.has(l.id)?'Completed Late':(submittedIds.has(l.id)?'Completed':'Not Completed')}));
   const sorted = applySorting(rowData, sortKey);
   const rows = sorted.map(l=>
-    '<tr><td>'+xH(l.unitId)+'</td><td><span class="loc-link" onclick="showLocationDetailDrawer(\''+xH(l.unitId)+'\')">'+xH(l.name)+'</span></td><td>'+xH(l.region)+'</td><td>'+xH(l.rvp)+'</td>'
+    '<tr><td>'+xH(l.unitId)+'</td><td><span class="loc-link" onclick="showLocationDetailDrawer(\''+xH(l.unitId)+'\')">'+xH(l.name)+'</span>'+newTag(l)+'</td><td>'+xH(l.region)+'</td><td>'+xH(l.rvp)+'</td>'
     +(showExpected?'<td style="font-size:12px;color:#475569">'+xH(l.expected)+'</td>':'')
     +'<td>'+(l.status==='Completed'?'<span class="pill pill-submitted">✓ Completed</span>':l.status==='Completed Late'?'<span class="pill" style="background:#fef3c7;color:#92400e" title="Finished after the quarter ended. Counted as completed and flagged late. Days late = completion date minus the quarter end date.">⏰ Completed Late'+(lateDays.get(l.unitId)?' · '+xH(lateDays.get(l.unitId)):'')+(lateWhen.get(l.unitId)?' · '+xH(lateWhen.get(l.unitId)):'')+'</span>':'<span class="pill pill-missing">Not Completed</span>')+'</td></tr>'
   ).join('');
   const th=(col,label)=>'<th class="sortable'+(sortState[sortKey].col===col?' active':'')+'" onclick="sortTable(\''+sortKey+'\',\''+col+'\')">'+label+sortArrow(sortKey,col)+'</th>';
   document.getElementById(elId).innerHTML =
-    '<thead><tr>'+th('unitId','ID')+th('name','Location')+th('region','Region')+th('rvp','Regional VP')+(showExpected?th('expected','Expected'):'')+th('status','Status ('+xH(relevantQ||'—')+')')+'</tr></thead><tbody>'+rows+'</tbody>';
+    '<thead><tr>'+th('unitId','ID')+th('name','Location')+th('region','Region')+th('rvp','Regional VP')+(showExpected?th('expected','Expected'):'')+th('status','Status ('+xH(relevantQ||'—')+')')+'</tr></thead><tbody>'+rows+laterRows+'</tbody>';
 
   // Donut + per-region breakdown — same color as this source's section elsewhere in
   // Overview, so the visual language stays consistent across the whole dashboard.
@@ -1388,7 +1491,8 @@ function renderCompletionTable(sourceTool, sortKey, elId){
   const color = sourceTool==='Risk VP Audit' ? '#1e3a8a' : sourceTool==='Regional VP Assessment' ? '#0e7490' : '#94a3b8';
   const overallPct = locs.length ? Math.round(submittedIds.size/locs.length*100) : 0;
   renderDonut('completionDonut'+suffix, overallPct, color);
-  renderRegionCompletionBars('completionBars'+suffix, matchingSubs);
+  renderRegionCompletionBars('completionBars'+suffix, matchingSubs, isSA ? (r=>saLocsFor(relevantQ,r)) : undefined);
+ if(isSA){ const nEl=document.getElementById('completionNote'+suffix); if(nEl){ const fl=saStartsIn(relevantQ); let n='<b>'+xH(relevantQ||'Not identified')+': '+locs.length+' location'+(locs.length===1?'':'s')+' expected.</b>'; if(laterLocs.length) n+=' '+laterLocs.length+' more start in '+xH(saQuarterList(laterLocs))+' and '+(laterLocs.length===1?'is':'are')+' listed at the bottom, not counted: '+saNames(laterLocs)+'.'; if(fl.length) n+=' '+fl.length+' '+(fl.length===1?'is':'are')+' new this quarter and '+(fl.length===1?'files':'file')+' a first Self-Assessment: '+saNames(fl)+'.'; if(q==='__all__') n+=' All Quarters shows the latest quarter that has Self-Assessments.'; nEl.innerHTML=n; } }
 }
 
 function renderIssuesList(subs){
@@ -1563,10 +1667,11 @@ function renderAssessmentTypeTable(subs, sourceTool, gridId, tableId, sortKey, t
   // verification % and every Risk VP number.
   const firstLooks = matches.filter(s=>s.auditFormat==='first-look');
   const firstLookAvg = firstLooks.length ? Math.round(firstLooks.reduce((a,x)=>a+(x.score||0),0)/firstLooks.length) : null;
-  const visitedIds = new Set(matches.map(s=>s.unitId));
+  const isSAt = sourceTool==='Self-Assessment', saQt = isSAt ? saScopeQuarter() : null;
+ const visitedIds = new Set(matches.filter(s=>!isSAt||s.quarter===saQt).map(s=>s.unitId));
   const rFilter = document.getElementById('regionFilter').value;
-  const locs = applicableLocations(rFilter);
-  const notCovered = locs.filter(l=>!visitedIds.has(l.id));
+  const locs = isSAt ? saLocsFor(saQt,rFilter) : (sourceTool==='Risk VP Audit' ? vpAnnualLite().expected : applicableLocations(rFilter));
+ const notCovered = locs.filter(l=>!visitedIds.has(l.id));
   const showSpotCheckCols = sourceTool==='Regional VP Assessment';
 
   // The grid's id is also used to derive a unique panel id for the completed/outstanding
@@ -1624,18 +1729,13 @@ function renderAssessmentTypeTable(subs, sourceTool, gridId, tableId, sortKey, t
     '<thead><tr>'+headerCols+'</tr></thead><tbody>'+(rows||'<tr><td colspan="'+colCount+'" style="text-align:center;color:#94a3b8">No audits recorded yet</td></tr>')+'</tbody>';
 }
 function renderCoverageDonutAndBars(subs){
-  const q = document.getElementById('quarterFilter').value;
-  const relevantQ = q==='__all__' ? sortedQuarters().pop() : q;
-  const matches = dashData.submissions.filter(s=>s.sourceTool==='Risk VP Audit' && s.quarter===relevantQ);
-  const rFilter = document.getElementById('regionFilter').value;
-  const locs = LOCATIONS.filter(l=>(rFilter==='__all__'||l.region===rFilter) && isLocationActiveInQuarter(l,relevantQ));
-  const coveredIds = new Set(matches.map(s=>s.unitId));
-  const pct = locs.length ? Math.round(coveredIds.size/locs.length*100) : 0;
-  renderDonut('coverageDonut', pct, '#1e3a8a');
-  renderRegionCompletionBars('coverageBars', matches);
+ // Risk VP audits are annual: the donut and bars follow the audit year, never the quarter.
+ const vy=vpAnnualLite();
+ renderDonut('coverageDonut', vy.pct, '#1e3a8a');
+ renderRegionCompletionBars('coverageBars', vy.lat, r=>vy.expected.filter(l=>l.region===r));
 }
 function renderCoverage(subs){
-  renderAssessmentTypeTable(subs,'Risk VP Audit','coverageGrid','coverageTable','coverage','Total Risk VP Audits');
+  renderAssessmentTypeTable(vpAnnualLite().lat,'Risk VP Audit','coverageGrid','coverageTable','coverage','Total Risk VP Audits');
 }
 function renderRegionalVpTable(subs){
   renderAssessmentTypeTable(subs,'Regional VP Assessment','regionalVpGrid','regionalVpTable','regionalvp','Total Regional VP Assessments');
