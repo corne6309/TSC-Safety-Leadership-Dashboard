@@ -1,0 +1,326 @@
+{
+  "generatedAt": "2026-12-04T18:07:04.824Z",
+  "generatedAtDisplay": "12/4/2026, 11:07:04 AM",
+  "locations": [
+    {
+      "id": "1005",
+      "name": "Ballys (El Dorado) Shreveport",
+      "region": "Central",
+      "state": "LA",
+      "rvp": "Harrison Hutchinson"
+    },
+    {
+      "id": "1055",
+      "name": "Golden Nugget",
+      "region": "Central",
+      "state": "LA",
+      "rvp": "Harrison Hutchinson"
+    },
+    {
+      "id": "1070",
+      "name": "Sams Town Shreveport",
+      "region": "Central",
+      "state": "LA",
+      "rvp": "Harrison Hutchinson"
+    },
+    {
+      "id": "1072",
+      "name": "Foxwoods Casino",
+      "region": "East",
+      "state": "CT",
+      "rvp": "Anibal Fernandez"
+    },
+    {
+      "id": "1089",
+      "name": "Wind Creek Casino",
+      "region": "East",
+      "state": "PA",
+      "rvp": "Anibal Fernandez"
+    },
+    {
+      "id": "1092",
+      "name": "Live Casino & Hotel",
+      "region": "Central",
+      "state": "LA",
+      "rvp": "Harrison Hutchinson"
+    },
+    {
+      "id": "1092-2",
+      "name": "Live Casino & Hotel",
+      "region": "Central",
+      "state": "LA",
+      "rvp": "Harrison Hutchinson"
+    },
+    {
+      "id": "1093",
+      "name": "Muckleshoot Casino",
+      "region": "West",
+      "state": "WA",
+      "rvp": "Alan Ching"
+    },
+    {
+      "id": "1100",
+      "name": "Osage Casino Downtown Tulsa",
+      "region": "West",
+      "state": "OK",
+      "rvp": "Alan Ching"
+    },
+    {
+      "id": "4011",
+      "name": "Hyatt Regency Greenwich",
+      "region": "East",
+      "state": "CT",
+      "rvp": "Anibal Fernandez"
+    },
+    {
+      "id": "4014",
+      "name": "Peabody Memphis",
+      "region": "Central",
+      "state": "TN",
+      "rvp": "Harrison Hutchinson"
+    },
+    {
+      "id": "4023",
+      "name": "Roosevelt New Orleans",
+      "region": "Central",
+      "state": "LA",
+      "rvp": "Harrison Hutchinson"
+    },
+    {
+      "id": "4154",
+      "name": "Legacy Hotel and IMGA Bradenton",
+      "region": "East",
+      "state": "FL",
+      "rvp": "Anibal Fernandez"
+    },
+    {
+      "id": "4169",
+      "name": "1 Hotel Hanalei Bay",
+      "region": "West",
+      "state": "HI",
+      "rvp": "Alan Ching"
+    },
+    {
+      "id": "4172",
+      "name": "Sea Island Resort GA",
+      "region": "East",
+      "state": "GA",
+      "rvp": "Anibal Fernandez"
+    },
+    {
+      "id": "4173",
+      "name": "Great Wolf Lodge",
+      "region": "East",
+      "state": "CT",
+      "rvp": "Anibal Fernandez"
+    },
+    {
+      "id": "4174",
+      "name": "The Oxford Hotel",
+      "region": "West",
+      "state": "CO",
+      "rvp": "Alan Ching"
+    },
+    {
+      "id": "4177",
+      "name": "Garden of the Gods",
+      "region": "West",
+      "state": "CO",
+      "rvp": "Alan Ching"
+    },
+    {
+      "id": "4181",
+      "name": "JW Marriott Austin",
+      "region": "Central",
+      "state": "TX",
+      "rvp": "Harrison Hutchinson"
+    },
+    {
+      "id": "4184",
+      "name": "Westgate Resort & Spa",
+      "region": "East",
+      "state": "FL",
+      "rvp": "Anibal Fernandez"
+    },
+    {
+      "id": "4185",
+      "name": "Westgate Villas",
+      "region": "East",
+      "state": "",
+      "rvp": "Anibal Fernandez"
+    },
+    {
+      "id": "7022",
+      "name": "Hyatt Regency Pinon Pointe VO",
+      "region": "West",
+      "state": "AZ",
+      "rvp": "Alan Ching"
+    },
+    {
+      "id": "9021",
+      "name": "Linq Promenade Las Vegas",
+      "region": "West",
+      "state": "NV",
+      "rvp": "Alan Ching"
+    },
+    {
+      "id": "9026",
+      "name": "Southern Hills Hospital",
+      "region": "West",
+      "state": "NV",
+      "rvp": "Alan Ching"
+    },
+    {
+      "id": "9028",
+      "name": "Riverside Hospital",
+      "region": "West",
+      "state": "CA",
+      "rvp": "Alan Ching"
+    }
+  ],
+  "submissions": [
+    {
+      "unitId": "1092",
+      "name": "Live Casino & Hotel",
+      "region": "Central",
+      "state": "LA",
+      "quarter": "Q4 2026",
+      "completedBy": "Caren Butterworth",
+      "score": 96,
+      "yes": 124,
+      "no": 5,
+      "na": 0,
+      "sourceTool": "Self-Assessment",
+      "auditType": "",
+      "auditDate": "2026-11-28",
+      "auditDateBy": "",
+      "auditKind": "",
+      "reauditOf": "",
+      "reauditReason": "",
+      "auditFormat": "full",
+      "followingUpOn": "",
+      "baselinePct": null,
+      "narrative": "",
+      "finalizedOn": "2026-11-28",
+      "late": false,
+      "daysLate": null,
+      "lateBasis": "finalize date",
+      "basis": "",
+      "description": "",
+      "reportDate": "",
+      "hasPhoto": false,
+      "sectionBreakdown": [
+        {
+          "section": "General Safety",
+          "total": 18,
+          "yes": 17,
+          "no": 1,
+          "na": 0,
+          "scorePct": 94
+        },
+        {
+          "section": "Chemical Safety",
+          "total": 14,
+          "yes": 13,
+          "no": 1,
+          "na": 0,
+          "scorePct": 93
+        },
+        {
+          "section": "Emergency Prep",
+          "total": 13,
+          "yes": 12,
+          "no": 1,
+          "na": 0,
+          "scorePct": 92
+        },
+        {
+          "section": "Training & Docs",
+          "total": 16,
+          "yes": 14,
+          "no": 2,
+          "na": 0,
+          "scorePct": 88
+        },
+        {
+          "section": "EVS",
+          "total": 24,
+          "yes": 24,
+          "no": 0,
+          "na": 0,
+          "scorePct": 100
+        },
+        {
+          "section": "Public Areas",
+          "total": 19,
+          "yes": 19,
+          "no": 0,
+          "na": 0,
+          "scorePct": 100
+        },
+        {
+          "section": "Kitchen/Stewarding",
+          "total": 25,
+          "yes": 25,
+          "no": 0,
+          "na": 0,
+          "scorePct": 100
+        }
+      ],
+      "actions": [
+        {
+          "ref": "GS-08",
+          "question": "BBP exposure control plan in place AND employees trained on BBP procedures",
+          "criticality": "🔴 CRITICAL — Service Industry",
+          "section": "General Safety",
+          "status": "In Progress",
+          "resolutionNote": "To be implemented",
+          "dueDate": "2026-12-12",
+          "flaggedDate": "2026-11-28"
+        },
+        {
+          "ref": "CS-09",
+          "question": "Written HazCom Program in place",
+          "criticality": "🔴 CRITICAL — #2 Cited",
+          "section": "Chemical Safety",
+          "status": "In Progress",
+          "resolutionNote": "To be implemented",
+          "dueDate": "2026-12-12",
+          "flaggedDate": "2026-11-28"
+        },
+        {
+          "ref": "EP-11",
+          "question": "Employees trained on extinguisher use",
+          "criticality": "🟠 HIGH — Annual Req",
+          "section": "Emergency Prep",
+          "status": "Open",
+          "resolutionNote": "Need to be implemented",
+          "dueDate": "2026-12-19",
+          "flaggedDate": "2026-11-28"
+        },
+        {
+          "ref": "TD-04",
+          "question": "HazCom training annually",
+          "criticality": "🔴 CRITICAL — #2 Cited",
+          "section": "Training & Docs",
+          "status": "Open",
+          "resolutionNote": "To be implemented",
+          "dueDate": "2026-12-12",
+          "flaggedDate": "2026-11-28"
+        },
+        {
+          "ref": "TD-05",
+          "question": "BBP training annually",
+          "criticality": "🔴 CRITICAL — Annual",
+          "section": "Training & Docs",
+          "status": "Open",
+          "resolutionNote": "Annual programs need to be implemented",
+          "dueDate": "2026-12-12",
+          "flaggedDate": "2026-11-28"
+        }
+      ],
+      "resolvedActions": [],
+      "naItems": []
+    }
+  ]
+}
