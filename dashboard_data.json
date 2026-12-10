@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-08T23:22:30.018Z",
-  "generatedAtDisplay": "12/8/2026, 4:22:30 PM",
+  "generatedAt": "2026-12-10T00:33:08.385Z",
+  "generatedAtDisplay": "12/9/2026, 5:33:08 PM",
   "locations": [
     {
       "id": "1005",
@@ -10980,6 +10980,444 @@
           "question": "Flammable chemicals in approved cabinet (if applicable)",
           "section": "Chemical Safety",
           "reason": "does not apply"
+        }
+      ]
+    },
+    {
+      "unitId": "1100",
+      "name": "Osage Casino Downtown Tulsa",
+      "region": "West",
+      "state": "OK",
+      "quarter": "Q4 2026",
+      "completedBy": "Joshua Goodhue/Executive Housekeeper",
+      "score": 91,
+      "yes": 67,
+      "no": 7,
+      "na": 8,
+      "sourceTool": "Self-Assessment",
+      "auditType": "",
+      "auditDate": "2026-12-08",
+      "auditDateBy": "",
+      "auditKind": "",
+      "reauditOf": "",
+      "reauditReason": "",
+      "auditFormat": "full",
+      "followingUpOn": "",
+      "baselinePct": null,
+      "narrative": "",
+      "finalizedOn": "",
+      "late": false,
+      "daysLate": null,
+      "lateBasis": "audit date on the form",
+      "basis": "",
+      "description": "",
+      "reportDate": "",
+      "hasPhoto": false,
+      "sectionBreakdown": [
+        {
+          "section": "General Safety",
+          "total": 18,
+          "yes": 13,
+          "no": 3,
+          "na": 2,
+          "scorePct": 81
+        },
+        {
+          "section": "Chemical Safety",
+          "total": 14,
+          "yes": 9,
+          "no": 3,
+          "na": 2,
+          "scorePct": 75
+        },
+        {
+          "section": "Emergency Prep",
+          "total": 13,
+          "yes": 10,
+          "no": 0,
+          "na": 3,
+          "scorePct": 100
+        },
+        {
+          "section": "Training & Docs",
+          "total": 16,
+          "yes": 16,
+          "no": 0,
+          "na": 0,
+          "scorePct": 100
+        },
+        {
+          "section": "Housekeeping",
+          "total": 21,
+          "yes": 19,
+          "no": 1,
+          "na": 1,
+          "scorePct": 95
+        }
+      ],
+      "actions": [
+        {
+          "ref": "GS-09",
+          "question": "Closed-toe non-slip footwear worn",
+          "criticality": "🔴 CRITICAL — Observable",
+          "section": "General Safety",
+          "status": "Open",
+          "resolutionNote": "Osage team members are not required to wear nonslip shoes.",
+          "dueDate": "2026-12-22",
+          "flaggedDate": "2026-12-08"
+        },
+        {
+          "ref": "GS-16",
+          "question": "Labels on shelves with contents",
+          "criticality": "🟠 HIGH — Organization",
+          "section": "General Safety",
+          "status": "Open",
+          "resolutionNote": "Chemical shelves have not been labeled yet.",
+          "dueDate": "2026-12-29",
+          "flaggedDate": "2026-12-08"
+        },
+        {
+          "ref": "GS-18",
+          "question": "Safety posters displayed and current",
+          "criticality": "🟠 HIGH — Compliance",
+          "section": "General Safety",
+          "status": "Open",
+          "resolutionNote": "To my knowledge, there are no standardized posters or descriptions of what kind of posters are required.",
+          "dueDate": "2026-12-29",
+          "flaggedDate": "2026-12-08"
+        },
+        {
+          "ref": "CS-08",
+          "question": "Chemical PPE at point of use Goggles/Apron/Mask/Gloves",
+          "criticality": "🟠 HIGH — Accessibility",
+          "section": "Chemical Safety",
+          "status": "Open",
+          "resolutionNote": "Chemical PPE has been installed in half of the housekeeping closets; half remain without chemical PPE.",
+          "dueDate": "2026-12-29",
+          "flaggedDate": "2026-12-08"
+        },
+        {
+          "ref": "CS-09",
+          "question": "Written HazCom Program in place",
+          "criticality": "🔴 CRITICAL — #2 Cited",
+          "section": "Chemical Safety",
+          "status": "Open",
+          "resolutionNote": "We do not have a written Hazcom program in place. TSC SOP's pertaining to chemicals are in place, but TSC does not provide a Hazcom program, and it should not be left to an operator to create one. This should be standardized and issued to every account similarly to SOP's.",
+          "dueDate": "2026-12-22",
+          "flaggedDate": "2026-12-08"
+        },
+        {
+          "ref": "CS-14",
+          "question": "Eye wash weekly inspection checklist",
+          "criticality": "🔴 CRITICAL — Maintenance",
+          "section": "Chemical Safety",
+          "status": "Open",
+          "resolutionNote": "No one was aware this is a requirement.",
+          "dueDate": "2026-12-22",
+          "flaggedDate": "2026-12-08"
+        },
+        {
+          "ref": "HK-21",
+          "question": "Non-slip footwear worn by all HK employees",
+          "criticality": "🔴 CRITICAL — Observable",
+          "section": "Housekeeping",
+          "status": "Open",
+          "resolutionNote": "Osage associates are not required to wear non-slip shoes",
+          "dueDate": "2026-12-22",
+          "flaggedDate": "2026-12-08"
+        }
+      ],
+      "resolvedActions": [],
+      "naItems": [
+        {
+          "ref": "GS-07",
+          "question": "Extension cords not permanent wiring",
+          "section": "General Safety",
+          "reason": "Extension cords are not used at this facility."
+        },
+        {
+          "ref": "GS-17",
+          "question": "Level floor hazards identified and marked",
+          "section": "General Safety",
+          "reason": "Area not present at this property"
+        },
+        {
+          "ref": "CS-06",
+          "question": "Flammable chemicals in approved cabinet (if applicable)",
+          "section": "Chemical Safety",
+          "reason": "Area not present at this property"
+        },
+        {
+          "ref": "CS-12",
+          "question": "Full PPE at chemical dispensing stations",
+          "section": "Chemical Safety",
+          "reason": "This is the same question as CS-08."
+        },
+        {
+          "ref": "EP-09",
+          "question": "Fire prevention plan documented",
+          "section": "Emergency Prep",
+          "reason": "Resort responsibility, not brand standard"
+        },
+        {
+          "ref": "EP-11",
+          "question": "Employees trained on extinguisher use",
+          "section": "Emergency Prep",
+          "reason": "Resort responsibility, not brand standard"
+        },
+        {
+          "ref": "EP-12",
+          "question": "Evacuation drills conducted annually",
+          "section": "Emergency Prep",
+          "reason": "Resort responsibility, not brand standard"
+        },
+        {
+          "ref": "HK-13",
+          "question": "Proper lifting techniques for linen bags",
+          "section": "Housekeeping",
+          "reason": "Area not present at this property"
+        }
+      ]
+    },
+    {
+      "unitId": "1072",
+      "name": "Foxwoods Casino",
+      "region": "East",
+      "state": "CT",
+      "quarter": "Q4 2026",
+      "completedBy": "Fred Khaledi",
+      "score": 96,
+      "yes": 82,
+      "no": 3,
+      "na": 1,
+      "sourceTool": "Self-Assessment",
+      "auditType": "",
+      "auditDate": "2026-12-09",
+      "auditDateBy": "",
+      "auditKind": "",
+      "reauditOf": "",
+      "reauditReason": "",
+      "auditFormat": "full",
+      "followingUpOn": "",
+      "baselinePct": null,
+      "narrative": "",
+      "finalizedOn": "2026-12-09",
+      "late": false,
+      "daysLate": null,
+      "lateBasis": "finalize date",
+      "basis": "",
+      "description": "",
+      "reportDate": "",
+      "hasPhoto": false,
+      "sectionBreakdown": [
+        {
+          "section": "General Safety",
+          "total": 18,
+          "yes": 18,
+          "no": 0,
+          "na": 0,
+          "scorePct": 100
+        },
+        {
+          "section": "Chemical Safety",
+          "total": 14,
+          "yes": 12,
+          "no": 2,
+          "na": 0,
+          "scorePct": 86
+        },
+        {
+          "section": "Emergency Prep",
+          "total": 13,
+          "yes": 12,
+          "no": 1,
+          "na": 0,
+          "scorePct": 92
+        },
+        {
+          "section": "Training & Docs",
+          "total": 16,
+          "yes": 16,
+          "no": 0,
+          "na": 0,
+          "scorePct": 100
+        },
+        {
+          "section": "Kitchen/Stewarding",
+          "total": 25,
+          "yes": 24,
+          "no": 0,
+          "na": 1,
+          "scorePct": 100
+        }
+      ],
+      "actions": [
+        {
+          "ref": "CS-09",
+          "question": "Written HazCom Program in place",
+          "criticality": "🔴 CRITICAL — #2 Cited",
+          "section": "Chemical Safety",
+          "status": "Open",
+          "resolutionNote": "we need to provide",
+          "dueDate": "2026-12-23",
+          "flaggedDate": "2026-12-09"
+        },
+        {
+          "ref": "CS-13",
+          "question": "Pigmats at chemical storage/dispensing",
+          "criticality": "🟠 HIGH — Spill Prevention",
+          "section": "Chemical Safety",
+          "status": "Open",
+          "resolutionNote": "client needs to purchase",
+          "dueDate": "2026-12-30",
+          "flaggedDate": "2026-12-09"
+        },
+        {
+          "ref": "EP-11",
+          "question": "Employees trained on extinguisher use",
+          "criticality": "🟠 HIGH — Annual Req",
+          "section": "Emergency Prep",
+          "status": "Open",
+          "resolutionNote": "they will be trained",
+          "dueDate": "2026-12-30",
+          "flaggedDate": "2026-12-09"
+        }
+      ],
+      "resolvedActions": [],
+      "naItems": [
+        {
+          "ref": "KS-23",
+          "question": "Cut-resistant gloves for knives/sharps",
+          "section": "Kitchen/Stewarding",
+          "reason": "Resort responsibility, not brand standard"
+        }
+      ]
+    },
+    {
+      "unitId": "4173",
+      "name": "Great Wolf Lodge",
+      "region": "East",
+      "state": "CT",
+      "quarter": "Q4 2026",
+      "completedBy": "Fred Khaledi",
+      "score": 98,
+      "yes": 79,
+      "no": 2,
+      "na": 5,
+      "sourceTool": "Self-Assessment",
+      "auditType": "",
+      "auditDate": "2026-12-09",
+      "auditDateBy": "",
+      "auditKind": "",
+      "reauditOf": "",
+      "reauditReason": "",
+      "auditFormat": "full",
+      "followingUpOn": "",
+      "baselinePct": null,
+      "narrative": "",
+      "finalizedOn": "2026-12-09",
+      "late": false,
+      "daysLate": null,
+      "lateBasis": "finalize date",
+      "basis": "",
+      "description": "",
+      "reportDate": "",
+      "hasPhoto": false,
+      "sectionBreakdown": [
+        {
+          "section": "General Safety",
+          "total": 18,
+          "yes": 17,
+          "no": 0,
+          "na": 1,
+          "scorePct": 100
+        },
+        {
+          "section": "Chemical Safety",
+          "total": 14,
+          "yes": 11,
+          "no": 0,
+          "na": 3,
+          "scorePct": 100
+        },
+        {
+          "section": "Emergency Prep",
+          "total": 13,
+          "yes": 11,
+          "no": 2,
+          "na": 0,
+          "scorePct": 85
+        },
+        {
+          "section": "Training & Docs",
+          "total": 16,
+          "yes": 16,
+          "no": 0,
+          "na": 0,
+          "scorePct": 100
+        },
+        {
+          "section": "Kitchen/Stewarding",
+          "total": 25,
+          "yes": 24,
+          "no": 0,
+          "na": 1,
+          "scorePct": 100
+        }
+      ],
+      "actions": [
+        {
+          "ref": "EP-11",
+          "question": "Employees trained on extinguisher use",
+          "criticality": "🟠 HIGH — Annual Req",
+          "section": "Emergency Prep",
+          "status": "Open",
+          "resolutionNote": "this will be done",
+          "dueDate": "2026-12-30",
+          "flaggedDate": "2026-12-09"
+        },
+        {
+          "ref": "EP-12",
+          "question": "Evacuation drills conducted annually",
+          "criticality": "🟠 HIGH — Annual Req",
+          "section": "Emergency Prep",
+          "status": "Open",
+          "resolutionNote": "this will be done",
+          "dueDate": "2026-12-30",
+          "flaggedDate": "2026-12-09"
+        }
+      ],
+      "resolvedActions": [],
+      "naItems": [
+        {
+          "ref": "GS-11",
+          "question": "Biohazard supplies stocked (red bags, sharps, BBP kits)",
+          "section": "General Safety",
+          "reason": "Resort responsibility, not brand standard"
+        },
+        {
+          "ref": "CS-03",
+          "question": "Secondary containers labeled with GHS",
+          "section": "Chemical Safety",
+          "reason": "Resort responsibility, not brand standard"
+        },
+        {
+          "ref": "CS-09",
+          "question": "Written HazCom Program in place",
+          "section": "Chemical Safety",
+          "reason": "Resort responsibility, not brand standard"
+        },
+        {
+          "ref": "CS-13",
+          "question": "Pigmats at chemical storage/dispensing",
+          "section": "Chemical Safety",
+          "reason": "Resort responsibility, not brand standard"
+        },
+        {
+          "ref": "KS-23",
+          "question": "Cut-resistant gloves for knives/sharps",
+          "section": "Kitchen/Stewarding",
+          "reason": "Resort responsibility, not brand standard"
         }
       ]
     }
