@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-10T00:33:08.385Z",
-  "generatedAtDisplay": "12/9/2026, 5:33:08 PM",
+  "generatedAt": "2026-12-10T18:26:00.956Z",
+  "generatedAtDisplay": "12/10/2026, 11:26:00 AM",
   "locations": [
     {
       "id": "1005",
@@ -10678,312 +10678,6 @@
       ]
     },
     {
-      "unitId": "4184",
-      "name": "Westgate Resort & Spa",
-      "region": "East",
-      "state": "FL",
-      "quarter": "Q4 2026",
-      "completedBy": "",
-      "score": 96,
-      "yes": 95,
-      "no": 4,
-      "na": 13,
-      "sourceTool": "Self-Assessment",
-      "auditType": "",
-      "auditDate": "2026-12-05",
-      "auditDateBy": "",
-      "auditKind": "",
-      "reauditOf": "",
-      "reauditReason": "",
-      "auditFormat": "full",
-      "followingUpOn": "",
-      "baselinePct": null,
-      "narrative": "",
-      "finalizedOn": "",
-      "late": false,
-      "daysLate": null,
-      "lateBasis": "audit date on the form",
-      "basis": "",
-      "description": "",
-      "reportDate": "",
-      "hasPhoto": false,
-      "sectionBreakdown": [
-        {
-          "section": "General Safety",
-          "total": 18,
-          "yes": 17,
-          "no": 0,
-          "na": 1,
-          "scorePct": 100
-        },
-        {
-          "section": "Chemical Safety",
-          "total": 14,
-          "yes": 11,
-          "no": 2,
-          "na": 1,
-          "scorePct": 85
-        },
-        {
-          "section": "Emergency Prep",
-          "total": 13,
-          "yes": 11,
-          "no": 2,
-          "na": 0,
-          "scorePct": 85
-        },
-        {
-          "section": "Training & Docs",
-          "total": 16,
-          "yes": 11,
-          "no": 0,
-          "na": 5,
-          "scorePct": 100
-        },
-        {
-          "section": "Housekeeping",
-          "total": 21,
-          "yes": 21,
-          "no": 0,
-          "na": 0,
-          "scorePct": 100
-        },
-        {
-          "section": "Vehicles",
-          "total": 30,
-          "yes": 24,
-          "no": 0,
-          "na": 6,
-          "scorePct": 100
-        }
-      ],
-      "actions": [
-        {
-          "ref": "CS-12",
-          "question": "Full PPE at chemical dispensing stations",
-          "criticality": "🔴 CRITICAL — Full PPE",
-          "section": "Chemical Safety",
-          "status": "Open",
-          "resolutionNote": "Chemicals installed inside client's closet",
-          "dueDate": "2026-12-19",
-          "flaggedDate": "2026-12-05"
-        },
-        {
-          "ref": "CS-13",
-          "question": "Pigmats at chemical storage/dispensing",
-          "criticality": "🟠 HIGH — Spill Prevention",
-          "section": "Chemical Safety",
-          "status": "Open",
-          "resolutionNote": "We need to order pigmats",
-          "dueDate": "2026-12-26",
-          "flaggedDate": "2026-12-05"
-        },
-        {
-          "ref": "EP-10",
-          "question": "Fire extinguishers properly mounted, unobstructed, with current monthly inspection tags",
-          "criticality": "🔴 CRITICAL — Top Citation",
-          "section": "Emergency Prep",
-          "status": "Open",
-          "resolutionNote": "Fire extinguisher is being ordered",
-          "dueDate": "2026-12-19",
-          "flaggedDate": "2026-12-05"
-        },
-        {
-          "ref": "EP-11",
-          "question": "Employees trained on extinguisher use",
-          "criticality": "🟠 HIGH — Annual Req",
-          "section": "Emergency Prep",
-          "status": "Open",
-          "resolutionNote": "We will once received",
-          "dueDate": "2026-12-26",
-          "flaggedDate": "2026-12-05"
-        }
-      ],
-      "resolvedActions": [],
-      "naItems": [
-        {
-          "ref": "GS-07",
-          "question": "Extension cords not permanent wiring",
-          "section": "General Safety",
-          "reason": "We do not have any extension cord\n"
-        },
-        {
-          "ref": "CS-06",
-          "question": "Flammable chemicals in approved cabinet (if applicable)",
-          "section": "Chemical Safety",
-          "reason": "No flammable materials"
-        },
-        {
-          "ref": "TD-04",
-          "question": "HazCom training annually",
-          "section": "Training & Docs",
-          "reason": "New property"
-        },
-        {
-          "ref": "TD-05",
-          "question": "BBP training annually",
-          "section": "Training & Docs",
-          "reason": "New property"
-        },
-        {
-          "ref": "TD-10",
-          "question": "OSHA 300 log maintained (>10 employees)",
-          "section": "Training & Docs",
-          "reason": "More than 10 employees"
-        },
-        {
-          "ref": "TD-13",
-          "question": "Annual safety refresher conducted",
-          "section": "Training & Docs",
-          "reason": "New property"
-        },
-        {
-          "ref": "TD-14",
-          "question": "Training records retained per OSHA",
-          "section": "Training & Docs",
-          "reason": "New property"
-        },
-        {
-          "ref": "VH-10",
-          "question": "Maintenance per manufacturer intervals",
-          "section": "Vehicles",
-          "reason": "No maintenace conducted yet"
-        },
-        {
-          "ref": "VH-11",
-          "question": "Maintenance records signed/dated in file",
-          "section": "Vehicles",
-          "reason": "No maintenance conducted yet"
-        },
-        {
-          "ref": "VH-16",
-          "question": "Vehicle accidents reported within 30 min AND escalated to Risk Manager",
-          "section": "Vehicles",
-          "reason": "No incidents yet"
-        },
-        {
-          "ref": "VH-17",
-          "question": "Post-incident drug test within 8 hrs",
-          "section": "Vehicles",
-          "reason": "No incidents yet"
-        },
-        {
-          "ref": "VH-19",
-          "question": "Insurance proof on file and current; uninsured drivers removed from driving duties",
-          "section": "Vehicles",
-          "reason": "Only golfcart available"
-        },
-        {
-          "ref": "VH-20",
-          "question": "High-point drivers (5-8 pts) enrolled in improvement course within 60 days, certificates on file",
-          "section": "Vehicles",
-          "reason": "No improvements needed"
-        }
-      ]
-    },
-    {
-      "unitId": "7022",
-      "name": "Hyatt Regency Pinon Pointe VO",
-      "region": "West",
-      "state": "AZ",
-      "quarter": "Q4 2026",
-      "completedBy": "",
-      "score": 99,
-      "yes": 99,
-      "no": 1,
-      "na": 1,
-      "sourceTool": "Self-Assessment",
-      "auditType": "",
-      "auditDate": "2026-12-08",
-      "auditDateBy": "",
-      "auditKind": "",
-      "reauditOf": "",
-      "reauditReason": "",
-      "auditFormat": "full",
-      "followingUpOn": "",
-      "baselinePct": null,
-      "narrative": "",
-      "finalizedOn": "2026-12-08",
-      "late": false,
-      "daysLate": null,
-      "lateBasis": "finalize date",
-      "basis": "",
-      "description": "",
-      "reportDate": "",
-      "hasPhoto": false,
-      "sectionBreakdown": [
-        {
-          "section": "General Safety",
-          "total": 18,
-          "yes": 18,
-          "no": 0,
-          "na": 0,
-          "scorePct": 100
-        },
-        {
-          "section": "Chemical Safety",
-          "total": 14,
-          "yes": 12,
-          "no": 1,
-          "na": 1,
-          "scorePct": 92
-        },
-        {
-          "section": "Emergency Prep",
-          "total": 13,
-          "yes": 13,
-          "no": 0,
-          "na": 0,
-          "scorePct": 100
-        },
-        {
-          "section": "Training & Docs",
-          "total": 16,
-          "yes": 16,
-          "no": 0,
-          "na": 0,
-          "scorePct": 100
-        },
-        {
-          "section": "Housekeeping",
-          "total": 21,
-          "yes": 21,
-          "no": 0,
-          "na": 0,
-          "scorePct": 100
-        },
-        {
-          "section": "Public Areas",
-          "total": 19,
-          "yes": 19,
-          "no": 0,
-          "na": 0,
-          "scorePct": 100
-        }
-      ],
-      "actions": [],
-      "resolvedActions": [
-        {
-          "ref": "CS-09",
-          "question": "Written HazCom Program in place",
-          "criticality": "🔴 CRITICAL — #2 Cited",
-          "section": "Chemical Safety",
-          "resolutionNote": "Nikki is helping me with this",
-          "dueDate": "2026-12-22",
-          "resolvedDate": "2026-12-08",
-          "flaggedDate": "2026-12-08"
-        }
-      ],
-      "naItems": [
-        {
-          "ref": "CS-06",
-          "question": "Flammable chemicals in approved cabinet (if applicable)",
-          "section": "Chemical Safety",
-          "reason": "does not apply"
-        }
-      ]
-    },
-    {
       "unitId": "1100",
       "name": "Osage Casino Downtown Tulsa",
       "region": "West",
@@ -11417,6 +11111,510 @@
           "ref": "KS-23",
           "question": "Cut-resistant gloves for knives/sharps",
           "section": "Kitchen/Stewarding",
+          "reason": "Resort responsibility, not brand standard"
+        }
+      ]
+    },
+    {
+      "unitId": "7022",
+      "name": "Hyatt Regency Pinon Pointe VO",
+      "region": "West",
+      "state": "AZ",
+      "quarter": "Q4 2026",
+      "completedBy": "",
+      "score": 99,
+      "yes": 99,
+      "no": 1,
+      "na": 1,
+      "sourceTool": "Self-Assessment",
+      "auditType": "",
+      "auditDate": "2026-12-08",
+      "auditDateBy": "",
+      "auditKind": "",
+      "reauditOf": "",
+      "reauditReason": "",
+      "auditFormat": "full",
+      "followingUpOn": "",
+      "baselinePct": null,
+      "narrative": "",
+      "finalizedOn": "2026-12-08",
+      "late": false,
+      "daysLate": null,
+      "lateBasis": "finalize date",
+      "basis": "",
+      "description": "",
+      "reportDate": "",
+      "hasPhoto": false,
+      "sectionBreakdown": [
+        {
+          "section": "General Safety",
+          "total": 18,
+          "yes": 18,
+          "no": 0,
+          "na": 0,
+          "scorePct": 100
+        },
+        {
+          "section": "Chemical Safety",
+          "total": 14,
+          "yes": 12,
+          "no": 1,
+          "na": 1,
+          "scorePct": 92
+        },
+        {
+          "section": "Emergency Prep",
+          "total": 13,
+          "yes": 13,
+          "no": 0,
+          "na": 0,
+          "scorePct": 100
+        },
+        {
+          "section": "Training & Docs",
+          "total": 16,
+          "yes": 16,
+          "no": 0,
+          "na": 0,
+          "scorePct": 100
+        },
+        {
+          "section": "Housekeeping",
+          "total": 21,
+          "yes": 21,
+          "no": 0,
+          "na": 0,
+          "scorePct": 100
+        },
+        {
+          "section": "Public Areas",
+          "total": 19,
+          "yes": 19,
+          "no": 0,
+          "na": 0,
+          "scorePct": 100
+        }
+      ],
+      "actions": [],
+      "resolvedActions": [
+        {
+          "ref": "CS-09",
+          "question": "Written HazCom Program in place",
+          "criticality": "🔴 CRITICAL — #2 Cited",
+          "section": "Chemical Safety",
+          "resolutionNote": "Nikki is helping me with this",
+          "dueDate": "2026-12-22",
+          "resolvedDate": "2026-12-08",
+          "flaggedDate": "2026-12-08"
+        }
+      ],
+      "naItems": [
+        {
+          "ref": "CS-06",
+          "question": "Flammable chemicals in approved cabinet (if applicable)",
+          "section": "Chemical Safety",
+          "reason": "does not apply"
+        }
+      ]
+    },
+    {
+      "unitId": "4184",
+      "name": "Westgate Resort & Spa",
+      "region": "East",
+      "state": "FL",
+      "quarter": "Q4 2026",
+      "completedBy": "",
+      "score": 96,
+      "yes": 95,
+      "no": 4,
+      "na": 13,
+      "sourceTool": "Self-Assessment",
+      "auditType": "",
+      "auditDate": "2026-12-05",
+      "auditDateBy": "",
+      "auditKind": "",
+      "reauditOf": "",
+      "reauditReason": "",
+      "auditFormat": "full",
+      "followingUpOn": "",
+      "baselinePct": null,
+      "narrative": "",
+      "finalizedOn": "",
+      "late": false,
+      "daysLate": null,
+      "lateBasis": "audit date on the form",
+      "basis": "",
+      "description": "",
+      "reportDate": "",
+      "hasPhoto": false,
+      "sectionBreakdown": [
+        {
+          "section": "General Safety",
+          "total": 18,
+          "yes": 17,
+          "no": 0,
+          "na": 1,
+          "scorePct": 100
+        },
+        {
+          "section": "Chemical Safety",
+          "total": 14,
+          "yes": 11,
+          "no": 2,
+          "na": 1,
+          "scorePct": 85
+        },
+        {
+          "section": "Emergency Prep",
+          "total": 13,
+          "yes": 11,
+          "no": 2,
+          "na": 0,
+          "scorePct": 85
+        },
+        {
+          "section": "Training & Docs",
+          "total": 16,
+          "yes": 11,
+          "no": 0,
+          "na": 5,
+          "scorePct": 100
+        },
+        {
+          "section": "Housekeeping",
+          "total": 21,
+          "yes": 21,
+          "no": 0,
+          "na": 0,
+          "scorePct": 100
+        },
+        {
+          "section": "Vehicles",
+          "total": 30,
+          "yes": 24,
+          "no": 0,
+          "na": 6,
+          "scorePct": 100
+        }
+      ],
+      "actions": [
+        {
+          "ref": "CS-12",
+          "question": "Full PPE at chemical dispensing stations",
+          "criticality": "🔴 CRITICAL — Full PPE",
+          "section": "Chemical Safety",
+          "status": "Open",
+          "resolutionNote": "Chemicals installed inside client's closet",
+          "dueDate": "2026-12-19",
+          "flaggedDate": "2026-12-05"
+        },
+        {
+          "ref": "CS-13",
+          "question": "Pigmats at chemical storage/dispensing",
+          "criticality": "🟠 HIGH — Spill Prevention",
+          "section": "Chemical Safety",
+          "status": "Open",
+          "resolutionNote": "We need to order pigmats",
+          "dueDate": "2026-12-26",
+          "flaggedDate": "2026-12-05"
+        },
+        {
+          "ref": "EP-10",
+          "question": "Fire extinguishers properly mounted, unobstructed, with current monthly inspection tags",
+          "criticality": "🔴 CRITICAL — Top Citation",
+          "section": "Emergency Prep",
+          "status": "Open",
+          "resolutionNote": "Fire extinguisher is being ordered",
+          "dueDate": "2026-12-19",
+          "flaggedDate": "2026-12-05"
+        },
+        {
+          "ref": "EP-11",
+          "question": "Employees trained on extinguisher use",
+          "criticality": "🟠 HIGH — Annual Req",
+          "section": "Emergency Prep",
+          "status": "Open",
+          "resolutionNote": "We will once received",
+          "dueDate": "2026-12-26",
+          "flaggedDate": "2026-12-05"
+        }
+      ],
+      "resolvedActions": [],
+      "naItems": [
+        {
+          "ref": "GS-07",
+          "question": "Extension cords not permanent wiring",
+          "section": "General Safety",
+          "reason": "We do not have any extension cord\n"
+        },
+        {
+          "ref": "CS-06",
+          "question": "Flammable chemicals in approved cabinet (if applicable)",
+          "section": "Chemical Safety",
+          "reason": "No flammable materials"
+        },
+        {
+          "ref": "TD-04",
+          "question": "HazCom training annually",
+          "section": "Training & Docs",
+          "reason": "New property"
+        },
+        {
+          "ref": "TD-05",
+          "question": "BBP training annually",
+          "section": "Training & Docs",
+          "reason": "New property"
+        },
+        {
+          "ref": "TD-10",
+          "question": "OSHA 300 log maintained (>10 employees)",
+          "section": "Training & Docs",
+          "reason": "More than 10 employees"
+        },
+        {
+          "ref": "TD-13",
+          "question": "Annual safety refresher conducted",
+          "section": "Training & Docs",
+          "reason": "New property"
+        },
+        {
+          "ref": "TD-14",
+          "question": "Training records retained per OSHA",
+          "section": "Training & Docs",
+          "reason": "New property"
+        },
+        {
+          "ref": "VH-10",
+          "question": "Maintenance per manufacturer intervals",
+          "section": "Vehicles",
+          "reason": "No maintenace conducted yet"
+        },
+        {
+          "ref": "VH-11",
+          "question": "Maintenance records signed/dated in file",
+          "section": "Vehicles",
+          "reason": "No maintenance conducted yet"
+        },
+        {
+          "ref": "VH-16",
+          "question": "Vehicle accidents reported within 30 min AND escalated to Risk Manager",
+          "section": "Vehicles",
+          "reason": "No incidents yet"
+        },
+        {
+          "ref": "VH-17",
+          "question": "Post-incident drug test within 8 hrs",
+          "section": "Vehicles",
+          "reason": "No incidents yet"
+        },
+        {
+          "ref": "VH-19",
+          "question": "Insurance proof on file and current; uninsured drivers removed from driving duties",
+          "section": "Vehicles",
+          "reason": "Only golfcart available"
+        },
+        {
+          "ref": "VH-20",
+          "question": "High-point drivers (5-8 pts) enrolled in improvement course within 60 days, certificates on file",
+          "section": "Vehicles",
+          "reason": "No improvements needed"
+        }
+      ]
+    },
+    {
+      "unitId": "4185",
+      "name": "Westgate Villas",
+      "region": "East",
+      "state": "",
+      "quarter": "Q4 2026",
+      "completedBy": "",
+      "score": 93,
+      "yes": 87,
+      "no": 7,
+      "na": 7,
+      "sourceTool": "Self-Assessment",
+      "auditType": "",
+      "auditDate": "2026-12-08",
+      "auditDateBy": "",
+      "auditKind": "",
+      "reauditOf": "",
+      "reauditReason": "",
+      "auditFormat": "full",
+      "followingUpOn": "",
+      "baselinePct": null,
+      "narrative": "",
+      "finalizedOn": "",
+      "late": false,
+      "daysLate": null,
+      "lateBasis": "audit date on the form",
+      "basis": "",
+      "description": "",
+      "reportDate": "",
+      "hasPhoto": false,
+      "sectionBreakdown": [
+        {
+          "section": "General Safety",
+          "total": 18,
+          "yes": 17,
+          "no": 0,
+          "na": 1,
+          "scorePct": 100
+        },
+        {
+          "section": "Chemical Safety",
+          "total": 14,
+          "yes": 11,
+          "no": 3,
+          "na": 0,
+          "scorePct": 79
+        },
+        {
+          "section": "Emergency Prep",
+          "total": 13,
+          "yes": 11,
+          "no": 2,
+          "na": 0,
+          "scorePct": 85
+        },
+        {
+          "section": "Training & Docs",
+          "total": 16,
+          "yes": 13,
+          "no": 1,
+          "na": 2,
+          "scorePct": 93
+        },
+        {
+          "section": "Housekeeping",
+          "total": 21,
+          "yes": 19,
+          "no": 0,
+          "na": 2,
+          "scorePct": 100
+        },
+        {
+          "section": "Golf Carts",
+          "total": 19,
+          "yes": 16,
+          "no": 1,
+          "na": 2,
+          "scorePct": 94
+        }
+      ],
+      "actions": [
+        {
+          "ref": "CS-10",
+          "question": "Chemical-resistant gloves available",
+          "criticality": "🟠 HIGH — PPE",
+          "section": "Chemical Safety",
+          "status": "Open",
+          "resolutionNote": "have to order",
+          "dueDate": "2026-12-29",
+          "flaggedDate": "2026-12-08"
+        },
+        {
+          "ref": "CS-13",
+          "question": "Pigmats at chemical storage/dispensing",
+          "criticality": "🟠 HIGH — Spill Prevention",
+          "section": "Chemical Safety",
+          "status": "Open",
+          "resolutionNote": "will have to order some",
+          "dueDate": "2026-12-29",
+          "flaggedDate": "2026-12-08"
+        },
+        {
+          "ref": "CS-14",
+          "question": "Eye wash weekly inspection checklist",
+          "criticality": "🔴 CRITICAL — Maintenance",
+          "section": "Chemical Safety",
+          "status": "Open",
+          "resolutionNote": "will have to get checklist",
+          "dueDate": "2026-12-22",
+          "flaggedDate": "2026-12-08"
+        },
+        {
+          "ref": "EP-02",
+          "question": "EAP includes evac routes/assembly points",
+          "criticality": "🔴 CRITICAL — Life Safety",
+          "section": "Emergency Prep",
+          "status": "Open",
+          "resolutionNote": "will get from client",
+          "dueDate": "2026-12-22",
+          "flaggedDate": "2026-12-08"
+        },
+        {
+          "ref": "EP-11",
+          "question": "Employees trained on extinguisher use",
+          "criticality": "🟠 HIGH — Annual Req",
+          "section": "Emergency Prep",
+          "status": "Open",
+          "resolutionNote": "will have to schedule",
+          "dueDate": "2026-12-29",
+          "flaggedDate": "2026-12-08"
+        },
+        {
+          "ref": "TD-10",
+          "question": "OSHA 300 log maintained (>10 employees)",
+          "criticality": "🔴 CRITICAL — Legal Req",
+          "section": "Training & Docs",
+          "status": "Open",
+          "resolutionNote": "will have to learn more about this",
+          "dueDate": "2026-12-22",
+          "flaggedDate": "2026-12-08"
+        },
+        {
+          "ref": "GC-02",
+          "question": "Golf Cart Use Agreement signed",
+          "criticality": "🔴 CRITICAL",
+          "section": "Golf Carts",
+          "status": "Open",
+          "resolutionNote": "will sign on 12/9/2026",
+          "dueDate": "2026-12-22",
+          "flaggedDate": "2026-12-08"
+        }
+      ],
+      "resolvedActions": [],
+      "naItems": [
+        {
+          "ref": "GS-15",
+          "question": "Back safety/lifting techniques observed (ergonomics)",
+          "section": "General Safety",
+          "reason": "Resort responsibility, not brand standard"
+        },
+        {
+          "ref": "TD-04",
+          "question": "HazCom training annually",
+          "section": "Training & Docs",
+          "reason": "Resort responsibility, not brand standard"
+        },
+        {
+          "ref": "TD-14",
+          "question": "Training records retained per OSHA",
+          "section": "Training & Docs",
+          "reason": "Resort responsibility, not brand standard"
+        },
+        {
+          "ref": "HK-17",
+          "question": "Lint traps cleaned regularly and documented",
+          "section": "Housekeeping",
+          "reason": "client handles this"
+        },
+        {
+          "ref": "HK-19",
+          "question": "Dilution systems maintained/calibrated",
+          "section": "Housekeeping",
+          "reason": "Resort responsibility, not brand standard"
+        },
+        {
+          "ref": "GC-12",
+          "question": "Regular maintenance documented",
+          "section": "Golf Carts",
+          "reason": "Resort responsibility, not brand standard"
+        },
+        {
+          "ref": "GC-19",
+          "question": "Cart incidents investigated by Risk Manager",
+          "section": "Golf Carts",
           "reason": "Resort responsibility, not brand standard"
         }
       ]
