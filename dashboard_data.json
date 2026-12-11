@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-11T20:31:52.654Z",
-  "generatedAtDisplay": "12/11/2026, 1:31:52 PM",
+  "generatedAt": "2026-12-11T20:35:56.970Z",
+  "generatedAtDisplay": "12/11/2026, 1:35:56 PM",
   "locations": [
     {
       "id": "1005",
@@ -11817,6 +11817,502 @@
           "question": "High-point drivers (5-8 pts) enrolled in improvement course within 60 days, certificates on file",
           "section": "Vehicles",
           "reason": "No improvements needed"
+        }
+      ]
+    },
+    {
+      "unitId": "4174",
+      "name": "The Oxford Hotel",
+      "region": "West",
+      "state": "CO",
+      "quarter": "Q3 2026",
+      "completedBy": "Corné Wolmarans",
+      "score": 50,
+      "yes": 31,
+      "no": 31,
+      "na": 18,
+      "sourceTool": "Risk VP Audit",
+      "auditType": "",
+      "auditDate": "7/21/2026",
+      "auditDateBy": "",
+      "auditKind": "",
+      "reauditOf": "",
+      "reauditReason": "",
+      "auditFormat": "full",
+      "followingUpOn": "",
+      "baselinePct": null,
+      "narrative": "Malik and Jylissa accompanied me during the audit. Only closet space is available for equipment and chemicals. Observation of documentation and other compliance will be discussed with the regional VP moving forward in future audit.",
+      "finalizedOn": "",
+      "late": false,
+      "daysLate": null,
+      "lateBasis": "",
+      "basis": "",
+      "description": "",
+      "reportDate": "",
+      "hasPhoto": false,
+      "sectionBreakdown": [
+        {
+          "section": "General Safety",
+          "total": 18,
+          "yes": 7,
+          "no": 7,
+          "na": 4,
+          "scorePct": 50
+        },
+        {
+          "section": "Chemical Safety",
+          "total": 14,
+          "yes": 3,
+          "no": 7,
+          "na": 4,
+          "scorePct": 30
+        },
+        {
+          "section": "Emergency Prep",
+          "total": 13,
+          "yes": 3,
+          "no": 7,
+          "na": 3,
+          "scorePct": 30
+        },
+        {
+          "section": "Training & Docs",
+          "total": 16,
+          "yes": 7,
+          "no": 8,
+          "na": 1,
+          "scorePct": 47
+        },
+        {
+          "section": "Public Areas",
+          "total": 19,
+          "yes": 11,
+          "no": 2,
+          "na": 6,
+          "scorePct": 85
+        }
+      ],
+      "actions": [
+        {
+          "ref": "GS-08",
+          "question": "BBP exposure control plan in place AND employees trained on BBP procedures",
+          "criticality": "🔴 CRITICAL — Service Industry",
+          "section": "General Safety",
+          "status": "Open",
+          "resolutionNote": "Not observed ",
+          "dueDate": null,
+          "flaggedDate": "7/21/2026"
+        },
+        {
+          "ref": "GS-09",
+          "question": "Closed-toe non-slip footwear worn",
+          "criticality": "🔴 CRITICAL — Observable",
+          "section": "General Safety",
+          "status": "Open",
+          "resolutionNote": "To be implemented ",
+          "dueDate": null,
+          "flaggedDate": "7/21/2026"
+        },
+        {
+          "ref": "GS-11",
+          "question": "Biohazard supplies stocked (red bags, sharps, BBP kits)",
+          "criticality": "🔴 CRITICAL — BBP Compliance",
+          "section": "General Safety",
+          "status": "Open",
+          "resolutionNote": "Not observed ",
+          "dueDate": null,
+          "flaggedDate": "7/21/2026"
+        },
+        {
+          "ref": "GS-12",
+          "question": "PPE hazard assessment documented",
+          "criticality": "🟠 HIGH — Documentation",
+          "section": "General Safety",
+          "status": "Open",
+          "resolutionNote": "Not observed",
+          "dueDate": null,
+          "flaggedDate": "7/21/2026"
+        },
+        {
+          "ref": "GS-15",
+          "question": "Back safety/lifting techniques observed (ergonomics)",
+          "criticality": "🟠 HIGH — Injury Prevention",
+          "section": "General Safety",
+          "status": "Open",
+          "resolutionNote": "Not observed",
+          "dueDate": null,
+          "flaggedDate": "7/21/2026"
+        },
+        {
+          "ref": "GS-16",
+          "question": "Labels on shelves with contents",
+          "criticality": "🟠 HIGH — Organization",
+          "section": "General Safety",
+          "status": "Open",
+          "resolutionNote": "To be implemented ",
+          "dueDate": null,
+          "flaggedDate": "7/21/2026"
+        },
+        {
+          "ref": "GS-18",
+          "question": "Safety posters displayed and current",
+          "criticality": "🟠 HIGH — Compliance",
+          "section": "General Safety",
+          "status": "Open",
+          "resolutionNote": "No space for posters",
+          "dueDate": null,
+          "flaggedDate": "7/21/2026"
+        },
+        {
+          "ref": "CS-01",
+          "question": "SDS available for ALL chemicals on-site AND binder accessible to all employees",
+          "criticality": "🔴 CRITICAL — #2 Cited",
+          "section": "Chemical Safety",
+          "status": "Open",
+          "resolutionNote": "To be implemented ",
+          "dueDate": null,
+          "flaggedDate": "7/21/2026"
+        },
+        {
+          "ref": "CS-05",
+          "question": "Eye wash within 10 sec of chemical areas",
+          "criticality": "🔴 CRITICAL — Life Safety",
+          "section": "Chemical Safety",
+          "status": "Open",
+          "resolutionNote": "None. Bottle solution to be procured ",
+          "dueDate": null,
+          "flaggedDate": "7/21/2026"
+        },
+        {
+          "ref": "CS-09",
+          "question": "Written HazCom Program in place",
+          "criticality": "🔴 CRITICAL — #2 Cited",
+          "section": "Chemical Safety",
+          "status": "Open",
+          "resolutionNote": "Not observed",
+          "dueDate": null,
+          "flaggedDate": "7/21/2026"
+        },
+        {
+          "ref": "CS-11",
+          "question": "Chemical safety training",
+          "criticality": "🟠 HIGH — Training",
+          "section": "Chemical Safety",
+          "status": "Open",
+          "resolutionNote": "Not observed only onboarding",
+          "dueDate": null,
+          "flaggedDate": "7/21/2026"
+        },
+        {
+          "ref": "CS-12",
+          "question": "Full PPE at chemical dispensing stations",
+          "criticality": "🔴 CRITICAL — Full PPE",
+          "section": "Chemical Safety",
+          "status": "Open",
+          "resolutionNote": "Bottled products",
+          "dueDate": null,
+          "flaggedDate": "7/21/2026"
+        },
+        {
+          "ref": "CS-13",
+          "question": "Pigmats at chemical storage/dispensing",
+          "criticality": "🟠 HIGH — Spill Prevention",
+          "section": "Chemical Safety",
+          "status": "Open",
+          "resolutionNote": "To be implemented ",
+          "dueDate": null,
+          "flaggedDate": "7/21/2026"
+        },
+        {
+          "ref": "CS-14",
+          "question": "Eye wash weekly inspection checklist",
+          "criticality": "🔴 CRITICAL — Maintenance",
+          "section": "Chemical Safety",
+          "status": "Open",
+          "resolutionNote": "To be implemented ",
+          "dueDate": null,
+          "flaggedDate": "7/21/2026"
+        },
+        {
+          "ref": "EP-01",
+          "question": "Written EAP in place (TSC own, independent of client) and current",
+          "criticality": "🔴 CRITICAL — Required",
+          "section": "Emergency Prep",
+          "status": "Open",
+          "resolutionNote": "Not observed",
+          "dueDate": null,
+          "flaggedDate": "7/21/2026"
+        },
+        {
+          "ref": "EP-02",
+          "question": "EAP includes evac routes/assembly points",
+          "criticality": "🔴 CRITICAL — Life Safety",
+          "section": "Emergency Prep",
+          "status": "Open",
+          "resolutionNote": "Not observed ",
+          "dueDate": null,
+          "flaggedDate": "7/21/2026"
+        },
+        {
+          "ref": "EP-03",
+          "question": "Emergency contacts posted",
+          "criticality": "🟠 HIGH — Posting",
+          "section": "Emergency Prep",
+          "status": "Open",
+          "resolutionNote": "Not observed",
+          "dueDate": null,
+          "flaggedDate": "7/21/2026"
+        },
+        {
+          "ref": "EP-06",
+          "question": "First aid kits stocked, accessible at all work areas, with accident report packages included",
+          "criticality": "🟠 HIGH — Walk-Through",
+          "section": "Emergency Prep",
+          "status": "Open",
+          "resolutionNote": "To be implemented ",
+          "dueDate": null,
+          "flaggedDate": "7/21/2026"
+        },
+        {
+          "ref": "EP-07",
+          "question": "Emergency procedures communicated to employees",
+          "criticality": "🔴 CRITICAL — Life Safety",
+          "section": "Emergency Prep",
+          "status": "Open",
+          "resolutionNote": "Not observed ",
+          "dueDate": null,
+          "flaggedDate": "7/21/2026"
+        },
+        {
+          "ref": "EP-09",
+          "question": "Fire prevention plan documented",
+          "criticality": "🔴 CRITICAL — Required",
+          "section": "Emergency Prep",
+          "status": "Open",
+          "resolutionNote": "Not observed ",
+          "dueDate": null,
+          "flaggedDate": "7/21/2026"
+        },
+        {
+          "ref": "EP-12",
+          "question": "Evacuation drills conducted annually",
+          "criticality": "🟠 HIGH — Annual Req",
+          "section": "Emergency Prep",
+          "status": "Open",
+          "resolutionNote": "Not observed ",
+          "dueDate": null,
+          "flaggedDate": "7/21/2026"
+        },
+        {
+          "ref": "TD-02",
+          "question": "Orientation: hazcom, PPE, emergency procedures",
+          "criticality": "🔴 CRITICAL — Content",
+          "section": "Training & Docs",
+          "status": "Open",
+          "resolutionNote": "Not observed ",
+          "dueDate": null,
+          "flaggedDate": "7/21/2026"
+        },
+        {
+          "ref": "TD-04",
+          "question": "HazCom training annually",
+          "criticality": "🔴 CRITICAL — #2 Cited",
+          "section": "Training & Docs",
+          "status": "Open",
+          "resolutionNote": "Onboarding no other training observed",
+          "dueDate": null,
+          "flaggedDate": "7/21/2026"
+        },
+        {
+          "ref": "TD-06",
+          "question": "Training records with dates/signatures",
+          "criticality": "🟠 HIGH — Documentation",
+          "section": "Training & Docs",
+          "status": "Open",
+          "resolutionNote": "Not observed ",
+          "dueDate": null,
+          "flaggedDate": "7/21/2026"
+        },
+        {
+          "ref": "TD-08",
+          "question": "Incident reporting procedures documented (Redbook)",
+          "criticality": "🔴 CRITICAL — Recordkeeping",
+          "section": "Training & Docs",
+          "status": "Open",
+          "resolutionNote": "Not observed ",
+          "dueDate": null,
+          "flaggedDate": "7/21/2026"
+        },
+        {
+          "ref": "TD-12",
+          "question": "Handbook acknowledgment on file",
+          "criticality": "🟡 MEDIUM — Admin",
+          "section": "Training & Docs",
+          "status": "Open",
+          "resolutionNote": "Not observed ",
+          "dueDate": null,
+          "flaggedDate": "7/21/2026"
+        },
+        {
+          "ref": "TD-13",
+          "question": "Annual safety refresher conducted",
+          "criticality": "🟠 HIGH — Annual",
+          "section": "Training & Docs",
+          "status": "Open",
+          "resolutionNote": "Not observed ",
+          "dueDate": null,
+          "flaggedDate": "7/21/2026"
+        },
+        {
+          "ref": "TD-14",
+          "question": "Training records retained per OSHA",
+          "criticality": "🟠 HIGH — Retention",
+          "section": "Training & Docs",
+          "status": "Open",
+          "resolutionNote": "Not observed ",
+          "dueDate": null,
+          "flaggedDate": "7/21/2026"
+        },
+        {
+          "ref": "TD-16",
+          "question": "Safety documentation organized, all required forms available and current",
+          "criticality": "🟡 MEDIUM — Organization",
+          "section": "Training & Docs",
+          "status": "Open",
+          "resolutionNote": "Not observed ",
+          "dueDate": null,
+          "flaggedDate": "7/21/2026"
+        },
+        {
+          "ref": "PA-03",
+          "question": "Wet floor signs during/after lobby cleaning",
+          "criticality": "🔴 CRITICAL — #1 Citation",
+          "section": "Public Areas",
+          "status": "Open",
+          "resolutionNote": "Procure more wet floor signs",
+          "dueDate": null,
+          "flaggedDate": "7/21/2026"
+        },
+        {
+          "ref": "PA-11",
+          "question": "Wet floor signs during restroom cleaning",
+          "criticality": "🔴 CRITICAL — #1 Citation",
+          "section": "Public Areas",
+          "status": "Open",
+          "resolutionNote": "Need procure more signs",
+          "dueDate": null,
+          "flaggedDate": "7/21/2026"
+        }
+      ],
+      "resolvedActions": [],
+      "naItems": [
+        {
+          "ref": "GS-06",
+          "question": "Electrical panels 36\" clearance",
+          "section": "General Safety",
+          "reason": "Area not present at this property"
+        },
+        {
+          "ref": "GS-13",
+          "question": "Proper signage displayed (safety signs, no smoking)",
+          "section": "General Safety",
+          "reason": "Resort responsibility, not brand standard"
+        },
+        {
+          "ref": "GS-14",
+          "question": "Cart doorway security positioning",
+          "section": "General Safety",
+          "reason": "Area not present at this property"
+        },
+        {
+          "ref": "GS-17",
+          "question": "Level floor hazards identified and marked",
+          "section": "General Safety",
+          "reason": "Resort responsibility, not brand standard"
+        },
+        {
+          "ref": "CS-03",
+          "question": "Secondary containers labeled with GHS",
+          "section": "Chemical Safety",
+          "reason": "Area not present at this property"
+        },
+        {
+          "ref": "CS-06",
+          "question": "Flammable chemicals in approved cabinet (if applicable)",
+          "section": "Chemical Safety",
+          "reason": "Resort responsibility, not brand standard"
+        },
+        {
+          "ref": "CS-08",
+          "question": "Chemical PPE at point of use Goggles/Apron/Mask/Gloves",
+          "section": "Chemical Safety",
+          "reason": "Area not present at this property"
+        },
+        {
+          "ref": "CS-10",
+          "question": "Chemical-resistant gloves available",
+          "section": "Chemical Safety",
+          "reason": "Area not present at this property"
+        },
+        {
+          "ref": "EP-05",
+          "question": "Exit doors unlocked from inside",
+          "section": "Emergency Prep",
+          "reason": "Resort responsibility, not brand standard"
+        },
+        {
+          "ref": "EP-10",
+          "question": "Fire extinguishers properly mounted, unobstructed, with current monthly inspection tags",
+          "section": "Emergency Prep",
+          "reason": "Resort responsibility, not brand standard"
+        },
+        {
+          "ref": "EP-11",
+          "question": "Employees trained on extinguisher use",
+          "section": "Emergency Prep",
+          "reason": "Resort responsibility, not brand standard"
+        },
+        {
+          "ref": "TD-07",
+          "question": "OSHA poster displayed in employee area",
+          "section": "Training & Docs",
+          "reason": "Area not present at this property"
+        },
+        {
+          "ref": "PA-04",
+          "question": "Furniture stable and in good repair (Report defective )",
+          "section": "Public Areas",
+          "reason": "Resort responsibility, not brand standard"
+        },
+        {
+          "ref": "PA-12",
+          "question": "Pool area wet floor signage, non-slip surfaces",
+          "section": "Public Areas",
+          "reason": "Resort responsibility, not brand standard"
+        },
+        {
+          "ref": "PA-14",
+          "question": "Pool chemical storage secure/labeled",
+          "section": "Public Areas",
+          "reason": "Resort responsibility, not brand standard"
+        },
+        {
+          "ref": "PA-15",
+          "question": "Sidewalks/walkways clear",
+          "section": "Public Areas",
+          "reason": "Resort responsibility, not brand standard"
+        },
+        {
+          "ref": "PA-16",
+          "question": "Loading dock organized, clean, safe",
+          "section": "Public Areas",
+          "reason": "Resort responsibility, not brand standard"
+        },
+        {
+          "ref": "PA-18",
+          "question": "Emergency communication in elevators functional",
+          "section": "Public Areas",
+          "reason": "Resort responsibility, not brand standard"
         }
       ]
     }
