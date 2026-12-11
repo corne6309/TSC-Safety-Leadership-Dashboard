@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-11T20:26:42.576Z",
-  "generatedAtDisplay": "12/11/2026, 1:26:42 PM",
+  "generatedAt": "2026-12-11T20:31:52.654Z",
+  "generatedAtDisplay": "12/11/2026, 1:31:52 PM",
   "locations": [
     {
       "id": "1005",
@@ -10348,14 +10348,14 @@
       "region": "Central",
       "state": "LA",
       "quarter": "Q4 2026",
-      "completedBy": "Caren Butterworth",
-      "score": 96,
-      "yes": 124,
-      "no": 5,
-      "na": 0,
+      "completedBy": "Robin Zamudio",
+      "score": 99,
+      "yes": 79,
+      "no": 1,
+      "na": 1,
       "sourceTool": "Self-Assessment",
       "auditType": "",
-      "auditDate": "2026-11-28",
+      "auditDate": "2026-12-10",
       "auditDateBy": "",
       "auditKind": "",
       "reauditOf": "",
@@ -10364,7 +10364,7 @@
       "followingUpOn": "",
       "baselinePct": null,
       "narrative": "",
-      "finalizedOn": "2026-11-28",
+      "finalizedOn": "2026-12-10",
       "late": false,
       "daysLate": null,
       "lateBasis": "finalize date",
@@ -10377,9 +10377,9 @@
           "section": "General Safety",
           "total": 18,
           "yes": 17,
-          "no": 1,
+          "no": 0,
           "na": 0,
-          "scorePct": 94
+          "scorePct": 100
         },
         {
           "section": "Chemical Safety",
@@ -10392,39 +10392,23 @@
         {
           "section": "Emergency Prep",
           "total": 13,
-          "yes": 12,
-          "no": 1,
+          "yes": 13,
+          "no": 0,
           "na": 0,
-          "scorePct": 92
+          "scorePct": 100
         },
         {
           "section": "Training & Docs",
           "total": 16,
-          "yes": 14,
-          "no": 2,
-          "na": 0,
-          "scorePct": 88
-        },
-        {
-          "section": "EVS",
-          "total": 24,
-          "yes": 24,
+          "yes": 15,
           "no": 0,
-          "na": 0,
+          "na": 1,
           "scorePct": 100
         },
         {
-          "section": "Public Areas",
-          "total": 19,
-          "yes": 19,
-          "no": 0,
-          "na": 0,
-          "scorePct": 100
-        },
-        {
-          "section": "Kitchen/Stewarding",
-          "total": 25,
-          "yes": 25,
+          "section": "Housekeeping",
+          "total": 21,
+          "yes": 21,
           "no": 0,
           "na": 0,
           "scorePct": 100
@@ -10432,58 +10416,25 @@
       ],
       "actions": [
         {
-          "ref": "GS-08",
-          "question": "BBP exposure control plan in place AND employees trained on BBP procedures",
-          "criticality": "🔴 CRITICAL — Service Industry",
-          "section": "General Safety",
-          "status": "In Progress",
-          "resolutionNote": "To be implemented",
-          "dueDate": "2026-12-12",
-          "flaggedDate": "2026-11-28"
-        },
-        {
-          "ref": "CS-09",
-          "question": "Written HazCom Program in place",
-          "criticality": "🔴 CRITICAL — #2 Cited",
+          "ref": "CS-06",
+          "question": "Flammable chemicals in approved cabinet (if applicable)",
+          "criticality": "🔴 CRITICAL — Fire/Explosion",
           "section": "Chemical Safety",
-          "status": "In Progress",
-          "resolutionNote": "To be implemented",
-          "dueDate": "2026-12-12",
-          "flaggedDate": "2026-11-28"
-        },
-        {
-          "ref": "EP-11",
-          "question": "Employees trained on extinguisher use",
-          "criticality": "🟠 HIGH — Annual Req",
-          "section": "Emergency Prep",
           "status": "Open",
-          "resolutionNote": "Need to be implemented",
-          "dueDate": "2026-12-19",
-          "flaggedDate": "2026-11-28"
-        },
-        {
-          "ref": "TD-04",
-          "question": "HazCom training annually",
-          "criticality": "🔴 CRITICAL — #2 Cited",
-          "section": "Training & Docs",
-          "status": "Open",
-          "resolutionNote": "To be implemented",
-          "dueDate": "2026-12-12",
-          "flaggedDate": "2026-11-28"
-        },
-        {
-          "ref": "TD-05",
-          "question": "BBP training annually",
-          "criticality": "🔴 CRITICAL — Annual",
-          "section": "Training & Docs",
-          "status": "Open",
-          "resolutionNote": "Annual programs need to be implemented",
-          "dueDate": "2026-12-12",
-          "flaggedDate": "2026-11-28"
+          "resolutionNote": "Client is Buying a new cabinet they purchased a wooden cabinet.",
+          "dueDate": "2026-12-24",
+          "flaggedDate": "2026-12-10"
         }
       ],
       "resolvedActions": [],
-      "naItems": []
+      "naItems": [
+        {
+          "ref": "TD-10",
+          "question": "OSHA 300 log maintained (>10 employees)",
+          "section": "Training & Docs",
+          "reason": ""
+        }
+      ]
     },
     {
       "unitId": "4181",
