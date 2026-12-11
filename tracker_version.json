@@ -1,0 +1,9 @@
+{
+  "version": "2026-12-11.1",
+  "released": "2026-12-11",
+  "notes": [
+    "Location IDs: Live Casino Housekeeping is 1092 and Live Casino EVS is 1092_2. Older records are corrected when they load.",
+    "Update the Tracker, then upload the new locations.json to all five repos."
+  ],
+  "downloadUrl": ""
+}
