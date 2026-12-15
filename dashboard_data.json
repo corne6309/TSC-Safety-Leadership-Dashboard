@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-11T21:24:14.071Z",
-  "generatedAtDisplay": "12/11/2026, 2:24:14 PM",
+  "generatedAt": "2026-12-15T19:41:05.989Z",
+  "generatedAtDisplay": "12/15/2026, 12:41:05 PM",
   "locations": [
     {
       "id": "1005",
@@ -12456,6 +12456,162 @@
           "question": "OSHA 300 log maintained (>10 employees)",
           "section": "Training & Docs",
           "reason": ""
+        }
+      ]
+    },
+    {
+      "unitId": "9026",
+      "name": "Southern Hills Hospital",
+      "region": "West",
+      "state": "NV",
+      "quarter": "Q4 2026",
+      "completedBy": "Corné Wolmarans",
+      "score": 88,
+      "yes": 14,
+      "no": 2,
+      "na": 3,
+      "sourceTool": "Risk VP Audit",
+      "auditType": "Virtual",
+      "auditDate": "2026-12-14",
+      "auditDateBy": "",
+      "auditKind": "Initial",
+      "reauditOf": "",
+      "reauditReason": "",
+      "auditFormat": "full",
+      "followingUpOn": "",
+      "baselinePct": null,
+      "narrative": "Audit completed for Southern Hills Hospital on 12/14/2026. (Conducted virtually via video call.)\nCompliance Score: 88% — Passed — Needs Improvement\n2 critical items identified requiring immediate attention (see Action Items in the export).\nWalkthrough: Flooring, kitchen mats and the hospital's emergency action evacuation routes were all in place and up to date.\nGood practice: Cooker hood cleaning was reviewed. Ladders used for this task have anti-slip steps, which is a very good practice.\nFootwear: Employees were wearing non-slip shoes.\nClaims: No workers' compensation claims have been registered at this location.\nCorrective actions:\n# Install pick mats on the shelves where labels are stored.\n# Add PPE (goggles, apron and gloves) at the distribution station.\nLocation Manager interview: Mauricio answered the safety audit questions as required.\nResult: The location passes compliance, with the two corrective actions above to be completed. Congratulations to Mauricio and the team.\n\n——— Auto-Generated Summary ———\nAudit completed for Southern Hills Hospital on 12/14/2026. (Conducted virtually via video call.)\nCompliance Score: 88% — Passed — Needs Improvement\n2 critical items identified requiring immediate attention (see Action Items in the export).",
+      "finalizedOn": "2026-12-15",
+      "late": false,
+      "daysLate": null,
+      "lateBasis": "",
+      "basis": "",
+      "description": "",
+      "reportDate": "",
+      "hasPhoto": false,
+      "sectionBreakdown": [
+        {
+          "section": "General Safety",
+          "total": 3,
+          "yes": 2,
+          "no": 0,
+          "na": 1,
+          "scorePct": 100
+        },
+        {
+          "section": "Chemical Safety",
+          "total": 4,
+          "yes": 2,
+          "no": 2,
+          "na": 0,
+          "scorePct": 50
+        },
+        {
+          "section": "Emergency Prep",
+          "total": 2,
+          "yes": 2,
+          "no": 0,
+          "na": 0,
+          "scorePct": 100
+        },
+        {
+          "section": "Training & Docs",
+          "total": 2,
+          "yes": 1,
+          "no": 0,
+          "na": 1,
+          "scorePct": 100
+        },
+        {
+          "section": "Kitchen/Stewarding",
+          "total": 8,
+          "yes": 7,
+          "no": 0,
+          "na": 1,
+          "scorePct": 100
+        }
+      ],
+      "actions": [
+        {
+          "ref": "CS-01",
+          "question": "SDS available for ALL chemicals on-site AND binder accessible to all employees",
+          "criticality": "🔴 CRITICAL — #2 Cited",
+          "section": "Chemical Safety",
+          "status": "2026-12-28",
+          "resolutionNote": "SDS need to be implemented",
+          "dueDate": "2026-12-28",
+          "flaggedDate": "2026-12-14"
+        },
+        {
+          "ref": "CS-09",
+          "question": "Written HazCom Program in place",
+          "criticality": "🔴 CRITICAL — #2 Cited",
+          "section": "Chemical Safety",
+          "status": "2026-12-28",
+          "resolutionNote": "Regional to finalize with Location leader",
+          "dueDate": "2026-12-28",
+          "flaggedDate": "2026-12-14"
+        },
+        {
+          "ref": "CS-09",
+          "question": "Written HazCom Program in place",
+          "criticality": "🔴 CRITICAL — #2 Cited",
+          "section": "Chemical Safety",
+          "status": "Open",
+          "resolutionNote": "Yes",
+          "dueDate": "2026-12-28",
+          "flaggedDate": "2026-12-14"
+        },
+        {
+          "ref": "EP-01",
+          "question": "Written EAP in place (TSC own, independent of client) and current",
+          "criticality": "🔴 CRITICAL — Required",
+          "section": "Emergency Prep",
+          "status": "Open",
+          "resolutionNote": "No",
+          "dueDate": "2026-12-28",
+          "flaggedDate": "2026-12-14"
+        },
+        {
+          "ref": "TD-02",
+          "question": "Orientation: hazcom, PPE, emergency procedures",
+          "criticality": "🔴 CRITICAL — Content",
+          "section": "Training & Docs",
+          "status": "Open",
+          "resolutionNote": "No",
+          "dueDate": "2026-12-28",
+          "flaggedDate": "2026-12-14"
+        },
+        {
+          "ref": "TD-04",
+          "question": "HazCom training annually",
+          "criticality": "🔴 CRITICAL — #2 Cited",
+          "section": "Training & Docs",
+          "status": "Open",
+          "resolutionNote": "No",
+          "dueDate": "2026-12-28",
+          "flaggedDate": "2026-12-14"
+        }
+      ],
+      "resolvedActions": [],
+      "naItems": [
+        {
+          "ref": "GS-11",
+          "question": "Biohazard supplies stocked (red bags, sharps, BBP kits)",
+          "section": "General Safety",
+          "reason": "Resort responsibility, not brand standard"
+        },
+        {
+          "ref": "TD-04",
+          "question": "HazCom training annually",
+          "section": "Training & Docs",
+          "reason": "Risk and Safety to assist Q1 2027"
+        },
+        {
+          "ref": "KS-23",
+          "question": "Cut-resistant gloves for knives/sharps",
+          "section": "Kitchen/Stewarding",
+          "reason": "Resort responsibility, not brand standard"
         }
       ]
     }
