@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-15T19:41:05.989Z",
-  "generatedAtDisplay": "12/15/2026, 12:41:05 PM",
+  "generatedAt": "2026-12-16T19:09:22.642Z",
+  "generatedAtDisplay": "12/16/2026, 12:09:22 PM",
   "locations": [
     {
       "id": "1005",
@@ -12606,6 +12606,495 @@
           "question": "HazCom training annually",
           "section": "Training & Docs",
           "reason": "Risk and Safety to assist Q1 2027"
+        },
+        {
+          "ref": "KS-23",
+          "question": "Cut-resistant gloves for knives/sharps",
+          "section": "Kitchen/Stewarding",
+          "reason": "Resort responsibility, not brand standard"
+        }
+      ]
+    },
+    {
+      "unitId": "1055",
+      "name": "Golden Nugget",
+      "region": "Central",
+      "state": "LA",
+      "quarter": "Q4 2026",
+      "completedBy": "Corné Wolmarans",
+      "score": 95,
+      "yes": 19,
+      "no": 1,
+      "na": 0,
+      "sourceTool": "Risk VP Audit",
+      "auditType": "Virtual",
+      "auditDate": "2026-12-15",
+      "auditDateBy": "",
+      "auditKind": "Initial",
+      "reauditOf": "",
+      "reauditReason": "",
+      "auditFormat": "full",
+      "followingUpOn": "",
+      "baselinePct": null,
+      "narrative": "Audit completed for Golden Nugget on 12/15/2026, accompanied by Maritzza. (Conducted virtually via video call.)\nCompliance Score: 95% — Passed — Excellent\n1 critical item identified requiring immediate attention (see Action Items in the export).\n\nThe office storage and the storage areas on all other floors are well organized. As noted in the report, spill mats and shelf labels should be added. Overall, the location is in compliance. \n\nMaritzza recommended adding four topics to the pre-shift meeting to keep employees consistent and up to date:\n- Do not overstock housekeeping carts.\n- Place carts in front of the door while cleaning a room.\n- Never mix chemicals.\n- Key policy: you are responsible for your own key, and no one else may use it to access the building.",
+      "finalizedOn": "2026-12-16",
+      "late": false,
+      "daysLate": null,
+      "lateBasis": "",
+      "basis": "",
+      "description": "",
+      "reportDate": "",
+      "hasPhoto": false,
+      "sectionBreakdown": [
+        {
+          "section": "General Safety",
+          "total": 7,
+          "yes": 7,
+          "no": 0,
+          "na": 0,
+          "scorePct": 100
+        },
+        {
+          "section": "Chemical Safety",
+          "total": 4,
+          "yes": 3,
+          "no": 1,
+          "na": 0,
+          "scorePct": 75
+        },
+        {
+          "section": "Emergency Prep",
+          "total": 2,
+          "yes": 2,
+          "no": 0,
+          "na": 0,
+          "scorePct": 100
+        },
+        {
+          "section": "Training & Docs",
+          "total": 3,
+          "yes": 3,
+          "no": 0,
+          "na": 0,
+          "scorePct": 100
+        },
+        {
+          "section": "Housekeeping",
+          "total": 4,
+          "yes": 4,
+          "no": 0,
+          "na": 0,
+          "scorePct": 100
+        }
+      ],
+      "actions": [
+        {
+          "ref": "CS-12",
+          "question": "Full PPE at chemical dispensing stations",
+          "criticality": "🔴 CRITICAL — Full PPE",
+          "section": "Chemical Safety",
+          "status": "2026-12-29",
+          "resolutionNote": "To be implemented",
+          "dueDate": "2026-12-29",
+          "flaggedDate": "2026-12-15"
+        },
+        {
+          "ref": "CS-09",
+          "question": "Written HazCom Program in place",
+          "criticality": "🔴 CRITICAL — #2 Cited",
+          "section": "Chemical Safety",
+          "status": "Open",
+          "resolutionNote": "No",
+          "dueDate": "2026-12-29",
+          "flaggedDate": "2026-12-15"
+        },
+        {
+          "ref": "EP-01",
+          "question": "Written EAP in place (TSC own, independent of client) and current",
+          "criticality": "🔴 CRITICAL — Required",
+          "section": "Emergency Prep",
+          "status": "Open",
+          "resolutionNote": "No",
+          "dueDate": "2026-12-29",
+          "flaggedDate": "2026-12-15"
+        },
+        {
+          "ref": "TD-02",
+          "question": "Orientation: hazcom, PPE, emergency procedures",
+          "criticality": "🔴 CRITICAL — Content",
+          "section": "Training & Docs",
+          "status": "Open",
+          "resolutionNote": "No",
+          "dueDate": "2026-12-29",
+          "flaggedDate": "2026-12-15"
+        },
+        {
+          "ref": "TD-04",
+          "question": "HazCom training annually",
+          "criticality": "🔴 CRITICAL — #2 Cited",
+          "section": "Training & Docs",
+          "status": "Open",
+          "resolutionNote": "No",
+          "dueDate": "2026-12-29",
+          "flaggedDate": "2026-12-15"
+        },
+        {
+          "ref": "TD-05",
+          "question": "BBP training annually",
+          "criticality": "🔴 CRITICAL — Annual",
+          "section": "Training & Docs",
+          "status": "Open",
+          "resolutionNote": "No",
+          "dueDate": "2026-12-29",
+          "flaggedDate": "2026-12-15"
+        }
+      ],
+      "resolvedActions": [],
+      "naItems": []
+    },
+    {
+      "unitId": "9028",
+      "name": "Riverside Hospital",
+      "region": "West",
+      "state": "CA",
+      "quarter": "Q4 2026",
+      "completedBy": "Corné Wolmarans",
+      "score": 82,
+      "yes": 14,
+      "no": 3,
+      "na": 2,
+      "sourceTool": "Risk VP Audit",
+      "auditType": "Virtual",
+      "auditDate": "2026-12-15",
+      "auditDateBy": "",
+      "auditKind": "Initial",
+      "reauditOf": "",
+      "reauditReason": "",
+      "auditFormat": "full",
+      "followingUpOn": "",
+      "baselinePct": null,
+      "narrative": "Audit completed for Riverside Hospital on 12/15/2026, accompanied by Aaron McCullough. (Conducted virtually via video call.)\nCompliance Score: 82% — Did Not Pass — Immediate Attention Required\n3 critical items identified requiring immediate attention (see Action Items in the export).\n\nAaron accompanied me and walked me through every area. The location is well organized and procedures are being followed. A few critical items still need to be implemented. With these corrections and continued support, the location is well positioned to pass the next audit. Attention is needed to close out the outstanding items.",
+      "finalizedOn": "2026-12-16",
+      "late": false,
+      "daysLate": null,
+      "lateBasis": "",
+      "basis": "",
+      "description": "",
+      "reportDate": "",
+      "hasPhoto": false,
+      "sectionBreakdown": [
+        {
+          "section": "General Safety",
+          "total": 3,
+          "yes": 2,
+          "no": 0,
+          "na": 1,
+          "scorePct": 100
+        },
+        {
+          "section": "Chemical Safety",
+          "total": 4,
+          "yes": 2,
+          "no": 2,
+          "na": 0,
+          "scorePct": 50
+        },
+        {
+          "section": "Emergency Prep",
+          "total": 2,
+          "yes": 2,
+          "no": 0,
+          "na": 0,
+          "scorePct": 100
+        },
+        {
+          "section": "Training & Docs",
+          "total": 2,
+          "yes": 1,
+          "no": 1,
+          "na": 0,
+          "scorePct": 50
+        },
+        {
+          "section": "Kitchen/Stewarding",
+          "total": 8,
+          "yes": 7,
+          "no": 0,
+          "na": 1,
+          "scorePct": 100
+        }
+      ],
+      "actions": [
+        {
+          "ref": "CS-05",
+          "question": "Eye wash within 10 sec of chemical areas",
+          "criticality": "🔴 CRITICAL — Life Safety",
+          "section": "Chemical Safety",
+          "status": "2026-12-29",
+          "resolutionNote": "Need to buy 2 bottle eyewash stations for storage/Distribution Area",
+          "dueDate": "2026-12-29",
+          "flaggedDate": "2026-12-15"
+        },
+        {
+          "ref": "CS-12",
+          "question": "Full PPE at chemical dispensing stations",
+          "criticality": "🔴 CRITICAL — Full PPE",
+          "section": "Chemical Safety",
+          "status": "2026-12-29",
+          "resolutionNote": "Add Goggles, Apron, Gloves",
+          "dueDate": "2026-12-29",
+          "flaggedDate": "2026-12-15"
+        },
+        {
+          "ref": "TD-04",
+          "question": "HazCom training annually",
+          "criticality": "🔴 CRITICAL — #2 Cited",
+          "section": "Training & Docs",
+          "status": "2026-12-29",
+          "resolutionNote": "To be implemented Q1 2027",
+          "dueDate": "2026-12-29",
+          "flaggedDate": "2026-12-15"
+        },
+        {
+          "ref": "CS-09",
+          "question": "Written HazCom Program in place",
+          "criticality": "🔴 CRITICAL — #2 Cited",
+          "section": "Chemical Safety",
+          "status": "Open",
+          "resolutionNote": "No",
+          "dueDate": "2026-12-29",
+          "flaggedDate": "2026-12-15"
+        },
+        {
+          "ref": "EP-01",
+          "question": "Written EAP in place (TSC own, independent of client) and current",
+          "criticality": "🔴 CRITICAL — Required",
+          "section": "Emergency Prep",
+          "status": "Open",
+          "resolutionNote": "No",
+          "dueDate": "2026-12-29",
+          "flaggedDate": "2026-12-15"
+        },
+        {
+          "ref": "TD-02",
+          "question": "Orientation: hazcom, PPE, emergency procedures",
+          "criticality": "🔴 CRITICAL — Content",
+          "section": "Training & Docs",
+          "status": "Open",
+          "resolutionNote": "No",
+          "dueDate": "2026-12-29",
+          "flaggedDate": "2026-12-15"
+        },
+        {
+          "ref": "TD-04",
+          "question": "HazCom training annually",
+          "criticality": "🔴 CRITICAL — #2 Cited",
+          "section": "Training & Docs",
+          "status": "Open",
+          "resolutionNote": "No",
+          "dueDate": "2026-12-29",
+          "flaggedDate": "2026-12-15"
+        }
+      ],
+      "resolvedActions": [],
+      "naItems": [
+        {
+          "ref": "GS-11",
+          "question": "Biohazard supplies stocked (red bags, sharps, BBP kits)",
+          "section": "General Safety",
+          "reason": "Resort responsibility, not brand standard"
+        },
+        {
+          "ref": "KS-23",
+          "question": "Cut-resistant gloves for knives/sharps",
+          "section": "Kitchen/Stewarding",
+          "reason": "Resort responsibility, not brand standard"
+        }
+      ]
+    },
+    {
+      "unitId": "4154",
+      "name": "Legacy Hotel and IMGA Bradenton",
+      "region": "East",
+      "state": "FL",
+      "quarter": "Q4 2026",
+      "completedBy": "Corné Wolmarans",
+      "score": 90,
+      "yes": 26,
+      "no": 3,
+      "na": 3,
+      "sourceTool": "Risk VP Audit",
+      "auditType": "Virtual",
+      "auditDate": "2026-12-16",
+      "auditDateBy": "",
+      "auditKind": "Initial",
+      "reauditOf": "",
+      "reauditReason": "",
+      "auditFormat": "full",
+      "followingUpOn": "",
+      "baselinePct": null,
+      "narrative": "Alina accompanied me virtually on the audit. We walked the kitchen, public areas, housekeeping areas, back of house offices and storage rooms. All areas were well organized and well kept.\n\nAudit completed for Legacy Hotel and IMGA Bradenton on 12/16/2026, accompanied by Alina. (Conducted virtually via video call.) 3 critical items identified requiring immediate attention (see Action Items in the export).\n\nRecommendations, as noted in the report:\n- Install spill mats on the shelving where chemical bottles are stored. (Pig mats)\n- Add labels in one chemical storage area.\n- Heat-resistant gloves observed in the kitchen: this is being handled and supported by the hotel/resort, \n- Sharps supported by the hotel/resort and discard is removed from TSC's responsibility.\n\nThis is a well-organized location. Not every item complied, but the 90% compliance score is a pass and an excellent result.",
+      "finalizedOn": "2026-12-16",
+      "late": false,
+      "daysLate": null,
+      "lateBasis": "",
+      "basis": "",
+      "description": "",
+      "reportDate": "",
+      "hasPhoto": false,
+      "sectionBreakdown": [
+        {
+          "section": "General Safety",
+          "total": 7,
+          "yes": 7,
+          "no": 0,
+          "na": 0,
+          "scorePct": 100
+        },
+        {
+          "section": "Chemical Safety",
+          "total": 4,
+          "yes": 1,
+          "no": 2,
+          "na": 1,
+          "scorePct": 33
+        },
+        {
+          "section": "Emergency Prep",
+          "total": 2,
+          "yes": 2,
+          "no": 0,
+          "na": 0,
+          "scorePct": 100
+        },
+        {
+          "section": "Training & Docs",
+          "total": 3,
+          "yes": 2,
+          "no": 1,
+          "na": 0,
+          "scorePct": 67
+        },
+        {
+          "section": "Housekeeping",
+          "total": 4,
+          "yes": 3,
+          "no": 0,
+          "na": 1,
+          "scorePct": 100
+        },
+        {
+          "section": "Public Areas",
+          "total": 4,
+          "yes": 4,
+          "no": 0,
+          "na": 0,
+          "scorePct": 100
+        },
+        {
+          "section": "Kitchen/Stewarding",
+          "total": 8,
+          "yes": 7,
+          "no": 0,
+          "na": 1,
+          "scorePct": 100
+        }
+      ],
+      "actions": [
+        {
+          "ref": "CS-09",
+          "question": "Written HazCom Program in place",
+          "criticality": "🔴 CRITICAL — #2 Cited",
+          "section": "Chemical Safety",
+          "status": "2026-12-30",
+          "resolutionNote": "VP to distrubute",
+          "dueDate": "2026-12-30",
+          "flaggedDate": "2026-12-16"
+        },
+        {
+          "ref": "CS-12",
+          "question": "Full PPE at chemical dispensing stations",
+          "criticality": "🔴 CRITICAL — Full PPE",
+          "section": "Chemical Safety",
+          "status": "2026-12-30",
+          "resolutionNote": "Add apron, goggles, gloves",
+          "dueDate": "2026-12-30",
+          "flaggedDate": "2026-12-16"
+        },
+        {
+          "ref": "TD-04",
+          "question": "HazCom training annually",
+          "criticality": "🔴 CRITICAL — #2 Cited",
+          "section": "Training & Docs",
+          "status": "2026-12-30",
+          "resolutionNote": "To be implemented",
+          "dueDate": "2026-12-30",
+          "flaggedDate": "2026-12-16"
+        },
+        {
+          "ref": "CS-09",
+          "question": "Written HazCom Program in place",
+          "criticality": "🔴 CRITICAL — #2 Cited",
+          "section": "Chemical Safety",
+          "status": "Open",
+          "resolutionNote": "No",
+          "dueDate": "2026-12-30",
+          "flaggedDate": "2026-12-16"
+        },
+        {
+          "ref": "EP-01",
+          "question": "Written EAP in place (TSC own, independent of client) and current",
+          "criticality": "🔴 CRITICAL — Required",
+          "section": "Emergency Prep",
+          "status": "Open",
+          "resolutionNote": "Yes",
+          "dueDate": "2026-12-30",
+          "flaggedDate": "2026-12-16"
+        },
+        {
+          "ref": "TD-02",
+          "question": "Orientation: hazcom, PPE, emergency procedures",
+          "criticality": "🔴 CRITICAL — Content",
+          "section": "Training & Docs",
+          "status": "Open",
+          "resolutionNote": "No",
+          "dueDate": "2026-12-30",
+          "flaggedDate": "2026-12-16"
+        },
+        {
+          "ref": "TD-04",
+          "question": "HazCom training annually",
+          "criticality": "🔴 CRITICAL — #2 Cited",
+          "section": "Training & Docs",
+          "status": "Open",
+          "resolutionNote": "Yes",
+          "dueDate": "2026-12-30",
+          "flaggedDate": "2026-12-16"
+        },
+        {
+          "ref": "TD-05",
+          "question": "BBP training annually",
+          "criticality": "🔴 CRITICAL — Annual",
+          "section": "Training & Docs",
+          "status": "Open",
+          "resolutionNote": "Yes",
+          "dueDate": "2026-12-30",
+          "flaggedDate": "2026-12-16"
+        }
+      ],
+      "resolvedActions": [],
+      "naItems": [
+        {
+          "ref": "CS-05",
+          "question": "Eye wash within 10 sec of chemical areas",
+          "section": "Chemical Safety",
+          "reason": "Resort responsibility, not brand standard"
+        },
+        {
+          "ref": "HK-16",
+          "question": "Found sharps/biohazards reported/handled correctly",
+          "section": "Housekeeping",
+          "reason": "Resort responsibility, not brand standard"
         },
         {
           "ref": "KS-23",
