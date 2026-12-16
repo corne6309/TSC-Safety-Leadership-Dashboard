@@ -41,6 +41,8 @@ body{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;backgrou
   #sidebar button{width:auto;flex:1;min-width:130px;text-align:center}
 }
 
+/* Held for version 2 (opens Jan 4, 2027): remove the class v2-hold from an item to bring it back. */
+.v2-hold{display:none!important}
 .kpi-row{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:14px;margin-bottom:20px}
 .kpi-card{background:#fff;border-radius:14px;padding:18px 20px;box-shadow:0 1px 6px rgba(0,0,0,.07);border-left:4px solid #334155}
 .kpi-card.good{border-left-color:#15803d}
@@ -238,29 +240,29 @@ tr.row-later td{color:#64748b}
         <button class="nav-btn active" data-view="overview" onclick="switchView('overview')">📈 Overview</button>
         <button class="nav-btn" data-view="leaderboard" onclick="switchView('leaderboard')">🏅 Leaderboard</button>
         <button class="nav-btn" data-view="coverage" onclick="switchView('coverage')">🎯 Risk VP Audit</button>
-        <button class="nav-btn" data-view="regionalvp" onclick="switchView('regionalvp')">🧭 Regional VP Assessment</button>
+        <button class="nav-btn v2-hold" data-view="regionalvp" onclick="switchView('regionalvp')">🧭 Regional VP Assessment</button>
         <button class="nav-btn" data-view="selfassess" onclick="switchView('selfassess')">📝 Self Assessment</button>
-        <button class="nav-btn" data-view="culture" onclick="switchView('culture')">🗣️ Culture</button>
-        <button class="nav-btn" data-view="completion" onclick="switchView('completion')">✅ Submission Completion</button>
+        <button class="nav-btn v2-hold" data-view="culture" onclick="switchView('culture')">🗣️ Culture</button>
+        <button class="nav-btn v2-hold" data-view="completion" onclick="switchView('completion')">✅ Submission Completion</button>
         <button class="nav-btn" data-view="drilldown" onclick="switchView('drilldown')">🔎 Location Drill-Down</button>
         <button class="nav-btn" data-view="issues" onclick="switchView('issues')">⚠️ Top Issues</button>
         <button class="nav-btn" data-view="patterns" onclick="switchView('patterns')">🧩 Findings Patterns</button>
-        <button class="nav-btn" data-view="chronic" onclick="switchView('chronic')">🔁 Chronic Issues</button>
-        <button class="nav-btn" data-view="scorecards" onclick="switchView('scorecards')">🏆 Recognition</button>
+        <button class="nav-btn v2-hold" data-view="chronic" onclick="switchView('chronic')">🔁 Chronic Issues</button>
         <button class="nav-btn" data-view="comparison" onclick="switchView('comparison')">🔍 Assessment Comparison</button>
-        <button class="nav-btn" data-view="lagtime" onclick="switchView('lagtime')">⏱️ Action Item Lag &amp; Overdue</button>
-        <button class="nav-btn" data-view="packet" onclick="switchView('packet')">🖨️ Meeting Packet</button>
+        <button class="nav-btn" data-view="scorecards" onclick="switchView('scorecards')">🏆 Recognition</button>
+        <button class="nav-btn v2-hold" data-view="lagtime" onclick="switchView('lagtime')">⏱️ Action Item Lag &amp; Overdue</button>
+        <button class="nav-btn v2-hold" data-view="packet" onclick="switchView('packet')">🖨️ Meeting Packet</button>
       </div>
 
       <div id="mainContent">
         <div class="view-panel active" id="view-overview">
           <div class="section" style="border-left:4px solid #1e3a8a">
             <h2>🎯 Risk VP Compliance <span style="font-size:10px;font-weight:700;background:#dbeafe;color:#1e3a8a;padding:2px 8px;border-radius:10px;margin-left:6px;vertical-align:middle">INDEPENDENTLY VERIFIED</span></h2>
-            <div class="desc">The VP of Risk &amp; Safety's own in-person and virtual audits — the highest-confidence compliance measure, since it's independently conducted, not self-reported.</div>
+            <div class="desc">The VP of Risk &amp; Safety's own in-person and virtual audits — the highest-confidence compliance measure, since it's independently conducted, not self-reported. Risk VP audits are annual, so this shows the whole year: the bold bar is the in-person average on the Average Compliance card, and virtual audits are shown separately. Regions below are in-person averages.</div>
             <div id="riskVpTrendChart" style="margin-bottom:14px"></div>
             <div id="riskVpRegionChart"></div>
           </div>
-          <div class="section" style="border-left:4px solid #0e7490">
+          <div class="section v2-hold" style="border-left:4px solid #0e7490">
             <h2>🧭 Regional VP Verification</h2>
             <div class="desc">Spot-Check follow-ups on the Risk VP's prior findings — this measures how well findings get resolved, a different signal from a compliance score.</div>
             <div id="spotCheckResolutionRate" style="margin-bottom:14px"></div>
@@ -409,7 +411,7 @@ tr.row-later td{color:#64748b}
 
         <div class="view-panel" id="view-issues">
           <div class="section">
-            <h2>⚠️ Top Recurring Safety Issues — Overall</h2>
+            <h2>⚠️ Top 10 Recurring Safety Issues — Overall</h2>
             <div class="desc">Most frequent findings from Risk VP audits specifically — patterns worth addressing company-wide. Self-Assessment and Regional VP findings aren't included here, since this is meant to reflect independently verified issues, not self-reported or follow-up ones.</div>
             <div class="tbl-wrap"><table id="issuesList"></table></div>
           </div>
@@ -422,7 +424,7 @@ tr.row-later td{color:#64748b}
 
         <div class="view-panel" id="view-patterns">
           <div class="section">
-            <h2>🧩 Systemic Clusters — Findings That Fail Together</h2>
+            <h2>🧩 Top 10 Systemic Clusters — Findings That Fail Together</h2>
             <div class="desc">Pairs of Risk VP findings that keep showing up in the same audit — this points at one underlying program gap (e.g. Emergency Prep documentation) rather than several unrelated ones, and is worth fixing as a single initiative rather than item by item.</div>
             <div id="findingsClusters"></div>
           </div>
@@ -982,9 +984,8 @@ function currentAndPreviousQuarter(){
 function renderDashboard(){
   const subs = filteredSubmissions();
   renderKPIs(subs);
-  renderTrendChart(subs.filter(s=>s.sourceTool==='Risk VP Audit'), 'riskVpTrendChart', 'audit');
+  renderRiskVpYear();
   renderSpotCheckResolutionRate(subs);
-  renderRegionChart(subs.filter(s=>s.sourceTool==='Risk VP Audit'), 'riskVpRegionChart', 'Risk VP Audit');
   renderRegionChart(subs.filter(s=>s.auditFormat==='spot-check'), 'spotCheckRegionChart', 'Regional VP Assessment', true);
   renderTrendChart(subs.filter(s=>s.sourceTool==='Self-Assessment'), 'selfAssessTrendChart', 'self-assessment');
   renderRegionChart(subs.filter(s=>s.sourceTool==='Self-Assessment'), 'selfAssessRegionChart', 'Self-Assessment');
@@ -1053,11 +1054,11 @@ function renderKPIs(subs){
 
   const kpis = [
     (function(vy){ return {v:vy.avgFull!=null?vy.avgFull+'%':'—', l:'Risk VP Average Compliance', cls:vy.avgFull!=null?scoreClass(vy.avgFull):'', sub:'<b>'+vy.covered.length+' of '+vy.expected.length+' locations audited in '+vy.year+'</b> ('+vy.pct+'%)<br>'+vpDoneInQuarterLine(vy)+'In person '+vy.full.length+' · Virtual '+vy.virt.length+' · latest audit per location'+vpOpeningLine(vy)}; })(vpAnnualLite()),
-    {v:regionalVpCoveragePct+'%', l:'Regional VP Coverage', cls:regionalVpCoveragePct>=80?'good':regionalVpCoveragePct>=50?'warn':'bad', sub:regionalVpCoveredIds.size+' of '+relevantLocIds.size+' locations'},
+    {v:regionalVpCoveragePct+'%', l:'Regional VP Coverage', cls:regionalVpCoveragePct>=80?'good':regionalVpCoveragePct>=50?'warn':'bad', sub:regionalVpCoveredIds.size+' of '+relevantLocIds.size+' locations', hold:true},
     {v:completionPct+'%', l:'Self-Assessment Completion', cls:completionPct>=80?'good':completionPct>=50?'warn':'bad', sub:saCardSub(saQ,saLocs,submittedIds,lateSelfIds)},
     {v:totalNo, l:'Open Findings', cls:totalNo===0?'good':totalNo<10?'warn':'bad', sub:'across all submitted audits'}
   ];
-  document.getElementById('kpiRow').innerHTML = kpis.map(k=>
+  document.getElementById('kpiRow').innerHTML = kpis.filter(k=>!k.hold).map(k=>
     '<div class="kpi-card '+k.cls+'"><div class="v">'+k.v+'</div><div class="l">'+k.l+'</div><div class="sub">'+k.sub+'</div></div>'
   ).join('');
 }
@@ -1076,6 +1077,39 @@ function renderTrendChart(subs, elId, unitLabel){
     return {label:q, value:avg, count:scores.length, onclick:"showTrendDrawer('"+q+"','"+sourceToolForDrawer+"')"};
   });
   renderLineChart(elId, points, {color:unitLabel==='self-assessment'?'#94a3b8':'#1e3a8a', emptyMessage:'Not enough data yet — need audits from at least one quarter.'});
+}
+// ═══ RISK VP COMPLIANCE, WHOLE-YEAR VIEW (Overview) ═══
+// Risk VP audits are annual, so this chart always shows the whole year and uses the same latest-audit-per-location
+// rule as the Risk VP Average Compliance card. The bold bar is the in-person average (virtual audits are shown, not averaged).
+// A selected quarter only highlights its own rows.
+function renderRiskVpYear(){
+  const trend=document.getElementById('riskVpTrendChart'), reg=document.getElementById('riskVpRegionChart');
+  if(!trend||!reg) return;
+  const vy=vpAnnualLite();
+  if(!vy.lat.length){ trend.innerHTML='<div class="no-selection">No Risk VP audits filed for '+vy.year+' yet.</div>'; reg.innerHTML=''; return; }
+  const selQ=document.getElementById('quarterFilter').value;
+  const avgOf=a=>Math.round(a.reduce((t,s)=>t+s.score,0)/a.length);
+  const yr=vy.avgFull;
+  const mark=yr==null?'':'<div title="'+vy.year+' in-person average '+yr+'%" style="position:absolute;top:0;bottom:0;left:'+yr+'%;border-left:2px dashed #0f172a"></div>';
+  const row=(label,list,virtual,click,quarter,bold)=>{
+    const pct=avgOf(list), dim=(selQ&&selQ!=='__all__'&&quarter&&quarter!==selQ)?'opacity:.4;':'';
+    const fill=virtual?'background:repeating-linear-gradient(45deg,#94a3b8 0 6px,#64748b 6px 12px)':'';
+    return '<div class="bar-row"'+(click?' style="cursor:pointer;'+dim+'" onclick="'+click+'"':' style="'+dim+(bold?'margin-top:12px;padding-top:10px;border-top:2px solid #0f172a':'')+'"')+'>'
+      +'<div class="bar-label"'+(bold?' style="font-weight:800;color:#0f172a"':'')+'>'+label+'</div>'
+      +'<div class="bar-track"'+(bold?' style="height:28px"':'')+'><div class="bar-fill '+barClass(pct)+'" style="width:'+pct+'%;'+fill+'"><span>'+pct+'% ('+list.length+')</span></div>'+mark+'</div></div>';
+  };
+  const qs=[...new Set(vy.lat.map(s=>s.quarter))].sort((a,b)=>quarterSortKey(a)-quarterSortKey(b));
+  let h='';
+  qs.forEach(q=>{
+    const inP=vy.full.filter(s=>s.quarter===q), vir=vy.virt.filter(s=>s.quarter===q);
+    const click="showTrendDrawer('"+q+"','Risk VP Audit')";
+    if(inP.length) h+=row(xH(q),inP,false,click,q,false);
+    if(vir.length) h+=row(xH(q)+' · virtual',vir,true,click,q,false);
+  });
+  if(vy.full.length) h+=row(vy.year+' average',vy.full,false,null,null,true);
+  h+='<div style="margin-top:8px;font-size:11.5px;color:#475569"><b>'+vy.covered.length+' of '+vy.expected.length+' locations audited in '+vy.year+'</b> · '+vy.full.length+' in person (averaged) · '+vy.virt.length+' virtual (shown, not averaged). The bold bar and dashed line are the '+vy.year+' in-person average. Each location counts once, at its latest audit. When a quarter is selected, the other quarters fade; choose All Quarters to see them evenly.</div>';
+  trend.innerHTML=h;
+  renderRegionChart(vy.full,'riskVpRegionChart','Risk VP Audit');
 }
 function renderSpotCheckResolutionRate(subs){
   const spotChecks=subs.filter(s=>s.auditFormat==='spot-check');
@@ -1361,7 +1395,7 @@ function renderFindingsClusters(){
     }
   });
   // Co-occurring at least twice — a single shared audit isn't yet a pattern, just a coincidence.
-  const pairs = Object.values(pairCounts).filter(p=>p.count>=2).sort((a,b)=>b.count-a.count).slice(0,15);
+  const pairs = Object.values(pairCounts).filter(p=>p.count>=2).sort((a,b)=>b.count-a.count).slice(0,10);
   const el = document.getElementById('findingsClusters');
   if(!pairs.length){ el.innerHTML = '<div class="no-selection">Not enough data yet — need the same pair of findings to repeat across multiple audits before a pattern is meaningful.</div>'; return; }
   el.innerHTML = pairs.map(p=>
@@ -1417,10 +1451,11 @@ function renderQuickWinFinder(){
 
   function group(title, items, bg, text){
     if(!items.length) return '';
-    return '<div class="qw-group-title">'+title+'</div>' + items.map(f=>
+    const more = items.length>5 ? '<div class="lb-meta" style="margin:2px 0 8px 4px">Top 5 of '+items.length+' shown</div>' : '';
+    return '<div class="qw-group-title">'+title+'</div>' + items.slice(0,5).map(f=>
       '<div class="issue-row"><div class="issue-count" style="background:'+bg+';color:'+text+'">'+f.locCount+'</div>'
       +'<div class="issue-text">['+xH(f.ref)+'] '+xH(f.question)+' <span class="lb-meta">'+xH(f.tier)+'</span></div></div>'
-    ).join('');
+    ).join('') + more;
   }
   const html = group('🎯 Quick Win — widespread, not Critical', quickWin, '#dcfce7', '#15803d')
     + group('🚨 Urgent &amp; widespread — widespread AND Critical', urgent, '#fee2e2', '#b91c1c')
@@ -1510,7 +1545,9 @@ function renderIssuesList(subs){
     });
   });
   const all = Object.values(counts);
-  const sorted = applySorting(all, 'issues').slice(0,20);
+  // Top 10 by count (ties: more serious first), then the column sort only reorders those 10
+  const top10 = [...all].sort((a,b)=>b.count-a.count||severityWeight(b.criticality)-severityWeight(a.criticality)||String(a.ref).localeCompare(String(b.ref))).slice(0,10);
+  const sorted = applySorting(top10, 'issues');
   const th=(col,label)=>'<th class="sortable'+(sortState.issues.col===col?' active':'')+'" onclick="sortTable(\'issues\',\''+col+'\')">'+label+sortArrow('issues',col)+'</th>';
   if(!all.length){ document.getElementById('issuesList').innerHTML = '<tbody><tr><td style="text-align:center;color:#94a3b8;padding:16px">No findings recorded for the current filter — great news.</td></tr></tbody>'; return; }
   document.getElementById('issuesList').innerHTML =
