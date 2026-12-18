@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-16T21:11:55.278Z",
-  "generatedAtDisplay": "12/16/2026, 2:11:55 PM",
+  "generatedAt": "2026-12-18T20:39:50.140Z",
+  "generatedAtDisplay": "12/18/2026, 1:39:50 PM",
   "locations": [
     {
       "id": "1005",
@@ -13328,6 +13328,414 @@
           "ref": "CS-14",
           "question": "Eye wash weekly inspection checklist",
           "section": "Chemical Safety",
+          "reason": "Resort responsibility, not brand standard"
+        }
+      ]
+    },
+    {
+      "unitId": "1070",
+      "name": "Sams Town Shreveport",
+      "region": "Central",
+      "state": "LA",
+      "quarter": "Q4 2026",
+      "completedBy": "ZAWAUNYKA WASHINGTON",
+      "score": 89,
+      "yes": 66,
+      "no": 8,
+      "na": 8,
+      "sourceTool": "Self-Assessment",
+      "auditType": "",
+      "auditDate": "2026-11-28",
+      "auditDateBy": "",
+      "auditKind": "",
+      "reauditOf": "",
+      "reauditReason": "",
+      "auditFormat": "full",
+      "followingUpOn": "",
+      "baselinePct": null,
+      "narrative": "",
+      "finalizedOn": "",
+      "late": false,
+      "daysLate": null,
+      "lateBasis": "audit date on the form",
+      "basis": "",
+      "description": "",
+      "reportDate": "",
+      "hasPhoto": false,
+      "sectionBreakdown": [
+        {
+          "section": "General Safety",
+          "total": 18,
+          "yes": 15,
+          "no": 1,
+          "na": 2,
+          "scorePct": 94
+        },
+        {
+          "section": "Chemical Safety",
+          "total": 14,
+          "yes": 10,
+          "no": 4,
+          "na": 0,
+          "scorePct": 71
+        },
+        {
+          "section": "Emergency Prep",
+          "total": 13,
+          "yes": 6,
+          "no": 2,
+          "na": 5,
+          "scorePct": 75
+        },
+        {
+          "section": "Training & Docs",
+          "total": 16,
+          "yes": 16,
+          "no": 0,
+          "na": 0,
+          "scorePct": 100
+        },
+        {
+          "section": "Housekeeping",
+          "total": 21,
+          "yes": 19,
+          "no": 1,
+          "na": 1,
+          "scorePct": 95
+        }
+      ],
+      "actions": [
+        {
+          "ref": "GS-09",
+          "question": "Closed-toe non-slip footwear worn",
+          "criticality": "🔴 CRITICAL — Observable",
+          "section": "General Safety",
+          "status": "Open",
+          "resolutionNote": "Some team members are not in compliance with this standard. Money is an issue. All team members are aware of this standard and have been given until January 1, 2027 to comply or they will not be allowed to work",
+          "dueDate": "2026-12-12",
+          "flaggedDate": "2026-11-28"
+        },
+        {
+          "ref": "CS-07",
+          "question": "Nitrile gloves (not vinyl) for cleaning",
+          "criticality": "🟠 HIGH — Observation",
+          "section": "Chemical Safety",
+          "status": "Open",
+          "resolutionNote": "Property provides gloves",
+          "dueDate": "2026-12-19",
+          "flaggedDate": "2026-11-28"
+        },
+        {
+          "ref": "CS-12",
+          "question": "Full PPE at chemical dispensing stations",
+          "criticality": "🔴 CRITICAL — Full PPE",
+          "section": "Chemical Safety",
+          "status": "Open",
+          "resolutionNote": "We do not have goggles",
+          "dueDate": "2026-12-12",
+          "flaggedDate": "2026-11-28"
+        },
+        {
+          "ref": "CS-13",
+          "question": "Pigmats at chemical storage/dispensing",
+          "criticality": "🟠 HIGH — Spill Prevention",
+          "section": "Chemical Safety",
+          "status": "Open",
+          "resolutionNote": "Not currently provided",
+          "dueDate": "2026-12-19",
+          "flaggedDate": "2026-11-28"
+        },
+        {
+          "ref": "CS-14",
+          "question": "Eye wash weekly inspection checklist",
+          "criticality": "🔴 CRITICAL — Maintenance",
+          "section": "Chemical Safety",
+          "status": "Open",
+          "resolutionNote": "WAS NOT AWARE THAT I NEEDED THIS",
+          "dueDate": "2026-12-12",
+          "flaggedDate": "2026-11-28"
+        },
+        {
+          "ref": "EP-01",
+          "question": "Written EAP in place (TSC own, independent of client) and current",
+          "criticality": "🔴 CRITICAL — Required",
+          "section": "Emergency Prep",
+          "status": "Open",
+          "resolutionNote": "DO NOT HAVE A TSC EAP FOR THIS PROPERTY",
+          "dueDate": "2026-12-12",
+          "flaggedDate": "2026-11-28"
+        },
+        {
+          "ref": "EP-02",
+          "question": "EAP includes evac routes/assembly points",
+          "criticality": "🔴 CRITICAL — Life Safety",
+          "section": "Emergency Prep",
+          "status": "Open",
+          "resolutionNote": "DO NOT HAVE THIS",
+          "dueDate": "2026-12-12",
+          "flaggedDate": "2026-11-28"
+        },
+        {
+          "ref": "HK-21",
+          "question": "Non-slip footwear worn by all HK employees",
+          "criticality": "🔴 CRITICAL — Observable",
+          "section": "Housekeeping",
+          "status": "Open",
+          "resolutionNote": "WE HAVE SOME TEAM MEMBERS THAT ARE NOT YET IN COMPLIANCE",
+          "dueDate": "2026-12-12",
+          "flaggedDate": "2026-11-28"
+        }
+      ],
+      "resolvedActions": [],
+      "naItems": [
+        {
+          "ref": "GS-06",
+          "question": "Electrical panels 36\" clearance",
+          "section": "General Safety",
+          "reason": "Resort responsibility, not brand standard"
+        },
+        {
+          "ref": "GS-13",
+          "question": "Proper signage displayed (safety signs, no smoking)",
+          "section": "General Safety",
+          "reason": "Resort responsibility, not brand standard"
+        },
+        {
+          "ref": "EP-04",
+          "question": "Exit routes marked with illuminated EXIT signs, unobstructed and well-lit",
+          "section": "Emergency Prep",
+          "reason": "Resort responsibility, not brand standard"
+        },
+        {
+          "ref": "EP-09",
+          "question": "Fire prevention plan documented",
+          "section": "Emergency Prep",
+          "reason": "Resort responsibility, not brand standard"
+        },
+        {
+          "ref": "EP-10",
+          "question": "Fire extinguishers properly mounted, unobstructed, with current monthly inspection tags",
+          "section": "Emergency Prep",
+          "reason": "Resort responsibility, not brand standard"
+        },
+        {
+          "ref": "EP-11",
+          "question": "Employees trained on extinguisher use",
+          "section": "Emergency Prep",
+          "reason": "Resort responsibility, not brand standard"
+        },
+        {
+          "ref": "EP-12",
+          "question": "Evacuation drills conducted annually",
+          "section": "Emergency Prep",
+          "reason": "Resort responsibility, not brand standard"
+        },
+        {
+          "ref": "HK-17",
+          "question": "Lint traps cleaned regularly and documented",
+          "section": "Housekeeping",
+          "reason": "Area not present at this property"
+        }
+      ]
+    },
+    {
+      "unitId": "9028",
+      "name": "Riverside Hospital",
+      "region": "West",
+      "state": "CA",
+      "quarter": "Q4 2026",
+      "completedBy": "Aaron McCullough",
+      "score": 88,
+      "yes": 72,
+      "no": 10,
+      "na": 4,
+      "sourceTool": "Self-Assessment",
+      "auditType": "",
+      "auditDate": "2026-12-17",
+      "auditDateBy": "",
+      "auditKind": "",
+      "reauditOf": "",
+      "reauditReason": "",
+      "auditFormat": "full",
+      "followingUpOn": "",
+      "baselinePct": null,
+      "narrative": "",
+      "finalizedOn": "2026-12-17",
+      "late": false,
+      "daysLate": null,
+      "lateBasis": "finalize date",
+      "basis": "",
+      "description": "",
+      "reportDate": "",
+      "hasPhoto": false,
+      "sectionBreakdown": [
+        {
+          "section": "General Safety",
+          "total": 18,
+          "yes": 17,
+          "no": 0,
+          "na": 1,
+          "scorePct": 100
+        },
+        {
+          "section": "Chemical Safety",
+          "total": 14,
+          "yes": 9,
+          "no": 3,
+          "na": 2,
+          "scorePct": 75
+        },
+        {
+          "section": "Emergency Prep",
+          "total": 13,
+          "yes": 12,
+          "no": 1,
+          "na": 0,
+          "scorePct": 92
+        },
+        {
+          "section": "Training & Docs",
+          "total": 16,
+          "yes": 11,
+          "no": 5,
+          "na": 0,
+          "scorePct": 69
+        },
+        {
+          "section": "Kitchen/Stewarding",
+          "total": 25,
+          "yes": 23,
+          "no": 1,
+          "na": 1,
+          "scorePct": 96
+        }
+      ],
+      "actions": [
+        {
+          "ref": "CS-05",
+          "question": "Eye wash within 10 sec of chemical areas",
+          "criticality": "🔴 CRITICAL — Life Safety",
+          "section": "Chemical Safety",
+          "status": "Open",
+          "resolutionNote": "Alan ordered eye wash. VP audit 12/15: buy 2 bottle eyewash stations for storage/distribution area. Target 12/29/2026",
+          "dueDate": "2026-12-31",
+          "flaggedDate": "2026-12-17"
+        },
+        {
+          "ref": "CS-09",
+          "question": "Written HazCom Program in place",
+          "criticality": "🔴 CRITICAL — #2 Cited",
+          "section": "Chemical Safety",
+          "status": "Open",
+          "resolutionNote": "",
+          "dueDate": "2026-12-31",
+          "flaggedDate": "2026-12-17"
+        },
+        {
+          "ref": "CS-12",
+          "question": "Full PPE at chemical dispensing stations",
+          "criticality": "🔴 CRITICAL — Full PPE",
+          "section": "Chemical Safety",
+          "status": "Open",
+          "resolutionNote": "Alan ordered aprons, goggle, gloves. VP audit 12/15: add goggles, apron, gloves. Target 12/29/2026",
+          "dueDate": "2026-12-31",
+          "flaggedDate": "2026-12-17"
+        },
+        {
+          "ref": "EP-01",
+          "question": "Written EAP in place (TSC own, independent of client) and current",
+          "criticality": "🔴 CRITICAL — Required",
+          "section": "Emergency Prep",
+          "status": "Open",
+          "resolutionNote": "Don't know what that is",
+          "dueDate": "2026-12-31",
+          "flaggedDate": "2026-12-17"
+        },
+        {
+          "ref": "TD-02",
+          "question": "Orientation: hazcom, PPE, emergency procedures",
+          "criticality": "🔴 CRITICAL — Content",
+          "section": "Training & Docs",
+          "status": "Open",
+          "resolutionNote": "Per VP audit 12/15: orientation not completed; to be confirmed by location",
+          "dueDate": "2026-12-31",
+          "flaggedDate": "2026-12-17"
+        },
+        {
+          "ref": "TD-04",
+          "question": "HazCom training annually",
+          "criticality": "🔴 CRITICAL — #2 Cited",
+          "section": "Training & Docs",
+          "status": "Open",
+          "resolutionNote": "VP audit 12/15: to be implemented Q1 2027",
+          "dueDate": "2026-12-31",
+          "flaggedDate": "2026-12-17"
+        },
+        {
+          "ref": "TD-06",
+          "question": "Training records with dates/signatures",
+          "criticality": "🟠 HIGH — Documentation",
+          "section": "Training & Docs",
+          "status": "Open",
+          "resolutionNote": "",
+          "dueDate": "2027-01-07",
+          "flaggedDate": "2026-12-17"
+        },
+        {
+          "ref": "TD-08",
+          "question": "Incident reporting procedures documented (Redbook)",
+          "criticality": "🔴 CRITICAL — Recordkeeping",
+          "section": "Training & Docs",
+          "status": "Open",
+          "resolutionNote": "I don't have a redbook",
+          "dueDate": "2026-12-31",
+          "flaggedDate": "2026-12-17"
+        },
+        {
+          "ref": "TD-15",
+          "question": "Discuss Claims GB: Review claims with team",
+          "criticality": "🟠 HIGH — Risk Awareness",
+          "section": "Training & Docs",
+          "status": "Open",
+          "resolutionNote": "",
+          "dueDate": "2027-01-07",
+          "flaggedDate": "2026-12-17"
+        },
+        {
+          "ref": "KS-07",
+          "question": "Chemical dispensers properly functioning",
+          "criticality": "🟠 HIGH",
+          "section": "Kitchen/Stewarding",
+          "status": "Open",
+          "resolutionNote": "",
+          "dueDate": "2027-01-07",
+          "flaggedDate": "2026-12-17"
+        }
+      ],
+      "resolvedActions": [],
+      "naItems": [
+        {
+          "ref": "GS-11",
+          "question": "Biohazard supplies stocked (red bags, sharps, BBP kits)",
+          "section": "General Safety",
+          "reason": "Resort responsibility, not brand standard"
+        },
+        {
+          "ref": "CS-06",
+          "question": "Flammable chemicals in approved cabinet (if applicable)",
+          "section": "Chemical Safety",
+          "reason": "Equipment/area not present on-site"
+        },
+        {
+          "ref": "CS-13",
+          "question": "Pigmats at chemical storage/dispensing",
+          "section": "Chemical Safety",
+          "reason": "Equipment/area not present on-site"
+        },
+        {
+          "ref": "KS-23",
+          "question": "Cut-resistant gloves for knives/sharps",
+          "section": "Kitchen/Stewarding",
           "reason": "Resort responsibility, not brand standard"
         }
       ]
