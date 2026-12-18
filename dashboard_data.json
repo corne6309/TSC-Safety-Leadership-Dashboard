@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-18T20:39:50.140Z",
-  "generatedAtDisplay": "12/18/2026, 1:39:50 PM",
+  "generatedAt": "2026-12-18T20:44:52.593Z",
+  "generatedAtDisplay": "12/18/2026, 1:44:52 PM",
   "locations": [
     {
       "id": "1005",
@@ -13737,6 +13737,146 @@
           "question": "Cut-resistant gloves for knives/sharps",
           "section": "Kitchen/Stewarding",
           "reason": "Resort responsibility, not brand standard"
+        }
+      ]
+    },
+    {
+      "unitId": "1055",
+      "name": "Golden Nugget",
+      "region": "Central",
+      "state": "LA",
+      "quarter": "Q4 2026",
+      "completedBy": "Maritzza Odom",
+      "score": 94,
+      "yes": 75,
+      "no": 5,
+      "na": 2,
+      "sourceTool": "Self-Assessment",
+      "auditType": "",
+      "auditDate": "2026-12-10",
+      "auditDateBy": "",
+      "auditKind": "",
+      "reauditOf": "",
+      "reauditReason": "",
+      "auditFormat": "full",
+      "followingUpOn": "",
+      "baselinePct": null,
+      "narrative": "",
+      "finalizedOn": "2026-12-16",
+      "late": false,
+      "daysLate": null,
+      "lateBasis": "finalize date",
+      "basis": "",
+      "description": "",
+      "reportDate": "",
+      "hasPhoto": false,
+      "sectionBreakdown": [
+        {
+          "section": "General Safety",
+          "total": 18,
+          "yes": 17,
+          "no": 1,
+          "na": 0,
+          "scorePct": 94
+        },
+        {
+          "section": "Chemical Safety",
+          "total": 14,
+          "yes": 11,
+          "no": 2,
+          "na": 1,
+          "scorePct": 85
+        },
+        {
+          "section": "Emergency Prep",
+          "total": 13,
+          "yes": 12,
+          "no": 0,
+          "na": 1,
+          "scorePct": 100
+        },
+        {
+          "section": "Training & Docs",
+          "total": 16,
+          "yes": 16,
+          "no": 0,
+          "na": 0,
+          "scorePct": 100
+        },
+        {
+          "section": "Housekeeping",
+          "total": 21,
+          "yes": 19,
+          "no": 2,
+          "na": 0,
+          "scorePct": 90
+        }
+      ],
+      "actions": [
+        {
+          "ref": "GS-05",
+          "question": "No frayed/damaged electrical cords; damaged cords have replacement ordered and logged in Redbook",
+          "criticality": "🔴 CRITICAL — Fire/Shock",
+          "section": "General Safety",
+          "status": "In Progress",
+          "resolutionNote": "Still have Vacuums that need cords replaced and the ones that where sent last seem to be off brand because a few had no current at all and the  ones that worked kept on burning in the area where it connects to the vacuum ",
+          "dueDate": "2026-12-24",
+          "flaggedDate": "2026-12-10"
+        },
+        {
+          "ref": "CS-08",
+          "question": "Chemical PPE at point of use Goggles/Apron/Mask/Gloves",
+          "criticality": "🟠 HIGH — Accessibility",
+          "section": "Chemical Safety",
+          "status": "In Progress",
+          "resolutionNote": "apron and big yellow gloves to be on next Amazon order",
+          "dueDate": "2026-12-31",
+          "flaggedDate": "2026-12-10"
+        },
+        {
+          "ref": "CS-13",
+          "question": "Pigmats at chemical storage/dispensing",
+          "criticality": "🟠 HIGH — Spill Prevention",
+          "section": "Chemical Safety",
+          "status": "In Progress",
+          "resolutionNote": "pigmats will be also on next Amazon Order",
+          "dueDate": "2026-12-31",
+          "flaggedDate": "2026-12-10"
+        },
+        {
+          "ref": "HK-01",
+          "question": "Carts properly loaded, not overloaded",
+          "criticality": "🟠 HIGH",
+          "section": "Housekeeping",
+          "status": "In Progress",
+          "resolutionNote": "GRA  continue to over load carts, next to add sign sheet for employee record that they where train on proper cart loaded. ",
+          "dueDate": "2026-12-31",
+          "flaggedDate": "2026-12-10"
+        },
+        {
+          "ref": "HK-21",
+          "question": "Non-slip footwear worn by all HK employees",
+          "criticality": "🔴 CRITICAL — Observable",
+          "section": "Housekeeping",
+          "status": "In Progress",
+          "resolutionNote": "we are at about  90 percent on the  people wearing nonslips",
+          "dueDate": "2026-12-24",
+          "flaggedDate": "2026-12-10"
+        }
+      ],
+      "resolvedActions": [],
+      "naItems": [
+        {
+          "ref": "CS-06",
+          "question": "Flammable chemicals in approved cabinet (if applicable)",
+          "section": "Chemical Safety",
+          "reason": "Service not provided by TSC at this location"
+        },
+        {
+          "ref": "EP-01",
+          "question": "Written EAP in place (TSC own, independent of client) and current",
+          "section": "Emergency Prep",
+          "reason": "we only have the  clients "
         }
       ]
     }
