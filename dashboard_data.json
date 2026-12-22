@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-21T23:10:17.668Z",
-  "generatedAtDisplay": "12/21/2026, 4:10:17 PM",
+  "generatedAt": "2026-12-22T14:37:34.099Z",
+  "generatedAtDisplay": "12/22/2026, 7:37:34 AM",
   "locations": [
     {
       "id": "1005",
@@ -14211,6 +14211,391 @@
           "question": "Flammable chemicals in approved cabinet (if applicable)",
           "section": "Chemical Safety",
           "reason": "Equipment/area not present on-site"
+        }
+      ]
+    },
+    {
+      "unitId": "1089",
+      "name": "Wind Creek Casino",
+      "region": "East",
+      "state": "PA",
+      "quarter": "Q4 2026",
+      "completedBy": "Michelle Santos",
+      "score": 95,
+      "yes": 106,
+      "no": 6,
+      "na": 37,
+      "sourceTool": "Self-Assessment",
+      "auditType": "",
+      "auditDate": "2026-09-16",
+      "auditDateBy": "",
+      "auditKind": "",
+      "reauditOf": "",
+      "reauditReason": "",
+      "auditFormat": "full",
+      "followingUpOn": "",
+      "baselinePct": null,
+      "narrative": "",
+      "finalizedOn": "2026-12-22",
+      "late": false,
+      "daysLate": null,
+      "lateBasis": "finalize date",
+      "basis": "",
+      "description": "",
+      "reportDate": "",
+      "hasPhoto": false,
+      "sectionBreakdown": [
+        {
+          "section": "General Safety",
+          "total": 18,
+          "yes": 18,
+          "no": 0,
+          "na": 0,
+          "scorePct": 100
+        },
+        {
+          "section": "Chemical Safety",
+          "total": 14,
+          "yes": 11,
+          "no": 3,
+          "na": 0,
+          "scorePct": 79
+        },
+        {
+          "section": "Emergency Prep",
+          "total": 13,
+          "yes": 12,
+          "no": 1,
+          "na": 0,
+          "scorePct": 92
+        },
+        {
+          "section": "Training & Docs",
+          "total": 16,
+          "yes": 15,
+          "no": 1,
+          "na": 0,
+          "scorePct": 94
+        },
+        {
+          "section": "Housekeeping",
+          "total": 21,
+          "yes": 19,
+          "no": 0,
+          "na": 1,
+          "scorePct": 100
+        },
+        {
+          "section": "EVS",
+          "total": 24,
+          "yes": 14,
+          "no": 1,
+          "na": 9,
+          "scorePct": 93
+        },
+        {
+          "section": "Public Areas",
+          "total": 19,
+          "yes": 17,
+          "no": 0,
+          "na": 2,
+          "scorePct": 100
+        },
+        {
+          "section": "Kitchen/Stewarding",
+          "total": 25,
+          "yes": 0,
+          "no": 0,
+          "na": 25,
+          "scorePct": null
+        }
+      ],
+      "actions": [
+        {
+          "ref": "CS-09",
+          "question": "Written HazCom Program in place",
+          "criticality": "🔴 CRITICAL — #2 Cited",
+          "section": "Chemical Safety",
+          "status": "In Progress",
+          "resolutionNote": "client is working on the HazCom program",
+          "dueDate": "2026-09-30",
+          "flaggedDate": "2026-09-16"
+        },
+        {
+          "ref": "CS-13",
+          "question": "Pigmats at chemical storage/dispensing",
+          "criticality": "🟠 HIGH — Spill Prevention",
+          "section": "Chemical Safety",
+          "status": "In Progress",
+          "resolutionNote": "Working on it Client will provide",
+          "dueDate": "2026-10-07",
+          "flaggedDate": "2026-09-16"
+        },
+        {
+          "ref": "EP-11",
+          "question": "Employees trained on extinguisher use",
+          "criticality": "🟠 HIGH — Annual Req",
+          "section": "Emergency Prep",
+          "status": "In Progress",
+          "resolutionNote": "We need to set a training for this.",
+          "dueDate": "2026-10-07",
+          "flaggedDate": "2026-09-16"
+        },
+        {
+          "ref": "TD-04",
+          "question": "HazCom training annually",
+          "criticality": "🔴 CRITICAL — #2 Cited",
+          "section": "Training & Docs",
+          "status": "In Progress",
+          "resolutionNote": "We never had this training before. implementing by client",
+          "dueDate": "2026-09-30",
+          "flaggedDate": "2026-09-16"
+        },
+        {
+          "ref": "EV-19",
+          "question": "Waste segregation training completed",
+          "criticality": "🟡 MEDIUM",
+          "section": "EVS",
+          "status": "In Progress",
+          "resolutionNote": "",
+          "dueDate": "2026-10-14",
+          "flaggedDate": "2026-09-16"
+        }
+      ],
+      "resolvedActions": [
+        {
+          "ref": "CS-07",
+          "question": "Nitrile gloves (not vinyl) for cleaning",
+          "criticality": "🟠 HIGH — Observation",
+          "section": "Chemical Safety",
+          "resolutionNote": "Client provides the gloves and they are vinyl",
+          "dueDate": "2026-10-07",
+          "resolvedDate": "2026-12-22",
+          "flaggedDate": "2026-09-16"
+        }
+      ],
+      "naItems": [
+        {
+          "ref": "HK-17",
+          "question": "Lint traps cleaned regularly and documented",
+          "section": "Housekeeping",
+          "reason": "Service not provided by TSC at this location"
+        },
+        {
+          "ref": "PA-14",
+          "question": "Pool chemical storage secure/labeled",
+          "section": "Public Areas",
+          "reason": "Resort responsibility, not brand standard"
+        },
+        {
+          "ref": "PA-16",
+          "question": "Loading dock organized, clean, safe",
+          "section": "Public Areas",
+          "reason": "Service not provided by TSC at this location"
+        },
+        {
+          "ref": "KS-01",
+          "question": "Kitchen floors clean, dry, grease-free",
+          "section": "Kitchen/Stewarding",
+          "reason": "WE TSC don't provide any service for the kitchens"
+        },
+        {
+          "ref": "KS-02",
+          "question": "Non-slip floor mats in good condition",
+          "section": "Kitchen/Stewarding",
+          "reason": "WE TSC don't provide any service for the kitchens"
+        },
+        {
+          "ref": "KS-03",
+          "question": "Wet floor signs during/after floor cleaning",
+          "section": "Kitchen/Stewarding",
+          "reason": "WE TSC don't provide any service for the kitchens"
+        },
+        {
+          "ref": "KS-04",
+          "question": "Floor drains clean, unclogged, maintained",
+          "section": "Kitchen/Stewarding",
+          "reason": "WE TSC don't provide any service for the kitchens"
+        },
+        {
+          "ref": "KS-05",
+          "question": "Non-slip closed-toe footwear worn",
+          "section": "Kitchen/Stewarding",
+          "reason": "WE TSC don't provide any service for the kitchens"
+        },
+        {
+          "ref": "KS-06",
+          "question": "Dishwashing area organized, hazard-free",
+          "section": "Kitchen/Stewarding",
+          "reason": "WE TSC don't provide any service for the kitchens"
+        },
+        {
+          "ref": "KS-07",
+          "question": "Chemical dispensers properly functioning",
+          "section": "Kitchen/Stewarding",
+          "reason": "WE TSC don't provide any service for the kitchens "
+        },
+        {
+          "ref": "KS-08",
+          "question": "PPE worn for hot water/chemicals (gloves, aprons)",
+          "section": "Kitchen/Stewarding",
+          "reason": "WE TSC don't provide any service for the kitchens"
+        },
+        {
+          "ref": "KS-09",
+          "question": "Broken glass/china handling procedures followed",
+          "section": "Kitchen/Stewarding",
+          "reason": "WE TSC don't provide any service for the kitchens"
+        },
+        {
+          "ref": "KS-10",
+          "question": "Proper drainage, no standing water in dishwash",
+          "section": "Kitchen/Stewarding",
+          "reason": "WE TSC don't provide any service for the kitchens"
+        },
+        {
+          "ref": "KS-11",
+          "question": "Exhaust hood filters clean",
+          "section": "Kitchen/Stewarding",
+          "reason": "WE TSC don't provide any service for the kitchens"
+        },
+        {
+          "ref": "KS-12",
+          "question": "Ventilation systems functioning properly",
+          "section": "Kitchen/Stewarding",
+          "reason": "WE TSC don't provide any service for the kitchens"
+        },
+        {
+          "ref": "KS-13",
+          "question": "Fire suppression in hood inspected (current tag)",
+          "section": "Kitchen/Stewarding",
+          "reason": "WE TSC don't provide any service for the kitchens"
+        },
+        {
+          "ref": "KS-14",
+          "question": "Grease trap area clean, (Report clogged)",
+          "section": "Kitchen/Stewarding",
+          "reason": "WE TSC don't provide any service for the kitchens"
+        },
+        {
+          "ref": "KS-15",
+          "question": "Waste/garbage areas clean, pest-free",
+          "section": "Kitchen/Stewarding",
+          "reason": "WE TSC don't provide any service for the kitchens"
+        },
+        {
+          "ref": "KS-16",
+          "question": "Recycling/waste separation followed",
+          "section": "Kitchen/Stewarding",
+          "reason": "Service not provided by TSC at this location"
+        },
+        {
+          "ref": "KS-17",
+          "question": "Dumpster/compactor area safe, accessible",
+          "section": "Kitchen/Stewarding",
+          "reason": "Service not provided by TSC at this location"
+        },
+        {
+          "ref": "KS-18",
+          "question": "Kitchen chemicals labeled",
+          "section": "Kitchen/Stewarding",
+          "reason": "Service not provided by TSC at this location"
+        },
+        {
+          "ref": "KS-19",
+          "question": "SDS accessible for all kitchen chemicals",
+          "section": "Kitchen/Stewarding",
+          "reason": "Service not provided by TSC at this location"
+        },
+        {
+          "ref": "KS-20",
+          "question": "Chemicals stored separately from food",
+          "section": "Kitchen/Stewarding",
+          "reason": "Service not provided by TSC at this location"
+        },
+        {
+          "ref": "KS-21",
+          "question": "Employees trained on kitchen chemical use",
+          "section": "Kitchen/Stewarding",
+          "reason": "Service not provided by TSC at this location"
+        },
+        {
+          "ref": "KS-22",
+          "question": "Hot surface warning signs posted",
+          "section": "Kitchen/Stewarding",
+          "reason": "Service not provided by TSC at this location"
+        },
+        {
+          "ref": "KS-23",
+          "question": "Cut-resistant gloves for knives/sharps",
+          "section": "Kitchen/Stewarding",
+          "reason": "Service not provided by TSC at this location"
+        },
+        {
+          "ref": "KS-24",
+          "question": "First aid kit accessible in kitchen",
+          "section": "Kitchen/Stewarding",
+          "reason": "Service not provided by TSC at this location"
+        },
+        {
+          "ref": "KS-25",
+          "question": "Burns treatment supplies available",
+          "section": "Kitchen/Stewarding",
+          "reason": "Service not provided by TSC at this location"
+        },
+        {
+          "ref": "EV-11",
+          "question": "Laundry equipment guarded, safety devices functional",
+          "section": "EVS",
+          "reason": "Resort responsibility, not brand standard"
+        },
+        {
+          "ref": "EV-12",
+          "question": "Laundry equipment training + emergency stops",
+          "section": "EVS",
+          "reason": "Resort responsibility, not brand standard"
+        },
+        {
+          "ref": "EV-13",
+          "question": "Laundry chemical dispensing maintained",
+          "section": "EVS",
+          "reason": "Resort responsibility, not brand standard"
+        },
+        {
+          "ref": "EV-14",
+          "question": "Laundry area ventilated, temp controlled",
+          "section": "EVS",
+          "reason": "Resort responsibility, not brand standard"
+        },
+        {
+          "ref": "EV-15",
+          "question": "Hot water/steam hazards guarded/signed",
+          "section": "EVS",
+          "reason": "Resort responsibility, not brand standard"
+        },
+        {
+          "ref": "EV-17",
+          "question": "Waste areas clean, organized, pest-free",
+          "section": "EVS",
+          "reason": "Resort responsibility, not brand standard"
+        },
+        {
+          "ref": "EV-18",
+          "question": "Proper containers for different waste streams",
+          "section": "EVS",
+          "reason": "Resort responsibility, not brand standard"
+        },
+        {
+          "ref": "EV-20",
+          "question": "Hazardous waste disposed per regulations",
+          "section": "EVS",
+          "reason": "Resort responsibility, not brand standard"
+        },
+        {
+          "ref": "EV-21",
+          "question": "Equipment inspected, maintenance logged",
+          "section": "EVS",
+          "reason": "Service not provided by TSC at this location"
         }
       ]
     }
