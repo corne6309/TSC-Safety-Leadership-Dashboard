@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-22T14:37:34.099Z",
-  "generatedAtDisplay": "12/22/2026, 7:37:34 AM",
+  "generatedAt": "2026-12-23T16:05:52.831Z",
+  "generatedAtDisplay": "12/23/2026, 9:05:52 AM",
   "locations": [
     {
       "id": "1005",
@@ -14596,6 +14596,166 @@
           "question": "Equipment inspected, maintenance logged",
           "section": "EVS",
           "reason": "Service not provided by TSC at this location"
+        }
+      ]
+    },
+    {
+      "unitId": "4173",
+      "name": "Great Wolf Lodge",
+      "region": "East",
+      "state": "CT",
+      "quarter": "Q4 2026",
+      "completedBy": "Corné Wolmarans",
+      "score": 82,
+      "yes": 14,
+      "no": 3,
+      "na": 2,
+      "sourceTool": "Risk VP Audit",
+      "auditType": "Virtual",
+      "auditDate": "2026-12-22",
+      "auditDateBy": "",
+      "auditKind": "Initial",
+      "reauditOf": "",
+      "reauditReason": "",
+      "auditFormat": "full",
+      "followingUpOn": "",
+      "baselinePct": null,
+      "narrative": "Audit completed for Great Wolf Lodge on 12/22/2026, accompanied by Fred & Chef Rob. (Conducted virtually via video call.)\n\nThis audit was conducted virtually by live video, with Fred and Chef Rob on site. Chef Rob accompanied us because of the sensitivity of walking the property with a live video stream. The session was not recorded. Observations were noted only as they were physically seen on the live video, while I guided the two participants through the areas.\n\nChef Rob assisted by pointing out some of the safety items his team takes care of. He also said they will assist TSC as best they can to bring things up to standard should there be any shortcomings.\n\nCompliance Score: 82% — Did Not Pass — Immediate Attention Required\n\nThree critical items need attention:\n- Location: place aprons, goggles and gloves at the chemical station (CS-12).\n- Risk & Safety: provide the written HazCom Program (CS-09) and the annual HazCom training, starting in Q1 2027 (TD-04).\n\nThe location is currently using the client's EAP while Risk & Safety finalizes the TSC EAP (EP-01).\nThe Risk & Safety items are corporate responsibilities and do not reflect on the location team's performance.",
+      "finalizedOn": "",
+      "late": false,
+      "daysLate": null,
+      "lateBasis": "",
+      "basis": "",
+      "description": "",
+      "reportDate": "",
+      "hasPhoto": false,
+      "sectionBreakdown": [
+        {
+          "section": "General Safety",
+          "total": 3,
+          "yes": 2,
+          "no": 0,
+          "na": 1,
+          "scorePct": 100
+        },
+        {
+          "section": "Chemical Safety",
+          "total": 4,
+          "yes": 2,
+          "no": 2,
+          "na": 0,
+          "scorePct": 50
+        },
+        {
+          "section": "Emergency Prep",
+          "total": 2,
+          "yes": 2,
+          "no": 0,
+          "na": 0,
+          "scorePct": 100
+        },
+        {
+          "section": "Training & Docs",
+          "total": 2,
+          "yes": 1,
+          "no": 1,
+          "na": 0,
+          "scorePct": 50
+        },
+        {
+          "section": "Kitchen/Stewarding",
+          "total": 8,
+          "yes": 7,
+          "no": 0,
+          "na": 1,
+          "scorePct": 100
+        }
+      ],
+      "actions": [
+        {
+          "ref": "CS-09",
+          "question": "Written HazCom Program in place",
+          "criticality": "🔴 CRITICAL — #2 Cited",
+          "section": "Chemical Safety",
+          "status": "2027-01-05",
+          "resolutionNote": "Owner: Risk & Safety (corporate). Not a location deficiency. Regional to Provide",
+          "dueDate": "2027-01-05",
+          "flaggedDate": "2026-12-22"
+        },
+        {
+          "ref": "CS-12",
+          "question": "Full PPE at chemical dispensing stations",
+          "criticality": "🔴 CRITICAL — Full PPE",
+          "section": "Chemical Safety",
+          "status": "2027-01-05",
+          "resolutionNote": "Apron, Goggles, Gloves to be placed at the chemical station OSHA compliance. Observed during walk",
+          "dueDate": "2027-01-05",
+          "flaggedDate": "2026-12-22"
+        },
+        {
+          "ref": "TD-04",
+          "question": "HazCom training annually",
+          "criticality": "🔴 CRITICAL — #2 Cited",
+          "section": "Training & Docs",
+          "status": "2027-01-05",
+          "resolutionNote": "Owner: Risk & Safety (corporate). Not a location deficiency. Annual HazCom training will commence in Q1 2027. The HazCom communication has been forwarded to the Regional VPs and needs to be implemented.",
+          "dueDate": "2027-01-05",
+          "flaggedDate": "2026-12-22"
+        },
+        {
+          "ref": "CS-09",
+          "question": "Written HazCom Program in place",
+          "criticality": "🔴 CRITICAL — #2 Cited",
+          "section": "Chemical Safety",
+          "status": "Open",
+          "resolutionNote": "No",
+          "dueDate": "2027-01-05",
+          "flaggedDate": "2026-12-22"
+        },
+        {
+          "ref": "EP-01",
+          "question": "Written EAP in place (TSC own, independent of client) and current",
+          "criticality": "🔴 CRITICAL — Required",
+          "section": "Emergency Prep",
+          "status": "Open",
+          "resolutionNote": "No",
+          "dueDate": "2027-01-05",
+          "flaggedDate": "2026-12-22"
+        },
+        {
+          "ref": "TD-02",
+          "question": "Orientation: hazcom, PPE, emergency procedures",
+          "criticality": "🔴 CRITICAL — Content",
+          "section": "Training & Docs",
+          "status": "Open",
+          "resolutionNote": "No",
+          "dueDate": "2027-01-05",
+          "flaggedDate": "2026-12-22"
+        },
+        {
+          "ref": "TD-04",
+          "question": "HazCom training annually",
+          "criticality": "🔴 CRITICAL — #2 Cited",
+          "section": "Training & Docs",
+          "status": "Open",
+          "resolutionNote": "No",
+          "dueDate": "2027-01-05",
+          "flaggedDate": "2026-12-22"
+        }
+      ],
+      "resolvedActions": [],
+      "naItems": [
+        {
+          "ref": "GS-11",
+          "question": "Biohazard supplies stocked (red bags, sharps, BBP kits)",
+          "section": "General Safety",
+          "reason": "Resort responsibility, not brand standard"
+        },
+        {
+          "ref": "KS-23",
+          "question": "Cut-resistant gloves for knives/sharps",
+          "section": "Kitchen/Stewarding",
+          "reason": "Resort responsibility, not brand standard"
         }
       ]
     }
