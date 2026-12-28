@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-23T16:05:52.831Z",
-  "generatedAtDisplay": "12/23/2026, 9:05:52 AM",
+  "generatedAt": "2026-12-28T17:40:31.585Z",
+  "generatedAtDisplay": "12/28/2026, 10:40:31 AM",
   "locations": [
     {
       "id": "1005",
@@ -14758,6 +14758,153 @@
           "reason": "Resort responsibility, not brand standard"
         }
       ]
+    },
+    {
+      "unitId": "4169",
+      "name": "1 Hotel Hanalei Bay",
+      "region": "West",
+      "state": "HI",
+      "quarter": "Q4 2026",
+      "completedBy": "Tayquan Taylor",
+      "score": 92,
+      "yes": 79,
+      "no": 7,
+      "na": 0,
+      "sourceTool": "Self-Assessment",
+      "auditType": "",
+      "auditDate": "2026-12-26",
+      "auditDateBy": "",
+      "auditKind": "",
+      "reauditOf": "",
+      "reauditReason": "",
+      "auditFormat": "full",
+      "followingUpOn": "",
+      "baselinePct": null,
+      "narrative": "",
+      "finalizedOn": "2026-12-26",
+      "late": false,
+      "daysLate": null,
+      "lateBasis": "finalize date",
+      "basis": "",
+      "description": "",
+      "reportDate": "",
+      "hasPhoto": false,
+      "sectionBreakdown": [
+        {
+          "section": "General Safety",
+          "total": 18,
+          "yes": 15,
+          "no": 3,
+          "na": 0,
+          "scorePct": 83
+        },
+        {
+          "section": "Chemical Safety",
+          "total": 14,
+          "yes": 13,
+          "no": 1,
+          "na": 0,
+          "scorePct": 93
+        },
+        {
+          "section": "Emergency Prep",
+          "total": 13,
+          "yes": 12,
+          "no": 1,
+          "na": 0,
+          "scorePct": 92
+        },
+        {
+          "section": "Training & Docs",
+          "total": 16,
+          "yes": 16,
+          "no": 0,
+          "na": 0,
+          "scorePct": 100
+        },
+        {
+          "section": "Kitchen/Stewarding",
+          "total": 25,
+          "yes": 23,
+          "no": 2,
+          "na": 0,
+          "scorePct": 92
+        }
+      ],
+      "actions": [
+        {
+          "ref": "GS-01",
+          "question": "Walking surfaces clean, dry, free from slip/trip hazards",
+          "criticality": "🔴 CRITICAL — #1 Citation",
+          "section": "General Safety",
+          "status": "Open",
+          "resolutionNote": "Floors were wet in kitchen area due to leaking sink",
+          "dueDate": "2027-01-09",
+          "flaggedDate": "2026-12-26"
+        },
+        {
+          "ref": "GS-07",
+          "question": "Extension cords not permanent wiring",
+          "criticality": "🟠 HIGH — Citation Risk",
+          "section": "General Safety",
+          "status": "Open",
+          "resolutionNote": "multiple extension cords daisy chained together due to lack of outlets in office",
+          "dueDate": "2027-01-16",
+          "flaggedDate": "2026-12-26"
+        },
+        {
+          "ref": "GS-16",
+          "question": "Labels on shelves with contents",
+          "criticality": "🟠 HIGH — Organization",
+          "section": "General Safety",
+          "status": "Open",
+          "resolutionNote": "not all shelving has labels",
+          "dueDate": "2027-01-16",
+          "flaggedDate": "2026-12-26"
+        },
+        {
+          "ref": "CS-13",
+          "question": "Pigmats at chemical storage/dispensing",
+          "criticality": "🟠 HIGH — Spill Prevention",
+          "section": "Chemical Safety",
+          "status": "Open",
+          "resolutionNote": "no pigmats",
+          "dueDate": "2027-01-16",
+          "flaggedDate": "2026-12-26"
+        },
+        {
+          "ref": "EP-06",
+          "question": "First aid kits stocked, accessible at all work areas, with accident report packages included",
+          "criticality": "🟠 HIGH — Walk-Through",
+          "section": "Emergency Prep",
+          "status": "Open",
+          "resolutionNote": "need to order first aide kit",
+          "dueDate": "2027-01-16",
+          "flaggedDate": "2026-12-26"
+        },
+        {
+          "ref": "KS-01",
+          "question": "Kitchen floors clean, dry, grease-free",
+          "criticality": "🔴 CRITICAL — #1 Citation",
+          "section": "Kitchen/Stewarding",
+          "status": "Open",
+          "resolutionNote": "Floor wet due to leaking sink",
+          "dueDate": "2027-01-09",
+          "flaggedDate": "2026-12-26"
+        },
+        {
+          "ref": "KS-24",
+          "question": "First aid kit accessible in kitchen",
+          "criticality": "🟠 HIGH",
+          "section": "Kitchen/Stewarding",
+          "status": "Open",
+          "resolutionNote": "need to order new FA kit",
+          "dueDate": "2027-01-16",
+          "flaggedDate": "2026-12-26"
+        }
+      ],
+      "resolvedActions": [],
+      "naItems": []
     }
   ]
 }
