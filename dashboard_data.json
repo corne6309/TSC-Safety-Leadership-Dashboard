@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-29T22:25:50.094Z",
-  "generatedAtDisplay": "12/29/2026, 3:25:50 PM",
+  "generatedAt": "2026-12-30T17:54:36.585Z",
+  "generatedAtDisplay": "12/30/2026, 10:54:36 AM",
   "locations": [
     {
       "id": "1005",
@@ -15035,14 +15035,14 @@
       "region": "East",
       "state": "GA",
       "quarter": "Q4 2026",
-      "completedBy": "Pamela Elam",
-      "score": 100,
-      "yes": 135,
-      "no": 0,
-      "na": 0,
+      "completedBy": "Pamela Jones",
+      "score": 97,
+      "yes": 126,
+      "no": 4,
+      "na": 5,
       "sourceTool": "Self-Assessment",
       "auditType": "",
-      "auditDate": "2026-11-04",
+      "auditDate": "2026-12-17",
       "auditDateBy": "",
       "auditKind": "",
       "reauditOf": "",
@@ -15063,42 +15063,34 @@
         {
           "section": "General Safety",
           "total": 18,
-          "yes": 18,
+          "yes": 16,
           "no": 0,
-          "na": 0,
+          "na": 2,
           "scorePct": 100
         },
         {
           "section": "Chemical Safety",
           "total": 14,
-          "yes": 14,
-          "no": 0,
+          "yes": 11,
+          "no": 3,
           "na": 0,
-          "scorePct": 100
+          "scorePct": 79
         },
         {
           "section": "Emergency Prep",
           "total": 13,
-          "yes": 13,
+          "yes": 12,
           "no": 0,
-          "na": 0,
+          "na": 1,
           "scorePct": 100
         },
         {
           "section": "Training & Docs",
           "total": 16,
-          "yes": 16,
-          "no": 0,
+          "yes": 15,
+          "no": 1,
           "na": 0,
-          "scorePct": 100
-        },
-        {
-          "section": "Vehicles",
-          "total": 30,
-          "yes": 30,
-          "no": 0,
-          "na": 0,
-          "scorePct": 100
+          "scorePct": 94
         },
         {
           "section": "Public Areas",
@@ -15111,15 +15103,95 @@
         {
           "section": "Kitchen/Stewarding",
           "total": 25,
-          "yes": 25,
+          "yes": 23,
+          "no": 0,
+          "na": 2,
+          "scorePct": 100
+        },
+        {
+          "section": "Vehicles",
+          "total": 30,
+          "yes": 30,
           "no": 0,
           "na": 0,
           "scorePct": 100
         }
       ],
-      "actions": [],
+      "actions": [
+        {
+          "ref": "CS-01",
+          "question": "SDS available for ALL chemicals on-site AND binder accessible to all employees",
+          "criticality": "🔴 CRITICAL — #2 Cited",
+          "section": "Chemical Safety",
+          "status": "Open",
+          "resolutionNote": "Need to be updated",
+          "dueDate": "2026-12-31",
+          "flaggedDate": "2026-12-17"
+        },
+        {
+          "ref": "CS-09",
+          "question": "Written HazCom Program in place",
+          "criticality": "🔴 CRITICAL — #2 Cited",
+          "section": "Chemical Safety",
+          "status": "Open",
+          "resolutionNote": "Need to receive form the regional VP",
+          "dueDate": "2026-12-31",
+          "flaggedDate": "2026-12-17"
+        },
+        {
+          "ref": "CS-13",
+          "question": "Pigmats at chemical storage/dispensing",
+          "criticality": "🟠 HIGH — Spill Prevention",
+          "section": "Chemical Safety",
+          "status": "Open",
+          "resolutionNote": "Need to be order",
+          "dueDate": "2027-01-07",
+          "flaggedDate": "2026-12-17"
+        },
+        {
+          "ref": "TD-04",
+          "question": "HazCom training annually",
+          "criticality": "🔴 CRITICAL — #2 Cited",
+          "section": "Training & Docs",
+          "status": "Open",
+          "resolutionNote": "To be implemented Q1 2027",
+          "dueDate": "2026-12-31",
+          "flaggedDate": "2026-12-17"
+        }
+      ],
       "resolvedActions": [],
-      "naItems": []
+      "naItems": [
+        {
+          "ref": "GS-04",
+          "question": "PPE available, accessible, AND being worn by employees for assigned tasks",
+          "section": "General Safety",
+          "reason": "Area not present at this property"
+        },
+        {
+          "ref": "GS-06",
+          "question": "Electrical panels 36\" clearance",
+          "section": "General Safety",
+          "reason": "Area not present at this property"
+        },
+        {
+          "ref": "EP-11",
+          "question": "Employees trained on extinguisher use",
+          "section": "Emergency Prep",
+          "reason": "Resort responsibility, not brand standard"
+        },
+        {
+          "ref": "KS-06",
+          "question": "Dishwashing area organized, hazard-free",
+          "section": "Kitchen/Stewarding",
+          "reason": "Service not provided by TSC at this location"
+        },
+        {
+          "ref": "KS-11",
+          "question": "Exhaust hood filters clean",
+          "section": "Kitchen/Stewarding",
+          "reason": "Service not provided by TSC at this location"
+        }
+      ]
     }
   ]
 }
